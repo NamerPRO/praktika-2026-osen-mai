@@ -1,10 +1,10 @@
 # Обнаружение утечек памяти Java-приложений по телеметрии JVM
 
-Автор: Авдиянц Петр Станиславович (NamerPRO)
-Группа: М8О-206СВ-25
-Московский авиационный институт
-Email: mail@namerpro.me
-GitHub: https://github.com/NamerPRO
+Автор: Авдиянц Петр Станиславович<br/>
+Группа: М8О-206СВ-25<br/>
+Московский авиационный институт<br/>
+Email: mail@namerpro.me<br/>
+GitHub: https://github.com/NamerPRO<br/>
 
 ## Обзор
 
