@@ -1,134 +1,134 @@
-# Java Memory Leak Detection from JVM Telemetry
+# Обнаружение утечек памяти Java-приложений по телеметрии JVM
 
-Author: Petr Avdiyants (NamerPRO)
-Group: M8O-206SV-25
-Moscow Aviation Institute
+Автор: Авдиянц Петр Станиславович (NamerPRO)
+Группа: М8О-206СВ-25
+Московский авиационный институт
 Email: mail@namerpro.me
 GitHub: https://github.com/NamerPRO
 
-## Overview
+## Обзор
 
-This repository is a consolidated release of my research and engineering work on detecting memory leaks in Java applications from JVM, JMX, and container telemetry. The pipeline covers telemetry collection, controlled Java scenario applications, time series preprocessing and segmentation, feature extraction, dataset construction, model training, and external evaluation.
+В репозитории представлен сводный релиз исследовательской и инженерной работы по обнаружению утечек памяти в Java-приложениях по телеметрии JVM, JMX и контейнера. Пайплайн охватывает сбор телеметрии, управляемые Java-приложения-сценарии, предобработку и сегментацию временных рядов, извлечение признаков, формирование наборов данных, обучение моделей и внешнюю оценку.
 
-The research stage treats the problem as a stage-1 detection problem: it estimates the probability that a telemetry window or scenario contains a memory leak. It does not replace stage-2 diagnostics based on heap dumps, JFR recordings, or code inspection.
+Исследовательский этап рассматривает задачу как обнаружение на этапе 1: оценивается вероятность того, что окно телеметрии или сценарий содержит утечку памяти. Полученная оценка не заменяет диагностику этапа 2 по heap dump, записям JFR или анализу исходного кода.
 
-The release contains five kinds of material:
+Релиз включает следующие разделы:
 
-- `python/` - telemetry stand, ML research library, feature extraction, training and evaluation scripts, experiment scripts, and helper tools.
-- `java/` - the Gradle Java telemetry laboratory, scenario applications, detector prototypes, and analysis helpers.
-- `datasets/` - tabular datasets, feature tables, service fields, diagnostics, split manifests, and dataset metadata.
-- `models/` - trained model artifacts and model metadata.
-- `metrics/` - metrics, predictions, calibration tables, and experiment summaries in CSV, JSON, and JSONL form.
-- `configs/` - feature definitions, evaluation protocols, training manifests, environment snapshots, requirements, and scenario YAML files.
+- `python/` - стенд телеметрии, библиотека ML-исследований, извлечение признаков, скрипты обучения и оценки, скрипты экспериментов и вспомогательные инструменты.
+- `java/` - лаборатория телеметрии на Java (проект Gradle), приложения-сценарии, прототипы детекторов и вспомогательные средства анализа.
+- `datasets/` - табличные наборы данных, таблицы признаков, служебные поля, диагностики, манифесты разбиений и метаданные наборов данных.
+- `models/` - обученные модели и метаданные моделей.
+- `metrics/` - метрики, предсказания, таблицы калибровки и сводки экспериментов в форматах CSV, JSON и JSONL.
+- `configs/` - определения признаков, протоколы оценки, манифесты обучения, снимки окружения, требования и YAML-файлы сценариев.
 
-Identical files were included once, based on SHA-256. When the same artifact was shared by several packages, one canonical copy was kept. Content that differed between revisions is preserved in folders such as `python/experiments/legacy_revisions/`, `java/jvm_telemetry_lab/legacy_20261218/`, and `models/earlier_build_20261223/`.
+Идентичные файлы включены в релиз однократно по SHA-256. Если один и тот же артефакт входил в несколько пакетов, сохранялась одна каноническая копия. Содержимое, различающееся между ревизиями, сохранено в каталогах `python/experiments/legacy_revisions/`, `java/jvm_telemetry_lab/legacy_20261218/` и `models/earlier_build_20261223/`.
 
-## Final HEAPHERO-12 package
+## Итоговый пакет HEAPHERO-12
 
-The final deliverable is the HEAPHERO-12 model family in `models/heaphero_hh12/`. It is a self-contained inference package:
+Итоговым результатом является семейство моделей HEAPHERO-12 в `models/heaphero_hh12/`. Пакет является самодостаточным для выполнения инференса:
 
-- `models/heaphero_hh12/predict.py` - CLI for inference.
-- `models/heaphero_hh12/config/feature_columns.json` - the 12 feature columns.
-- `models/heaphero_hh12/models/HEAPHERO_LOGREG__HH12/` - logistic regression with median imputation and standardization.
-- `models/heaphero_hh12/models/HEAPHERO_LOGREG_XGBOOST_50_50__HH12/` - probability average of logistic regression and XGBoost, weights 0.5 and 0.5.
-- `models/heaphero_hh12/models/HEAPHERO_LOGREG_RANDOM_FOREST_50_50__HH12/` - probability average of logistic regression and RandomForest, weights 0.5 and 0.5.
-- `models/heaphero_hh12/models/HEAPHERO_LOGREG_CATBOOST_50_50__HH12/` - probability average of logistic regression and CatBoost, weights 0.5 and 0.5.
+- `models/heaphero_hh12/predict.py` - интерфейс командной строки для инференса.
+- `models/heaphero_hh12/config/feature_columns.json` - 12 колонок признаков.
+- `models/heaphero_hh12/models/HEAPHERO_LOGREG__HH12/` - логистическая регрессия с медианным заполнением пропусков и стандартизацией.
+- `models/heaphero_hh12/models/HEAPHERO_LOGREG_XGBOOST_50_50__HH12/` - среднее вероятностей логистической регрессии и XGBoost с весами 0.5 и 0.5.
+- `models/heaphero_hh12/models/HEAPHERO_LOGREG_RANDOM_FOREST_50_50__HH12/` - среднее вероятностей логистической регрессии и RandomForest с весами 0.5 и 0.5.
+- `models/heaphero_hh12/models/HEAPHERO_LOGREG_CATBOOST_50_50__HH12/` - среднее вероятностей логистической регрессии и CatBoost с весами 0.5 и 0.5.
 
-The 12 features consist of 10 compact signals derived from HeapHero publications (heap velocity, stochastic deviation, allocation rate, allocation spikes, maximum GC pause, GC pause share, GC recovery efficiency, post-GC old-gen baseline slope, old-gen promotion velocity, and thread count slope) and 2 analogies for non-heap zones (Metaspace velocity and off-heap residual slope). Formulas are in `configs/heaphero_hh12/feature_formulas.json`.
+Двенадцать признаков включают 10 компактных сигналов, основанных на публикациях HeapHero (скорость роста heap, стохастическое отклонение, скорость аллокации, всплески аллокации, максимальная пауза GC, доля пауз GC, эффективность восстановления после GC, наклон базовой линии old generation после GC, скорость продвижения объектов в old generation и наклон числа потоков), и 2 аналогии для non-heap зон (скорость роста Metaspace и наклон остаточной off-heap компоненты). Формулы приведены в `configs/heaphero_hh12/feature_formulas.json`.
 
-All four models were trained on the same 300 scenarios: 150 load-matched training scenarios and 150 extended scenarios, 75 leak and 75 benign in each half. The decision threshold is fixed at 0.5 and was not tuned on external tests. The ensembles use a fixed probability average without a learned meta-model or test-time calibration.
+Все четыре модели обучены на одном и том же наборе из 300 сценариев: 150 сценариев load-matched обучения и 150 расширенных сценариев, по 75 leak и 75 benign в каждой половине. Порог принятия решения зафиксирован на уровне 0.5 и не подбирался по внешним тестам. Ансамбли используют фиксированное усреднение вероятностей без обучаемой мета-модели и без калибровки на тестовых данных.
 
-Key results at threshold 0.5, F1 / ROC-AUC:
+Ключевые результаты при пороге 0.5, F1 / ROC-AUC:
 
-| Model | Train300 OOF | old228 |
+| Модель | Train300 OOF | old228 |
 |---|---|---|
 | LogReg | 0.719 / 0.866 | 0.814 / 0.879 |
 | LogReg + XGBoost 50/50 | 0.855 / 0.942 | 0.853 / 0.887 |
 | LogReg + RandomForest 50/50 | 0.847 / 0.930 | 0.833 / 0.878 |
 | LogReg + CatBoost 50/50 | 0.875 / 0.946 | 0.840 / 0.880 |
 
-Detailed tables are in `metrics/heaphero_hh12/` (`metrics_oof_train300.csv`, `metrics_external_all.csv`, `old228_by_domain_metrics.csv`, `predictions_oof_train300.csv`, `predictions_external_all.csv`, `summary.json`). The external evaluation also covers old75, old75_clean, old153, reverse90, ABSTH90, ABSTH30, and controlling_stake subsets.
+Подробные таблицы находятся в `metrics/heaphero_hh12/` (`metrics_oof_train300.csv`, `metrics_external_all.csv`, `old228_by_domain_metrics.csv`, `predictions_oof_train300.csv`, `predictions_external_all.csv`, `summary.json`). Внешняя оценка также охватывает подвыборки old75, old75_clean, old153, reverse90, ABSTH90, ABSTH30 и controlling_stake.
 
-Because identical component files are stored once, the shared logistic regression artifact is kept in the CatBoost folder and resolved by `predict.py` from sibling model folders. This behaviour is implemented in `resolve_component` in `models/heaphero_hh12/predict.py`.
+Поскольку идентичные компоненты моделей хранятся в единственном экземпляре, общий артефакт логистической регрессии размещен в каталоге CatBoost и разрешается в `predict.py` из соседних каталогов моделей. Это поведение реализовано в функции `resolve_component` в `models/heaphero_hh12/predict.py`.
 
-The earlier HEAPHERO compact base-model study is kept for reference in `models/heaphero_compact/` (HH10 and HH12 CatBoost, RandomForest, and XGBoost artifacts) and `metrics/heaphero_compact/`. It should be read as an ablation and baseline study, not as the final model family. The HH12 RandomForest file from that study is the same artifact as the final RandomForest component and is stored once in `models/heaphero_hh12/models/`.
+Более раннее исследование компактных базовых моделей HEAPHERO сохранено для справки в `models/heaphero_compact/` (артефакты HH10 и HH12 для CatBoost, RandomForest и XGBoost) и `metrics/heaphero_compact/`. Его следует рассматривать как исследование абляций и базовых моделей, а не как итоговое семейство моделей. Файл RandomForest для HH12 из этого исследования совпадает с итоговым компонентом RandomForest и хранится в единственном экземпляре в `models/heaphero_hh12/models/`.
 
-## Other experiment lines
+## Другие экспериментальные линии
 
-- Clean-419 Heap and Metaspace: 419 scenarios after removing mixed, unconfirmed, and off-heap rows from the 444-scenario dataset. Datasets are in `datasets/clean_419_heap_metaspace/`, models in `models/clean_419_heap_metaspace/`, metrics in `metrics/clean_419_heap_metaspace/`, and code in `python/experiments/clean_419/`.
-- Corrected-444: the 444-scenario dataset with corrected labels and grouping. Datasets are in `datasets/corrected_444/`, models in `models/corrected_444/`, metrics in `metrics/corrected_444/`, and code in `python/experiments/dataset_444/`.
-- Original M1 444 material: datasets in `datasets/m1_444/`, models in `models/m1_444/` and `models/m1_444_v1/`, metrics in `metrics/m1_444/original_v1/`, and earlier model metadata in `models/m1_analytic/` and `models/m1/`.
-- Control tests: 100 independent scenarios (50 leak and 50 benign, including 14 with native or off-heap components). Data are in `datasets/control_tests/`, metrics in `metrics/control_tests/`, and scripts in `python/experiments/load_robustness/`. On the full 100-scenario control set at threshold 0.5, the best clean-419 models reach F1 0.824 and ROC-AUC 0.813 for CatBoost and F1 0.837 and ROC-AUC 0.910 for RandomForest; the overall summary is in `metrics/summary/final_metrics_summary.csv`.
-- Load robustness studies: load correction, load ablation, load-matched training and evaluation, load equalization, load-robust v3 and v4 protocols, and isolation forest checks. Datasets are under `datasets/load_correction/`, `datasets/load_even/`, `datasets/loadmatched/`, `datasets/load_robust/`, `datasets/load_invariant_features/`, `datasets/isolation_forest/`, `datasets/controlling_stake/`, and `datasets/absth_reverse_f6_stress/`. Models and metrics use matching topic folders under `models/` and `metrics/`.
-- Learned stacking of LogReg and XGBoost: code in `python/experiments/stacking/stacking_experiment.py`, meta-model in `models/stacking/meta_model.json`, metrics in `metrics/stacking/`. The fixed 50/50 probability average remains the final ensemble choice; the learned stacker did not improve old228 F1.
-- Young GC segmentation and PRECOG-style baselines: datasets in `datasets/young_gc_segments/`, `datasets/precog_young_gc_segments/`, and `datasets/precog/`; models in `models/younggc_abc/`, `models/younggc_g1_f_ablation/`, and `models/precog/`; metrics in `metrics/experiments/younggc_abc_models_20261221/`, `metrics/experiments/younggc_g1_f_ablation_20261221/`, and `metrics/experiments/precog_20261222/`.
-- Residual and trend features, retraining on old153 and ABSTH30, new-collection experiments, and per-experiment tables: datasets under `datasets/resid_trend/`, `datasets/retrain_old153/`, `datasets/new_collection/`, `datasets/unified_features/`; models under `models/resid_trend/`, `models/retrain_old153/`, `models/new_collection/`, `models/new_collection_no_m1b/`; per-experiment metrics under `metrics/experiments/`.
-- Earlier research phases (segmentation, fingerprinting, synthetic corpus, M1 datasets): core code in `python/ml_research/src/`, experiments in `python/experiments/segmentation/`, datasets in `datasets/ml_research/`, metrics in `metrics/experiments/phase1/`, `phase2/`, `phase3/`, `phase4/`, `phase5_stage8/`, `phase5_stage9/`, `attempt_2/`, and `metrics/experiments/m1/`.
+- Clean-419 Heap и Metaspace: 419 сценариев, полученных после удаления смешанных, неподтвержденных и off-heap строк из набора из 444 сценариев. Наборы данных расположены в `datasets/clean_419_heap_metaspace/`, модели в `models/clean_419_heap_metaspace/`, метрики в `metrics/clean_419_heap_metaspace/`, код в `python/experiments/clean_419/`.
+- Corrected-444: набор из 444 сценариев с исправленными метками и группировкой. Наборы данных расположены в `datasets/corrected_444/`, модели в `models/corrected_444/`, метрики в `metrics/corrected_444/`, код в `python/experiments/dataset_444/`.
+- Исходные материалы M1 для 444 сценариев: наборы данных в `datasets/m1_444/`, модели в `models/m1_444/`, метрики в `metrics/m1_444/original_v1/`, более ранние метаданные моделей в `models/m1_analytic/` и `models/m1/`.
+- Контрольные тесты: 100 независимых сценариев (50 leak и 50 benign, включая 14 сценариев с native или off-heap компонентами). Данные находятся в `datasets/control_tests/`, метрики в `metrics/control_tests/`, скрипты в `python/experiments/load_robustness/`. На полном контрольном наборе из 100 сценариев при пороге 0.5 лучшие модели clean-419 достигают F1 0.824 и ROC-AUC 0.813 для CatBoost и F1 0.837 и ROC-AUC 0.910 для RandomForest; сводка приведена в `metrics/summary/final_metrics_summary.csv`.
+- Исследования устойчивости к нагрузке: коррекция нагрузки, абляция нагрузки, load-matched обучение и оценка, выравнивание нагрузки, протоколы load-robust v3 и v4 и проверки isolation forest. Наборы данных расположены в `datasets/load_correction/`, `datasets/load_even/`, `datasets/loadmatched/`, `datasets/load_robust/`, `datasets/load_invariant_features/`, `datasets/isolation_forest/`, `datasets/controlling_stake/` и `datasets/absth_reverse_f6_stress/`. Модели и метрики размещены в соответствующих тематических каталогах внутри `models/` и `metrics/`.
+- Обучаемый стекинг LogReg и XGBoost: код в `python/experiments/stacking/stacking_experiment.py`, мета-модель в `models/stacking/meta_model.json`, метрики в `metrics/stacking/`. Итоговым вариантом ансамбля остается фиксированное среднее вероятностей 50/50; обучаемый стекинг не улучшил F1 на old228.
+- Сегментация Young GC и базовые линии в стиле PRECOG: наборы данных в `datasets/young_gc_segments/`, `datasets/precog_young_gc_segments/` и `datasets/precog/`; модели в `models/younggc_abc/`, `models/younggc_g1_f_ablation/` и `models/precog/`; метрики в `metrics/experiments/younggc_abc_models_20261221/`, `metrics/experiments/younggc_g1_f_ablation_20261221/` и `metrics/experiments/precog_20261222/`.
+- Признаки остатков и трендов, дообучение на old153 и ABSTH30, эксперименты new-collection и таблицы по отдельным экспериментам: наборы данных в `datasets/resid_trend/`, `datasets/retrain_old153/`, `datasets/new_collection/` и `datasets/unified_features/`; модели в `models/resid_trend/`, `models/retrain_old153/`, `models/new_collection/` и `models/new_collection_no_m1b/`; метрики по экспериментам в `metrics/experiments/`.
+- Ранние исследовательские этапы (сегментация, фингерпринтинг, синтетический корпус, наборы данных M1): основной код в `python/ml_research/src/`, эксперименты в `python/experiments/segmentation/`, наборы данных в `datasets/ml_research/`, метрики в `metrics/experiments/phase1/`, `metrics/experiments/phase2/`, `metrics/experiments/phase3/`, `metrics/experiments/phase4/`, `metrics/experiments/phase5_stage8/`, `metrics/experiments/phase5_stage9/`, `metrics/experiments/attempt_2/` и `metrics/experiments/m1/`.
 
-## Directory layout
+## Структура каталогов
 
 ```text
 PRAKTIKA_2026_RELEASE/
   README.md
   .gitignore
   python/
-    telemetry/            Python telemetry stand (bundles, catalog, collector, control, detector, export, storage)
-    ml_research/          Core ML research library (ingestion, preprocessing, segmentation, features, dataset, models, evaluation) and tests
-    heaphero/             HEAPHERO-12 feature extraction and training/evaluation scripts
-    abstention/           Abstention guard calibration and inference scripts
-    training/             Training entry points for clean-419 and corrected-444
-    experiments/          Experiment scripts grouped by topic
-    tools/                Analysis, checksum checks, collection, packaging, plotting, document generators, runner scripts
+    telemetry/            Стенд телеметрии на Python (bundles, catalog, collector, control, detector, export, storage)
+    ml_research/          Базовая библиотека ML-исследований (ingestion, preprocessing, segmentation, features, dataset, models, evaluation) и тесты
+    heaphero/             Скрипты извлечения признаков HEAPHERO-12, обучения и оценки
+    abstention/           Скрипты калибровки и применения механизма abstention
+    training/             Точки входа обучения для clean-419 и corrected-444
+    experiments/          Скрипты экспериментов, сгруппированные по темам
+    tools/                Анализ, проверка контрольных сумм, сбор, упаковка, построение графиков, генераторы документов, скрипты запуска
   java/
-    jvm_telemetry_lab/    Gradle project: lab appkit, telemetry collector, detector prototypes, scenario applications
-    analysis_tools/       Java/JVM analysis helper sources and shell scripts
-    synthetic_scenarios/  Synthetic scenario Java sources (200 files)
-  datasets/               Tabular datasets grouped by topic
-  models/                 Trained models grouped by topic
-  metrics/                Metrics, predictions, and experiment summaries grouped by topic
-  configs/                Feature definitions, protocols, manifests, environments, requirements, scenario YAML files
+    jvm_telemetry_lab/    Проект Gradle: lab appkit, сборщик телеметрии, прототипы детекторов, приложения-сценарии
+    analysis_tools/       Вспомогательные исходники для анализа Java и JVM и скрипты оболочки
+    synthetic_scenarios/  Исходники синтетических Java-сценариев (200 файлов)
+  datasets/               Табличные наборы данных, сгруппированные по темам
+  models/                 Обученные модели, сгруппированные по темам
+  metrics/                Метрики, предсказания и сводки экспериментов, сгруппированные по темам
+  configs/                Определения признаков, протоколы, манифесты, окружения, требования, YAML-файлы сценариев
 ```
 
-## Data included
+## Включенные данные
 
-The `datasets/` tree contains tabular data in CSV, Parquet, JSONL, TSV, and CSV.GZ form together with JSON metadata such as dataset checks, split summaries, feature columns, and manifests.
+В дереве `datasets/` содержатся табличные данные в форматах CSV, Parquet, JSONL, TSV и CSV.GZ, а также JSON-метаданные: проверки наборов данных, сводки разбиений, описания колонок признаков и манифесты.
 
-- `datasets/heaphero/` - HEAPHERO-12 training and evaluation tables: `training/` has train300, loadmatched150, and extended150 features, service fields, and diagnostics; `evaluation/` has old228, reverse90, ABSTH90, and controlling_stake new and legacy tables plus `extraction_validation.json`.
-- `datasets/clean_419_heap_metaspace/`, `datasets/corrected_444/`, and `datasets/m1_444/` - main scenario datasets, excluded rows, source-group tables, and raw window series tables used by the M1 pipeline.
-- `datasets/control_tests/` - the 100-scenario control dataset and its manifests.
-- `datasets/load_robust/`, `datasets/loadmatched/`, `datasets/load_even/`, `datasets/load_correction/`, `datasets/load_invariant_features/`, `datasets/controlling_stake/`, `datasets/absth_reverse_f6_stress/`, `datasets/isolation_forest/`, `datasets/new_collection/`, `datasets/resid_trend/`, `datasets/retrain_old153/`, `datasets/unified_features/`, and `datasets/precog/` - experiment-specific feature tables and split manifests.
-- `datasets/ml_research/` - segmentation and early-phase datasets, including processed windows, segments, base dataset variants, synthetic datasets, and audit tables.
-- `datasets/young_gc_segments/` and `datasets/precog_young_gc_segments/` - segment indexes and summaries.
+- `datasets/heaphero/` - таблицы обучения и оценки HEAPHERO-12: в `training/` находятся признаки, служебные поля и диагностики для train300, loadmatched150 и extended150; в `evaluation/` - таблицы old228, reverse90, ABSTH90, controlling_stake new и legacy, а также `extraction_validation.json`.
+- `datasets/clean_419_heap_metaspace/`, `datasets/corrected_444/` и `datasets/m1_444/` - основные наборы сценариев, исключенные строки, таблицы групп источников и таблицы оконных рядов, используемые в пайплайне M1.
+- `datasets/control_tests/` - контрольный набор из 100 сценариев и его манифесты.
+- `datasets/load_robust/`, `datasets/loadmatched/`, `datasets/load_even/`, `datasets/load_correction/`, `datasets/load_invariant_features/`, `datasets/controlling_stake/`, `datasets/absth_reverse_f6_stress/`, `datasets/isolation_forest/`, `datasets/new_collection/`, `datasets/resid_trend/`, `datasets/retrain_old153/`, `datasets/unified_features/` и `datasets/precog/` - таблицы признаков и манифесты разбиений для отдельных экспериментов.
+- `datasets/ml_research/` - наборы данных сегментации и ранних этапов, включая обработанные окна, сегменты, варианты базовых наборов, синтетические наборы и таблицы аудита.
+- `datasets/young_gc_segments/` и `datasets/precog_young_gc_segments/` - индексы и сводки сегментов.
 
-Raw telemetry is not included. In particular, JFR recordings (`.jfr`), run logs, per-run folders, `bundle.json` and `raw_samples.jsonl` dumps, virtual environments, caches, compiled classes, screenshots, reports, articles, and other documents were intentionally excluded. The repository stores the tabular datasets, trained models, metrics, configurations, and source code that are needed to inspect and use the results.
+Сырая телеметрия в релиз не включена. В частности, намеренно исключены записи JFR (`.jfr`), логи прогонов, каталоги отдельных прогонов, дампы `bundle.json` и `raw_samples.jsonl`, виртуальные окружения, кэши, скомпилированные классы, скриншоты, отчеты, статьи и другие документы. В репозитории хранятся табличные наборы данных, обученные модели, метрики, конфигурации и исходный код, необходимые для изучения и использования результатов.
 
-## Running
+## Запуск
 
-The final inference package uses Python 3.14 and the pinned environment in `configs/heaphero_hh12/requirements-lock.txt`. From the repository root:
+Итоговый пакет инференса использует Python 3.14 и зафиксированное окружение из `configs/heaphero_hh12/requirements-lock.txt`. Команды выполняются из корня репозитория:
 
 ```bash
 python -m pip install -r configs/heaphero_hh12/requirements-lock.txt
 python models/heaphero_hh12/predict.py --model logreg_xgboost --input datasets/heaphero/evaluation/features_old228.csv --output predictions.csv
 ```
 
-Supported model aliases are `logreg`, `logreg_xgboost`, `logreg_random_forest`, and `logreg_catboost`; full model IDs are also accepted. Add `--jsonl` to write JSONL instead of CSV. The input table must contain the 12 columns listed in `models/heaphero_hh12/config/feature_columns.json`; `sample_id` is used as the row identifier when present. The output columns are `sample_id`, `model_id`, `probability`, `threshold`, `prediction`, and `verdict`.
+Поддерживаются псевдонимы моделей `logreg`, `logreg_xgboost`, `logreg_random_forest` и `logreg_catboost`; полные идентификаторы моделей также принимаются. Флаг `--jsonl` позволяет записать результат в формате JSONL вместо CSV. Входная таблица должна содержать 12 колонок, перечисленных в `models/heaphero_hh12/config/feature_columns.json`; при наличии колонки `sample_id` она используется как идентификатор строки. Выходные колонки: `sample_id`, `model_id`, `probability`, `threshold`, `prediction` и `verdict`.
 
-Other requirements files:
+Другие файлы требований:
 
-- `configs/requirements_ml_research.txt` - research library, experiments, and tests.
-- `configs/requirements_training.txt` - training environment for the clean-419 and corrected-444 pipelines.
-- `python/telemetry/requirements.txt` - Python telemetry stand.
-- `configs/load_robust/requirements-lock.txt` - load-robust v3 package environment.
-- `configs/heaphero_compact/environment.json` and `configs/heaphero_hh12/environment.json` - captured interpreter and library versions.
+- `configs/requirements_ml_research.txt` - исследовательская библиотека, эксперименты и тесты.
+- `configs/requirements_training.txt` - окружение обучения для пайплайнов clean-419 и corrected-444.
+- `python/telemetry/requirements.txt` - стенд телеметрии на Python.
+- `configs/load_robust/requirements-lock.txt` - окружение пакета load-robust v3.
+- `configs/heaphero_compact/environment.json` и `configs/heaphero_hh12/environment.json` - зафиксированные версии интерпретатора и библиотек.
 
-The Java telemetry laboratory is a Gradle project in `java/jvm_telemetry_lab/` (`build.gradle`, `settings.gradle`, `gradle.properties`, wrapper scripts, sources under `java/src/`, and runner scripts under `scripts/`). The build file configures `java/src` and `java/test` source sets and targets JDK 24 with Gradle 9.9 or newer. Scenario applications are under `java/src/apps/`; the appkit, telemetry collector, and detector prototypes are under `java/src/lab/`.
+Лаборатория телеметрии на Java представляет собой проект Gradle в `java/jvm_telemetry_lab/` (`build.gradle`, `settings.gradle`, `gradle.properties`, скрипты оболочки, исходный код в `java/src/` и скрипты запуска в `scripts/`). Файл сборки настраивает наборы исходников `java/src` и `java/test` и рассчитан на JDK 24 и Gradle 9.9 или новее. Приложения-сценарии расположены в `java/src/apps/`; appkit, сборщик телеметрии и прототипы детекторов - в `java/src/lab/`.
 
-The research scripts in `python/experiments/`, `python/heaphero/`, and `python/ml_research/` are archival experiment drivers from the original workspace. They keep their original assumptions about input corpus paths and were not rewritten for the release layout. The final inference CLI above is the supported entry point for running the released models, and `configs/` documents the feature definitions, thresholds, and protocols used by the experiments.
+Исследовательские скрипты в `python/experiments/`, `python/heaphero/` и `python/ml_research/` являются архивными скриптами экспериментов из исходного рабочего пространства. Они сохраняют исходные предположения о путях к входным корпусам и не переписывались под структуру релиза. Поддерживаемой точкой входа для запуска опубликованных моделей является итоговый интерфейс инференса, приведенный выше, а `configs/` документирует определения признаков, пороги и протоколы, использованные в экспериментах.
 
-## Reproducibility notes
+## Примечания по воспроизводимости
 
-- All metrics use a fixed 0.5 probability threshold unless a table explicitly reports another threshold or a calibrated variant.
-- Model artifacts are scikit-learn/joblib, CatBoost, and XGBoost JSON files; metadata JSON files describe features, parameters, thresholds, and training corpora.
-- SHA-256 deduplication was applied across code, datasets, models, metrics, and configs.
-- Some shared model artifacts live in a single canonical topic folder. The final HEAPHERO-12 package resolves shared components as described above.
-- The dataset tables keep the original column names and scenario identifiers from the source packages.
+- Все метрики рассчитаны при фиксированном пороге вероятности 0.5, если в таблице явно не указан другой порог или калиброванный вариант.
+- Артефакты моделей представлены файлами scikit-learn/joblib, CatBoost и XGBoost JSON; JSON-файлы метаданных описывают признаки, параметры, пороги и обучающие корпуса.
+- Дедупликация по SHA-256 применена к коду, наборам данных, моделям, метрикам и конфигурациям.
+- Некоторые общие артефакты моделей находятся в одном каноническом тематическом каталоге. Итоговый пакет HEAPHERO-12 разрешает общие компоненты, как описано выше.
+- Таблицы наборов данных сохраняют исходные имена колонок и идентификаторы сценариев из исходных пакетов.
