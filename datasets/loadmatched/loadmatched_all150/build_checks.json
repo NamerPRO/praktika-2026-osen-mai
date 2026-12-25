@@ -1,0 +1,47 @@
+{
+  "n_rows": 150,
+  "n_feature_columns": 943,
+  "labels": {
+    "0": 75,
+    "1": 75
+  },
+  "domains": {
+    "heap": 50,
+    "metaspace": 50,
+    "native": 50
+  },
+  "load_bands": {
+    "high": 54,
+    "low": 48,
+    "medium": 48
+  },
+  "waves": {
+    "col_absth_loadmatched_20261222_w10": 13,
+    "col_absth_loadmatched_20261222_w04": 13,
+    "col_absth_loadmatched_20261222_w08": 13,
+    "col_absth_loadmatched_20261222_w11": 13,
+    "col_absth_loadmatched_20261222_w09": 13,
+    "col_absth_loadmatched_20261222_w01": 13,
+    "col_absth_loadmatched_20261222_w05": 13,
+    "col_absth_loadmatched_20261222_w07": 13,
+    "col_absth_loadmatched_20261222_w06": 13,
+    "col_absth_loadmatched_20261222_w02": 13,
+    "col_absth_loadmatched_20261222_w03": 13,
+    "col_absth_loadmatched_20261222_w12": 7
+  },
+  "is_rerun10_count": 10,
+  "rerun10_classes": [
+    "HeapBenign03",
+    "HeapBenign07",
+    "HeapBenign08",
+    "HeapBenign17",
+    "HeapBenign19",
+    "HeapBenign21",
+    "HeapBenign23",
+    "HeapBenign24",
+    "HeapLeak11",
+    "HeapLeak12"
+  ],
+  "all_original_runs_valid": true,
+  "elapsed_sec": 35.0
+}

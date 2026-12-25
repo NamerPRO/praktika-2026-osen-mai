@@ -1,0 +1,25 @@
+scenario_id: BENIGN_026
+scenario_type: benign
+scenario_class: benign_pool_normal
+entrypoint: apps.benign.Benign026
+leak_types:
+  []
+description: "Большой пул потоков, нормальная работа"
+expected_behavior: "потоки ограничены размером пула"
+expected_memory_domain:
+  - threads
+expected_growth_pattern: constant
+expected_detection_characteristics: "threads стабильно"
+retention_mechanism: "один управляемый пул, корректное завершение"
+classification_rationale: "число потоков ограничено"
+combination: "single:ThreadPoolNormal"
+parameters:
+  poolSize: 16
+  taskKiB: 64
+load:
+  base_rps: 50.0
+  base_concurrency: 8.0
+profile: constant
+mechanisms:
+  - ThreadPoolNormal
+seed: 1442

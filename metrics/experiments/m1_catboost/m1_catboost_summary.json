@@ -1,0 +1,22 @@
+{
+  "primary_model": "catboost_D_balanced",
+  "primary_model_file": "models/m1/catboost_m1_D_balanced_final.cbm",
+  "outer_cv": "StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=42), groups=group_key(scenario_class), 65 groups",
+  "inner_cv": "StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=1000+fold*10) within outer train",
+  "threshold_policy": "raw 0.5 reference; inner_threshold selected only on inner group-OOF of outer train; no outer-test threshold tuning",
+  "calibration_policy": "Platt scaling fitted on inner group-OOF logits of outer train only; evaluated on outer test",
+  "n_boot": 1000,
+  "models": [
+    "catboost_A2",
+    "catboost_B2",
+    "catboost_C2",
+    "catboost_D",
+    "catboost_C2_balanced",
+    "catboost_D_balanced",
+    "random_forest_C2",
+    "random_forest_D"
+  ],
+  "n_windows": 160,
+  "n_leak": 30,
+  "runtime_s": 242.1823219000362
+}

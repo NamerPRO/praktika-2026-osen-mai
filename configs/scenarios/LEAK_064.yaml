@@ -1,0 +1,24 @@
+scenario_id: LEAK_064
+scenario_type: leak
+scenario_class: heap_retention
+entrypoint: apps.leak.Leak064
+leak_types:
+  - Observer Leak
+description: "Observer Leak с крупным состоянием"
+expected_behavior: "быстрый рост"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G1: крутой наклон"
+retention_mechanism: "слушатель на долгоживущем окне захватывает состояние и не снимается"
+classification_rationale: "не снятый listener удерживает захваченный объект"
+combination: "single:ObserverLeak"
+parameters:
+  stateMiB: 8
+load:
+  base_rps: 30.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - ObserverLeak
+seed: 1088

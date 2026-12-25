@@ -1,0 +1,25 @@
+scenario_id: LEAK_033
+scenario_type: leak
+scenario_class: unbounded_growth
+entrypoint: apps.leak.Leak033
+leak_types:
+  - Cache Key Problems
+description: "Cache Key Problems с малым пространством ключей"
+expected_behavior: "все ключи мутируют, кэш растёт без повторного использования"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G2: дубликаты ключей; G1: рост"
+retention_mechanism: "мутирующий ключ ломает равенство, кэш наполняется дубликатами"
+classification_rationale: "нужное значение не находится, кэш бесконтрольно растёт"
+combination: "single:CacheKeyProblems"
+parameters:
+  bucket: 1000
+  valueKiB: 64
+load:
+  base_rps: 80.0
+  base_concurrency: 6.0
+profile: constant
+mechanisms:
+  - CacheKeyProblems
+seed: 561

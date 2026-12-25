@@ -1,0 +1,24 @@
+scenario_id: LEAK_092
+scenario_type: leak
+scenario_class: unbounded_growth
+entrypoint: apps.leak.Leak092
+leak_types:
+  - High-Cardinality Tags
+description: "High-Cardinality Tags со ступенчатым ростом нагрузки"
+expected_behavior: "ступенчатый рост числа метрических серий"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: step
+expected_detection_characteristics: "G1: ступенчатый тренд; G2: рост реестра"
+retention_mechanism: "реестр метрик с уникальным значением тега на запрос"
+classification_rationale: "число временных серий растёт неограниченно"
+combination: "single:HighCardinalityTags"
+parameters:
+  seriesPerRequest: 100
+load:
+  base_rps: 70.0
+  base_concurrency: 4.0
+profile: step
+mechanisms:
+  - HighCardinalityTags
+seed: 1564

@@ -1,0 +1,29 @@
+scenario_id: BENIGN_098
+scenario_type: benign
+scenario_class: benign_spike_release
+entrypoint: apps.benign.Benign098
+leak_types:
+  []
+description: "Комбинация: пики + слабые и мягкие ссылки"
+expected_behavior: "пики с освобождением, ссылки чистятся"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: spike_release
+expected_detection_characteristics: "стабильно"
+retention_mechanism: "временный большой пик с последующим освобождением + слабые ссылки: объекты освобождаются сразу + SoftReference-кэш освобождается под давлением"
+classification_rationale: "heap возвращается к базовому уровню | собранные ссылки не удерживают память | записи вычищаются, объём ограничен"
+combination: "TempSpikeThenRelease, WeakRefUsage, SoftRefRelease"
+parameters:
+  cooldownSec: 30
+  spikeMiB: 48
+  valueKiB: 32
+  valueKiB: 64
+load:
+  base_rps: 50.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - TempSpikeThenRelease
+  - WeakRefUsage
+  - SoftRefRelease
+seed: 2666

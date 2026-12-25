@@ -1,0 +1,24 @@
+scenario_id: LEAK_071
+scenario_type: leak
+scenario_class: pressure_dependent_retention
+entrypoint: apps.leak.Leak071
+leak_types:
+  - SoftReference Cache
+description: "SoftReference Cache без вытеснения"
+expected_behavior: "удержание зависит от давления heap; JVM очищает soft-ссылки под давлением"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G1: рост до давления, затем возможна очистка"
+retention_mechanism: "SoftReference-кэш без вытеснения"
+classification_rationale: "записи освобождаются только под давлением, структура растёт"
+combination: "single:SoftRefCacheAbuse"
+parameters:
+  valueKiB: 128
+load:
+  base_rps: 50.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - SoftRefCacheAbuse
+seed: 1207

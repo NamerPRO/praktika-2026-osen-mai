@@ -1,0 +1,53 @@
+{
+  "n_rows": 228,
+  "n_features": 862,
+  "n_benign_label": 127,
+  "n_leak_label": 101,
+  "scenario_type_counts": {
+    "benign": 111,
+    "leak": 101,
+    "non_leak_transient": 7,
+    "non_leak_bounded": 5,
+    "resource_exhaustion": 4
+  },
+  "source_group_counts": {
+    "benign_pkg": 100,
+    "leak_pkg": 100,
+    "newtests_pkg": 10,
+    "metaspace_pkg": 9,
+    "nativemem_pkg": 9
+  },
+  "analysis_source_counts": {
+    "old_catalog": 200,
+    "newtests_pkg": 10,
+    "metaspace_pkg": 9,
+    "nativemem_pkg": 9
+  },
+  "family_count": 26,
+  "mechanism_count": 134,
+  "feature_nan_fraction_overall": 0.018561484918793503,
+  "n_features_all_nan": 9,
+  "n_features_with_any_nan": 28,
+  "service_feature_overlap": [],
+  "waves": [
+    "col_20261220_full_w01",
+    "col_20261220_full_w02",
+    "col_20261220_full_w03",
+    "col_20261220_full_w04",
+    "col_20261220_full_w05",
+    "col_20261220_full_w06",
+    "col_20261220_full_w07",
+    "col_20261220_full_w08",
+    "col_20261220_full_w09",
+    "col_20261220_full_w10",
+    "col_20261220_full_w11",
+    "col_20261220_full_w12",
+    "col_20261220_full_w13",
+    "col_20261220_full_w14",
+    "col_20261220_full_w15",
+    "col_20261220_full_w16",
+    "col_20261220_full_w17",
+    "col_20261220_full_w18"
+  ],
+  "runtime_s": 48.0
+}

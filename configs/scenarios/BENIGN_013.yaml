@@ -1,0 +1,25 @@
+scenario_id: BENIGN_013
+scenario_type: benign
+scenario_class: benign_bounded_cache
+entrypoint: apps.benign.Benign013
+leak_types:
+  []
+description: "Легитимный рост кэша до малой ёмкости"
+expected_behavior: "быстрый выход на плато"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: fill_then_flat
+expected_detection_characteristics: "G1: ранний рост, затем плато"
+retention_mechanism: "кэш заполняется до проектной ёмкости и стабилизируется"
+classification_rationale: "легитимный рост до плато, затем без роста"
+combination: "single:LegitCacheGrowthPlateau"
+parameters:
+  plateauEntries: 20000
+  valueKiB: 8
+load:
+  base_rps: 60.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - LegitCacheGrowthPlateau
+seed: 1221

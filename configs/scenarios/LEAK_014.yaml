@@ -1,0 +1,24 @@
+scenario_id: LEAK_014
+scenario_type: leak
+scenario_class: unbounded_growth
+entrypoint: apps.leak.Leak014
+leak_types:
+  - Unbounded Key Set
+description: "Unbounded Key Set: фильтр идемпотентности без политики вытеснения"
+expected_behavior: "множество растёт неограниченно; это не утечка ссылки, а рост структуры"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G1: рост; детектор должен отметить отсутствие вытеснения"
+retention_mechanism: "множество ключей идемпотентности без лимита и TTL"
+classification_rationale: "это не утечка ссылки, а неограниченный рост структуры"
+combination: "single:UnboundedKeySet"
+parameters:
+  keysPerRequest: 20
+load:
+  base_rps: 80.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - UnboundedKeySet
+seed: 238

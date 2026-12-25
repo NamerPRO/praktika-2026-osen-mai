@@ -1,0 +1,5534 @@
+{
+  "corpus": "a_bullet_reverse_f6_stress_20261222",
+  "validated_at_utc": "2026-12-22T16:38:14.320226+00:00",
+  "criteria": [
+    "exit_code == 0 from batch_summary.json",
+    "bundle.json, result.json, info.json exist and parse",
+    "bundle.schemaVersion == 2",
+    "1500 <= recording.durationSec <= 2500",
+    "request_errors == 0 across all stateStats rows",
+    "collectionErrors empty in bundle and result.dataQuality",
+    "no OutOfMemoryError in logs",
+    "no safety stop (heap peak < 460.8 MiB, no request plateau, leak retention target reached)",
+    "G1.status INSUFFICIENT/DEGRADED is NOT an invalidity reason"
+  ],
+  "manifest": {
+    "ok": true,
+    "errors": [],
+    "scenario_count": 90,
+    "counts": {
+      "benign": 45,
+      "leak": 45
+    }
+  },
+  "summary": {
+    "total": 90,
+    "valid": 90,
+    "invalid": 0,
+    "all_valid": true,
+    "by_domain_label": {
+      "heap/benign": {
+        "total": 15,
+        "valid": 15
+      },
+      "heap/leak": {
+        "total": 15,
+        "valid": 15
+      },
+      "metaspace/benign": {
+        "total": 15,
+        "valid": 15
+      },
+      "metaspace/leak": {
+        "total": 15,
+        "valid": 15
+      },
+      "native/benign": {
+        "total": 15,
+        "valid": 15
+      },
+      "native/leak": {
+        "total": 15,
+        "valid": 15
+      }
+    },
+    "g1_status_counts": {
+      "DEGRADED": 90
+    },
+    "globalStatus_counts": {
+      "OK": 90
+    }
+  },
+  "reruns": [],
+  "scenarios": [
+    {
+      "batch": "col_absth_rev_20261222_w01",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w01\\apps.a_bullet_reverse_f6_stress_20261222.HeapBenign01",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_HEAP_BENIGN_01",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.HeapBenign01",
+      "domain": "heap",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1799.477,
+      "requests_total": 72051,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 7,
+      "gc_names": {
+        "G1New": 7
+      },
+      "g1_new_bundle": 7,
+      "g1_new_bundle_compat": 7,
+      "heap_peak_mib": 305.92,
+      "mean_alloc_mibps": 1.027,
+      "mean_f6": 0.002006,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1795,
+      "mechanisms_last": {
+        "HeapBenignMech": {
+          "variant": 1,
+          "bounded": true,
+          "cap": 64,
+          "churnBytes": 23040,
+          "requestsSeen": 72051
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w01"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w01/apps.a_bullet_reverse_f6_stress_20261222.HeapBenign01"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w01",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w01\\apps.a_bullet_reverse_f6_stress_20261222.HeapBenign02",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_HEAP_BENIGN_02",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.HeapBenign02",
+      "domain": "heap",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1799.474,
+      "requests_total": 79265,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 8,
+      "gc_names": {
+        "G1New": 8
+      },
+      "g1_new_bundle": 8,
+      "g1_new_bundle_compat": 8,
+      "heap_peak_mib": 306.59,
+      "mean_alloc_mibps": 1.0687,
+      "mean_f6": 0.002087,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1794,
+      "mechanisms_last": {
+        "HeapBenignMech": {
+          "variant": 2,
+          "bounded": true,
+          "cap": 128,
+          "churnBytes": 21880,
+          "requestsSeen": 79265
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w01"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w01/apps.a_bullet_reverse_f6_stress_20261222.HeapBenign02"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w01",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w01\\apps.a_bullet_reverse_f6_stress_20261222.HeapBenign03",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_HEAP_BENIGN_03",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.HeapBenign03",
+      "domain": "heap",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1800.462,
+      "requests_total": 86657,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 7,
+      "gc_names": {
+        "G1New": 7
+      },
+      "g1_new_bundle": 7,
+      "g1_new_bundle_compat": 7,
+      "heap_peak_mib": 306.11,
+      "mean_alloc_mibps": 1.1056,
+      "mean_f6": 0.002159,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1795,
+      "mechanisms_last": {
+        "HeapBenignMech": {
+          "variant": 3,
+          "bounded": true,
+          "cap": 96,
+          "churnBytes": 20904,
+          "requestsSeen": 86657
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w01"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w01/apps.a_bullet_reverse_f6_stress_20261222.HeapBenign03"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w02",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w02\\apps.a_bullet_reverse_f6_stress_20261222.HeapBenign04",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_HEAP_BENIGN_04",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.HeapBenign04",
+      "domain": "heap",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1800.103,
+      "requests_total": 93684,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 8,
+      "gc_names": {
+        "G1New": 8
+      },
+      "g1_new_bundle": 8,
+      "g1_new_bundle_compat": 8,
+      "heap_peak_mib": 306.32,
+      "mean_alloc_mibps": 1.1467,
+      "mean_f6": 0.00224,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1787,
+      "mechanisms_last": {
+        "HeapBenignMech": {
+          "variant": 4,
+          "bounded": true,
+          "cap": 128,
+          "churnBytes": 20088,
+          "requestsSeen": 93684
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w02"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w02/apps.a_bullet_reverse_f6_stress_20261222.HeapBenign04"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w02",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w02\\apps.a_bullet_reverse_f6_stress_20261222.HeapBenign05",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_HEAP_BENIGN_05",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.HeapBenign05",
+      "domain": "heap",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1799.291,
+      "requests_total": 119017,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 8,
+      "gc_names": {
+        "G1New": 8
+      },
+      "g1_new_bundle": 8,
+      "g1_new_bundle_compat": 8,
+      "heap_peak_mib": 307.76,
+      "mean_alloc_mibps": 1.1872,
+      "mean_f6": 0.002319,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1787,
+      "mechanisms_last": {
+        "HeapBenignMech": {
+          "variant": 5,
+          "bounded": true,
+          "cap": 256,
+          "churnBytes": 16424,
+          "requestsSeen": 119017
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w02"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w02/apps.a_bullet_reverse_f6_stress_20261222.HeapBenign05"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w03",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w03\\apps.a_bullet_reverse_f6_stress_20261222.HeapBenign06",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_HEAP_BENIGN_06",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.HeapBenign06",
+      "domain": "heap",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1799.544,
+      "requests_total": 108072,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 8,
+      "gc_names": {
+        "G1New": 8
+      },
+      "g1_new_bundle": 8,
+      "g1_new_bundle_compat": 8,
+      "heap_peak_mib": 305.74,
+      "mean_alloc_mibps": 1.2242,
+      "mean_f6": 0.002391,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1794,
+      "mechanisms_last": {
+        "HeapBenignMech": {
+          "variant": 6,
+          "bounded": true,
+          "cap": 8,
+          "churnBytes": 18776,
+          "requestsSeen": 108072
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w03"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w03/apps.a_bullet_reverse_f6_stress_20261222.HeapBenign06"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w03",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w03\\apps.a_bullet_reverse_f6_stress_20261222.HeapBenign07",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_HEAP_BENIGN_07",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.HeapBenign07",
+      "domain": "heap",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1799.54,
+      "requests_total": 115320,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 9,
+      "gc_names": {
+        "G1New": 9
+      },
+      "g1_new_bundle": 9,
+      "g1_new_bundle_compat": 9,
+      "heap_peak_mib": 306.06,
+      "mean_alloc_mibps": 1.2643,
+      "mean_f6": 0.002469,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1794,
+      "mechanisms_last": {
+        "HeapBenignMech": {
+          "variant": 7,
+          "bounded": true,
+          "cap": 96,
+          "churnBytes": 18240,
+          "requestsSeen": 115320
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w03"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w03/apps.a_bullet_reverse_f6_stress_20261222.HeapBenign07"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w04",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w04\\apps.a_bullet_reverse_f6_stress_20261222.HeapBenign08",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_HEAP_BENIGN_08",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.HeapBenign08",
+      "domain": "heap",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1799.537,
+      "requests_total": 68446,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 7,
+      "gc_names": {
+        "G1New": 7
+      },
+      "g1_new_bundle": 7,
+      "g1_new_bundle_compat": 7,
+      "heap_peak_mib": 306.1,
+      "mean_alloc_mibps": 1.0567,
+      "mean_f6": 0.002064,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1794,
+      "mechanisms_last": {
+        "HeapBenignMech": {
+          "variant": 8,
+          "bounded": true,
+          "cap": 64,
+          "churnBytes": 25064,
+          "requestsSeen": 68446
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w04"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w04/apps.a_bullet_reverse_f6_stress_20261222.HeapBenign08"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w04",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w04\\apps.a_bullet_reverse_f6_stress_20261222.HeapBenign09",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_HEAP_BENIGN_09",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.HeapBenign09",
+      "domain": "heap",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1798.519,
+      "requests_total": 75644,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 8,
+      "gc_names": {
+        "G1New": 8
+      },
+      "g1_new_bundle": 8,
+      "g1_new_bundle_compat": 8,
+      "heap_peak_mib": 306.11,
+      "mean_alloc_mibps": 1.0966,
+      "mean_f6": 0.002142,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1793,
+      "mechanisms_last": {
+        "HeapBenignMech": {
+          "variant": 9,
+          "bounded": true,
+          "cap": 128,
+          "churnBytes": 23648,
+          "requestsSeen": 75644
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w04"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w04/apps.a_bullet_reverse_f6_stress_20261222.HeapBenign09"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w05",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w05\\apps.a_bullet_reverse_f6_stress_20261222.HeapBenign10",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_HEAP_BENIGN_10",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.HeapBenign10",
+      "domain": "heap",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1799.505,
+      "requests_total": 84511,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 8,
+      "gc_names": {
+        "G1New": 8
+      },
+      "g1_new_bundle": 8,
+      "g1_new_bundle_compat": 8,
+      "heap_peak_mib": 305.67,
+      "mean_alloc_mibps": 1.1349,
+      "mean_f6": 0.002217,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1794,
+      "mechanisms_last": {
+        "HeapBenignMech": {
+          "variant": 10,
+          "bounded": true,
+          "cap": 2,
+          "churnBytes": 22040,
+          "requestsSeen": 84511
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w05"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w05/apps.a_bullet_reverse_f6_stress_20261222.HeapBenign10"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w05",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w05\\apps.a_bullet_reverse_f6_stress_20261222.HeapBenign11",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_HEAP_BENIGN_11",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.HeapBenign11",
+      "domain": "heap",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1799.519,
+      "requests_total": 90086,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 8,
+      "gc_names": {
+        "G1New": 8
+      },
+      "g1_new_bundle": 8,
+      "g1_new_bundle_compat": 8,
+      "heap_peak_mib": 305.63,
+      "mean_alloc_mibps": 1.1739,
+      "mean_f6": 0.002293,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1794,
+      "mechanisms_last": {
+        "HeapBenignMech": {
+          "variant": 11,
+          "bounded": true,
+          "cap": 64,
+          "churnBytes": 21504,
+          "requestsSeen": 90086
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w05"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w05/apps.a_bullet_reverse_f6_stress_20261222.HeapBenign11"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w06",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w06\\apps.a_bullet_reverse_f6_stress_20261222.HeapBenign12",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_HEAP_BENIGN_12",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.HeapBenign12",
+      "domain": "heap",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1799.506,
+      "requests_total": 97267,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 8,
+      "gc_names": {
+        "G1New": 8
+      },
+      "g1_new_bundle": 8,
+      "g1_new_bundle_compat": 8,
+      "heap_peak_mib": 307.36,
+      "mean_alloc_mibps": 1.214,
+      "mean_f6": 0.002371,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1794,
+      "mechanisms_last": {
+        "HeapBenignMech": {
+          "variant": 12,
+          "bounded": true,
+          "cap": 2,
+          "churnBytes": 20672,
+          "requestsSeen": 97267
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w06"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w06/apps.a_bullet_reverse_f6_stress_20261222.HeapBenign12"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w06",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w06\\apps.a_bullet_reverse_f6_stress_20261222.HeapBenign13",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_HEAP_BENIGN_13",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.HeapBenign13",
+      "domain": "heap",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1799.52,
+      "requests_total": 104482,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 9,
+      "gc_names": {
+        "G1New": 9
+      },
+      "g1_new_bundle": 9,
+      "g1_new_bundle_compat": 9,
+      "heap_peak_mib": 306.11,
+      "mean_alloc_mibps": 1.2578,
+      "mean_f6": 0.002457,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1794,
+      "mechanisms_last": {
+        "HeapBenignMech": {
+          "variant": 13,
+          "bounded": true,
+          "cap": 96,
+          "churnBytes": 19952,
+          "requestsSeen": 104482
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w06"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w06/apps.a_bullet_reverse_f6_stress_20261222.HeapBenign13"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w07",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w07\\apps.a_bullet_reverse_f6_stress_20261222.HeapBenign14",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_HEAP_BENIGN_14",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.HeapBenign14",
+      "domain": "heap",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1799.63,
+      "requests_total": 128441,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 9,
+      "gc_names": {
+        "G1New": 9
+      },
+      "g1_new_bundle": 9,
+      "g1_new_bundle_compat": 9,
+      "heap_peak_mib": 307.04,
+      "mean_alloc_mibps": 1.2929,
+      "mean_f6": 0.002525,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1791,
+      "mechanisms_last": {
+        "HeapBenignMech": {
+          "variant": 14,
+          "bounded": true,
+          "cap": 48,
+          "churnBytes": 16800,
+          "requestsSeen": 128441
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w07"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w07/apps.a_bullet_reverse_f6_stress_20261222.HeapBenign14"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w07",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w07\\apps.a_bullet_reverse_f6_stress_20261222.HeapBenign15",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_HEAP_BENIGN_15",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.HeapBenign15",
+      "domain": "heap",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1798.682,
+      "requests_total": 81053,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 8,
+      "gc_names": {
+        "G1New": 8
+      },
+      "g1_new_bundle": 8,
+      "g1_new_bundle_compat": 8,
+      "heap_peak_mib": 305.99,
+      "mean_alloc_mibps": 1.1247,
+      "mean_f6": 0.002197,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1791,
+      "mechanisms_last": {
+        "HeapBenignMech": {
+          "variant": 15,
+          "bounded": true,
+          "cap": 64,
+          "churnBytes": 22752,
+          "requestsSeen": 81053
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w07"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w07/apps.a_bullet_reverse_f6_stress_20261222.HeapBenign15"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w01",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w01\\apps.a_bullet_reverse_f6_stress_20261222.HeapLeak01",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_HEAP_LEAK_01",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.HeapLeak01",
+      "domain": "heap",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1799.451,
+      "requests_total": 151251,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 14,
+      "gc_names": {
+        "G1New": 18
+      },
+      "g1_new_bundle": 18,
+      "g1_new_bundle_compat": 18,
+      "heap_peak_mib": 312.61,
+      "mean_alloc_mibps": 2.7033,
+      "mean_f6": 0.00528,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "heap retainedMiB=24 target=24.0",
+      "stateStats_rows": 1794,
+      "mechanisms_last": {
+        "HeapLeakMech": {
+          "variant": 1,
+          "targetMiB": 24,
+          "retainedMiB": 24,
+          "units": 384,
+          "driver": "request"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w01"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w01/apps.a_bullet_reverse_f6_stress_20261222.HeapLeak01"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w01",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w01\\apps.a_bullet_reverse_f6_stress_20261222.HeapLeak02",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_HEAP_LEAK_02",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.HeapLeak02",
+      "domain": "heap",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1798.473,
+      "requests_total": 165693,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 14,
+      "gc_names": {
+        "G1New": 18
+      },
+      "g1_new_bundle": 18,
+      "g1_new_bundle_compat": 18,
+      "heap_peak_mib": 311.8,
+      "mean_alloc_mibps": 2.7831,
+      "mean_f6": 0.005436,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "heap retainedMiB=25 target=25.0",
+      "stateStats_rows": 1794,
+      "mechanisms_last": {
+        "HeapLeakMech": {
+          "variant": 2,
+          "targetMiB": 25,
+          "retainedMiB": 25,
+          "units": 400,
+          "driver": "request"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w01"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w01/apps.a_bullet_reverse_f6_stress_20261222.HeapLeak02"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w02",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w02\\apps.a_bullet_reverse_f6_stress_20261222.HeapLeak03",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_HEAP_LEAK_03",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.HeapLeak03",
+      "domain": "heap",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1799.254,
+      "requests_total": 194464,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 16,
+      "gc_names": {
+        "G1New": 19
+      },
+      "g1_new_bundle": 19,
+      "g1_new_bundle_compat": 19,
+      "heap_peak_mib": 314.11,
+      "mean_alloc_mibps": 2.8615,
+      "mean_f6": 0.005589,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "heap retainedMiB=26 target=26.0",
+      "stateStats_rows": 1786,
+      "mechanisms_last": {
+        "HeapLeakMech": {
+          "variant": 3,
+          "targetMiB": 26,
+          "retainedMiB": 26,
+          "units": 832,
+          "driver": "request"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w02"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w02/apps.a_bullet_reverse_f6_stress_20261222.HeapLeak03"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w02",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w02\\apps.a_bullet_reverse_f6_stress_20261222.HeapLeak04",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_HEAP_LEAK_04",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.HeapLeak04",
+      "domain": "heap",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1799.301,
+      "requests_total": 232926,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 17,
+      "gc_names": {
+        "G1New": 19
+      },
+      "g1_new_bundle": 19,
+      "g1_new_bundle_compat": 19,
+      "heap_peak_mib": 314.12,
+      "mean_alloc_mibps": 2.9423,
+      "mean_f6": 0.005747,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "heap retainedMiB=28 target=28.0",
+      "stateStats_rows": 1787,
+      "mechanisms_last": {
+        "HeapLeakMech": {
+          "variant": 4,
+          "targetMiB": 28,
+          "retainedMiB": 28,
+          "units": 896,
+          "driver": "request"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w02"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w02/apps.a_bullet_reverse_f6_stress_20261222.HeapLeak04"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w02",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w02\\apps.a_bullet_reverse_f6_stress_20261222.HeapLeak05",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_HEAP_LEAK_05",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.HeapLeak05",
+      "domain": "heap",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1799.305,
+      "requests_total": 208951,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 16,
+      "gc_names": {
+        "G1New": 20
+      },
+      "g1_new_bundle": 20,
+      "g1_new_bundle_compat": 20,
+      "heap_peak_mib": 316.05,
+      "mean_alloc_mibps": 3.0204,
+      "mean_f6": 0.005899,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "heap retainedMiB=30 target=30.0",
+      "stateStats_rows": 1787,
+      "mechanisms_last": {
+        "HeapLeakMech": {
+          "variant": 5,
+          "targetMiB": 30,
+          "retainedMiB": 30,
+          "units": 1920,
+          "driver": "request"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w02"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w02/apps.a_bullet_reverse_f6_stress_20261222.HeapLeak05"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w03",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w03\\apps.a_bullet_reverse_f6_stress_20261222.HeapLeak06",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_HEAP_LEAK_06",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.HeapLeak06",
+      "domain": "heap",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1800.539,
+      "requests_total": 223363,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 17,
+      "gc_names": {
+        "G1New": 21
+      },
+      "g1_new_bundle": 21,
+      "g1_new_bundle_compat": 21,
+      "heap_peak_mib": 321.43,
+      "mean_alloc_mibps": 3.1008,
+      "mean_f6": 0.006056,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "heap retainedMiB=32 target=32.0",
+      "stateStats_rows": 1794,
+      "mechanisms_last": {
+        "HeapLeakMech": {
+          "variant": 6,
+          "targetMiB": 32,
+          "retainedMiB": 32,
+          "units": 8192,
+          "driver": "step"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w03"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w03/apps.a_bullet_reverse_f6_stress_20261222.HeapLeak06"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w03",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w03\\apps.a_bullet_reverse_f6_stress_20261222.HeapLeak07",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_HEAP_LEAK_07",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.HeapLeak07",
+      "domain": "heap",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1800.547,
+      "requests_total": 237857,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 17,
+      "gc_names": {
+        "G1New": 20
+      },
+      "g1_new_bundle": 20,
+      "g1_new_bundle_compat": 20,
+      "heap_peak_mib": 320.52,
+      "mean_alloc_mibps": 3.1814,
+      "mean_f6": 0.006214,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "heap retainedMiB=34 target=34.0",
+      "stateStats_rows": 1794,
+      "mechanisms_last": {
+        "HeapLeakMech": {
+          "variant": 7,
+          "targetMiB": 34,
+          "retainedMiB": 34,
+          "units": 726,
+          "driver": "request"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w03"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w03/apps.a_bullet_reverse_f6_stress_20261222.HeapLeak07"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w04",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w04\\apps.a_bullet_reverse_f6_stress_20261222.HeapLeak08",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_HEAP_LEAK_08",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.HeapLeak08",
+      "domain": "heap",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1798.507,
+      "requests_total": 193372,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 15,
+      "gc_names": {
+        "G1New": 18
+      },
+      "g1_new_bundle": 18,
+      "g1_new_bundle_compat": 18,
+      "heap_peak_mib": 322.77,
+      "mean_alloc_mibps": 2.7502,
+      "mean_f6": 0.005372,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "heap retainedMiB=36 target=36.0",
+      "stateStats_rows": 1793,
+      "mechanisms_last": {
+        "HeapLeakMech": {
+          "variant": 8,
+          "targetMiB": 36,
+          "retainedMiB": 36,
+          "units": 1152,
+          "driver": "request"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w04"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w04/apps.a_bullet_reverse_f6_stress_20261222.HeapLeak08"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w04",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w04\\apps.a_bullet_reverse_f6_stress_20261222.HeapLeak09",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_HEAP_LEAK_09",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.HeapLeak09",
+      "domain": "heap",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1798.513,
+      "requests_total": 172897,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 18,
+      "gc_names": {
+        "G1New": 19
+      },
+      "g1_new_bundle": 19,
+      "g1_new_bundle_compat": 19,
+      "heap_peak_mib": 326.36,
+      "mean_alloc_mibps": 2.8293,
+      "mean_f6": 0.005526,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "heap retainedMiB=38 target=38.0",
+      "stateStats_rows": 1793,
+      "mechanisms_last": {
+        "HeapLeakMech": {
+          "variant": 9,
+          "targetMiB": 38,
+          "retainedMiB": 38,
+          "units": 304,
+          "driver": "step"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w04"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w04/apps.a_bullet_reverse_f6_stress_20261222.HeapLeak09"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w05",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w05\\apps.a_bullet_reverse_f6_stress_20261222.HeapLeak10",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_HEAP_LEAK_10",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.HeapLeak10",
+      "domain": "heap",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1799.564,
+      "requests_total": 206173,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 16,
+      "gc_names": {
+        "G1New": 19
+      },
+      "g1_new_bundle": 19,
+      "g1_new_bundle_compat": 19,
+      "heap_peak_mib": 327.73,
+      "mean_alloc_mibps": 2.9097,
+      "mean_f6": 0.005683,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "heap retainedMiB=40 target=40.0",
+      "stateStats_rows": 1794,
+      "mechanisms_last": {
+        "HeapLeakMech": {
+          "variant": 10,
+          "targetMiB": 40,
+          "retainedMiB": 40,
+          "units": 10240,
+          "driver": "request"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w05"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w05/apps.a_bullet_reverse_f6_stress_20261222.HeapLeak10"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w05",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w05\\apps.a_bullet_reverse_f6_stress_20261222.HeapLeak11",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_HEAP_LEAK_11",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.HeapLeak11",
+      "domain": "heap",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1799.565,
+      "requests_total": 201796,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 16,
+      "gc_names": {
+        "G1New": 20
+      },
+      "g1_new_bundle": 20,
+      "g1_new_bundle_compat": 20,
+      "heap_peak_mib": 332.82,
+      "mean_alloc_mibps": 2.9888,
+      "mean_f6": 0.005838,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "heap retainedMiB=42 target=42.0",
+      "stateStats_rows": 1794,
+      "mechanisms_last": {
+        "HeapLeakMech": {
+          "variant": 11,
+          "targetMiB": 42,
+          "retainedMiB": 42,
+          "units": 10752,
+          "driver": "request"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w05"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w05/apps.a_bullet_reverse_f6_stress_20261222.HeapLeak11"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w06",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w06\\apps.a_bullet_reverse_f6_stress_20261222.HeapLeak12",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_HEAP_LEAK_12",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.HeapLeak12",
+      "domain": "heap",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1800.488,
+      "requests_total": 216117,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 17,
+      "gc_names": {
+        "G1New": 21
+      },
+      "g1_new_bundle": 21,
+      "g1_new_bundle_compat": 21,
+      "heap_peak_mib": 330.43,
+      "mean_alloc_mibps": 3.1027,
+      "mean_f6": 0.00606,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "heap retainedMiB=44 target=44.0",
+      "stateStats_rows": 1794,
+      "mechanisms_last": {
+        "HeapLeakMech": {
+          "variant": 12,
+          "targetMiB": 44,
+          "retainedMiB": 44,
+          "units": 2816,
+          "driver": "step"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w06"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w06/apps.a_bullet_reverse_f6_stress_20261222.HeapLeak12"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w06",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w06\\apps.a_bullet_reverse_f6_stress_20261222.HeapLeak13",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_HEAP_LEAK_13",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.HeapLeak13",
+      "domain": "heap",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1798.559,
+      "requests_total": 262123,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 18,
+      "gc_names": {
+        "G1New": 21
+      },
+      "g1_new_bundle": 21,
+      "g1_new_bundle_compat": 21,
+      "heap_peak_mib": 336.35,
+      "mean_alloc_mibps": 3.1492,
+      "mean_f6": 0.006151,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "heap retainedMiB=46 target=46.0",
+      "stateStats_rows": 1793,
+      "mechanisms_last": {
+        "HeapLeakMech": {
+          "variant": 13,
+          "targetMiB": 46,
+          "retainedMiB": 46,
+          "units": 23552,
+          "driver": "request"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w06"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w06/apps.a_bullet_reverse_f6_stress_20261222.HeapLeak13"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w07",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w07\\apps.a_bullet_reverse_f6_stress_20261222.HeapLeak14",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_HEAP_LEAK_14",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.HeapLeak14",
+      "domain": "heap",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1799.707,
+      "requests_total": 244971,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 21,
+      "gc_names": {
+        "G1New": 21
+      },
+      "g1_new_bundle": 21,
+      "g1_new_bundle_compat": 21,
+      "heap_peak_mib": 341.36,
+      "mean_alloc_mibps": 3.2269,
+      "mean_f6": 0.006303,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "heap retainedMiB=47 target=47.0",
+      "stateStats_rows": 1791,
+      "mechanisms_last": {
+        "HeapLeakMech": {
+          "variant": 14,
+          "targetMiB": 47,
+          "retainedMiB": 47,
+          "units": 188,
+          "driver": "request"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w07"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w07/apps.a_bullet_reverse_f6_stress_20261222.HeapLeak14"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w07",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w07\\apps.a_bullet_reverse_f6_stress_20261222.HeapLeak15",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_HEAP_LEAK_15",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.HeapLeak15",
+      "domain": "heap",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1799.671,
+      "requests_total": 252244,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 17,
+      "gc_names": {
+        "G1New": 22
+      },
+      "g1_new_bundle": 22,
+      "g1_new_bundle_compat": 22,
+      "heap_peak_mib": 339.92,
+      "mean_alloc_mibps": 3.2671,
+      "mean_f6": 0.006381,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "heap retainedMiB=48 target=48.0",
+      "stateStats_rows": 1791,
+      "mechanisms_last": {
+        "HeapLeakMech": {
+          "variant": 15,
+          "targetMiB": 48,
+          "retainedMiB": 48,
+          "units": 12288,
+          "driver": "step"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w07"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w07/apps.a_bullet_reverse_f6_stress_20261222.HeapLeak15"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w01",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w01\\apps.a_bullet_reverse_f6_stress_20261222.MetaBenign01",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_METASPACE_BENIGN_01",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.MetaBenign01",
+      "domain": "metaspace",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1799.495,
+      "requests_total": 72052,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 7,
+      "gc_names": {
+        "G1New": 7
+      },
+      "g1_new_bundle": 7,
+      "g1_new_bundle_compat": 7,
+      "heap_peak_mib": 305.98,
+      "mean_alloc_mibps": 1.028,
+      "mean_f6": 0.002008,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1795,
+      "mechanisms_last": {
+        "MetaBenignMech": {
+          "variant": 1,
+          "bounded": true,
+          "cap": 32,
+          "classesDefinedTotal": 600,
+          "requestsSeen": 72052
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w01"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w01/apps.a_bullet_reverse_f6_stress_20261222.MetaBenign01"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w01",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w01\\apps.a_bullet_reverse_f6_stress_20261222.MetaBenign02",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_METASPACE_BENIGN_02",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.MetaBenign02",
+      "domain": "metaspace",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1799.424,
+      "requests_total": 79476,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 6,
+      "gc_names": {
+        "G1New": 6
+      },
+      "g1_new_bundle": 6,
+      "g1_new_bundle_compat": 6,
+      "heap_peak_mib": 305.83,
+      "mean_alloc_mibps": 1.0673,
+      "mean_f6": 0.002084,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1795,
+      "mechanisms_last": {
+        "MetaBenignMech": {
+          "variant": 2,
+          "bounded": true,
+          "cap": 64,
+          "classesDefinedTotal": 496,
+          "requestsSeen": 79476
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w01"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w01/apps.a_bullet_reverse_f6_stress_20261222.MetaBenign02"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w02",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w02\\apps.a_bullet_reverse_f6_stress_20261222.MetaBenign03",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_METASPACE_BENIGN_03",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.MetaBenign03",
+      "domain": "metaspace",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1799.331,
+      "requests_total": 86441,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 8,
+      "gc_names": {
+        "G1New": 8
+      },
+      "g1_new_bundle": 8,
+      "g1_new_bundle_compat": 8,
+      "heap_peak_mib": 305.76,
+      "mean_alloc_mibps": 1.1052,
+      "mean_f6": 0.002159,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1787,
+      "mechanisms_last": {
+        "MetaBenignMech": {
+          "variant": 3,
+          "bounded": true,
+          "cap": 128,
+          "classesDefinedTotal": 128,
+          "requestsSeen": 86441
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w02"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w02/apps.a_bullet_reverse_f6_stress_20261222.MetaBenign03"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w02",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w02\\apps.a_bullet_reverse_f6_stress_20261222.MetaBenign04",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_METASPACE_BENIGN_04",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.MetaBenign04",
+      "domain": "metaspace",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1798.267,
+      "requests_total": 93636,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 8,
+      "gc_names": {
+        "G1New": 8
+      },
+      "g1_new_bundle": 8,
+      "g1_new_bundle_compat": 8,
+      "heap_peak_mib": 305.98,
+      "mean_alloc_mibps": 1.1445,
+      "mean_f6": 0.002235,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1787,
+      "mechanisms_last": {
+        "MetaBenignMech": {
+          "variant": 4,
+          "bounded": true,
+          "cap": 256,
+          "classesDefinedTotal": 256,
+          "requestsSeen": 93636
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w02"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w02/apps.a_bullet_reverse_f6_stress_20261222.MetaBenign04"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w03",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w03\\apps.a_bullet_reverse_f6_stress_20261222.MetaBenign05",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_METASPACE_BENIGN_05",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.MetaBenign05",
+      "domain": "metaspace",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1799.503,
+      "requests_total": 102884,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 8,
+      "gc_names": {
+        "G1New": 8
+      },
+      "g1_new_bundle": 8,
+      "g1_new_bundle_compat": 8,
+      "heap_peak_mib": 305.89,
+      "mean_alloc_mibps": 1.1853,
+      "mean_f6": 0.002315,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1794,
+      "mechanisms_last": {
+        "MetaBenignMech": {
+          "variant": 5,
+          "bounded": true,
+          "cap": 48,
+          "classesDefinedTotal": 643,
+          "requestsSeen": 102884
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w03"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w03/apps.a_bullet_reverse_f6_stress_20261222.MetaBenign05"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w03",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w03\\apps.a_bullet_reverse_f6_stress_20261222.MetaBenign06",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_METASPACE_BENIGN_06",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.MetaBenign06",
+      "domain": "metaspace",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1798.54,
+      "requests_total": 108071,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 8,
+      "gc_names": {
+        "G1New": 8
+      },
+      "g1_new_bundle": 8,
+      "g1_new_bundle_compat": 8,
+      "heap_peak_mib": 306.01,
+      "mean_alloc_mibps": 1.2248,
+      "mean_f6": 0.002392,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1794,
+      "mechanisms_last": {
+        "MetaBenignMech": {
+          "variant": 6,
+          "bounded": true,
+          "cap": 48,
+          "classesDefinedTotal": 675,
+          "requestsSeen": 108071
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w03"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w03/apps.a_bullet_reverse_f6_stress_20261222.MetaBenign06"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w03",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w03\\apps.a_bullet_reverse_f6_stress_20261222.MetaBenign07",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_METASPACE_BENIGN_07",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.MetaBenign07",
+      "domain": "metaspace",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1800.533,
+      "requests_total": 115300,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 9,
+      "gc_names": {
+        "G1New": 9
+      },
+      "g1_new_bundle": 9,
+      "g1_new_bundle_compat": 9,
+      "heap_peak_mib": 306.0,
+      "mean_alloc_mibps": 1.2642,
+      "mean_f6": 0.002469,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1794,
+      "mechanisms_last": {
+        "MetaBenignMech": {
+          "variant": 7,
+          "bounded": true,
+          "cap": 64,
+          "classesDefinedTotal": 720,
+          "requestsSeen": 115300
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w03"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w03/apps.a_bullet_reverse_f6_stress_20261222.MetaBenign07"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w04",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w04\\apps.a_bullet_reverse_f6_stress_20261222.MetaBenign08",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_METASPACE_BENIGN_08",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.MetaBenign08",
+      "domain": "metaspace",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1799.476,
+      "requests_total": 68444,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 7,
+      "gc_names": {
+        "G1New": 7
+      },
+      "g1_new_bundle": 7,
+      "g1_new_bundle_compat": 7,
+      "heap_peak_mib": 305.48,
+      "mean_alloc_mibps": 1.0566,
+      "mean_f6": 0.002064,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1794,
+      "mechanisms_last": {
+        "MetaBenignMech": {
+          "variant": 8,
+          "bounded": true,
+          "cap": 8,
+          "classesDefinedTotal": 488,
+          "requestsSeen": 68444
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w04"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w04/apps.a_bullet_reverse_f6_stress_20261222.MetaBenign08"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w04",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w04\\apps.a_bullet_reverse_f6_stress_20261222.MetaBenign09",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_METASPACE_BENIGN_09",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.MetaBenign09",
+      "domain": "metaspace",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1798.5,
+      "requests_total": 86984,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 8,
+      "gc_names": {
+        "G1New": 8
+      },
+      "g1_new_bundle": 8,
+      "g1_new_bundle_compat": 8,
+      "heap_peak_mib": 305.97,
+      "mean_alloc_mibps": 1.0969,
+      "mean_f6": 0.002142,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1793,
+      "mechanisms_last": {
+        "MetaBenignMech": {
+          "variant": 9,
+          "bounded": true,
+          "cap": 24,
+          "classesDefinedTotal": 543,
+          "requestsSeen": 86984
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w04"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w04/apps.a_bullet_reverse_f6_stress_20261222.MetaBenign09"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w05",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w05\\apps.a_bullet_reverse_f6_stress_20261222.MetaBenign10",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_METASPACE_BENIGN_10",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.MetaBenign10",
+      "domain": "metaspace",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1800.535,
+      "requests_total": 82859,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 8,
+      "gc_names": {
+        "G1New": 8
+      },
+      "g1_new_bundle": 8,
+      "g1_new_bundle_compat": 8,
+      "heap_peak_mib": 306.08,
+      "mean_alloc_mibps": 1.1355,
+      "mean_f6": 0.002218,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1794,
+      "mechanisms_last": {
+        "MetaBenignMech": {
+          "variant": 10,
+          "bounded": true,
+          "cap": 64,
+          "classesDefinedTotal": 600,
+          "requestsSeen": 82859
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w05"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w05/apps.a_bullet_reverse_f6_stress_20261222.MetaBenign10"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w05",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w05\\apps.a_bullet_reverse_f6_stress_20261222.MetaBenign11",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_METASPACE_BENIGN_11",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.MetaBenign11",
+      "domain": "metaspace",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1799.488,
+      "requests_total": 90081,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 8,
+      "gc_names": {
+        "G1New": 8
+      },
+      "g1_new_bundle": 8,
+      "g1_new_bundle_compat": 8,
+      "heap_peak_mib": 305.95,
+      "mean_alloc_mibps": 1.1747,
+      "mean_f6": 0.002294,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1794,
+      "mechanisms_last": {
+        "MetaBenignMech": {
+          "variant": 11,
+          "bounded": true,
+          "cap": 32,
+          "classesDefinedTotal": 516,
+          "requestsSeen": 90081
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w05"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w05/apps.a_bullet_reverse_f6_stress_20261222.MetaBenign11"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w06",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w06\\apps.a_bullet_reverse_f6_stress_20261222.MetaBenign12",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_METASPACE_BENIGN_12",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.MetaBenign12",
+      "domain": "metaspace",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1798.482,
+      "requests_total": 97244,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 8,
+      "gc_names": {
+        "G1New": 8
+      },
+      "g1_new_bundle": 8,
+      "g1_new_bundle_compat": 8,
+      "heap_peak_mib": 305.92,
+      "mean_alloc_mibps": 1.2145,
+      "mean_f6": 0.002372,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1793,
+      "mechanisms_last": {
+        "MetaBenignMech": {
+          "variant": 12,
+          "bounded": true,
+          "cap": 96,
+          "classesDefinedTotal": 540,
+          "requestsSeen": 97244
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w06"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w06/apps.a_bullet_reverse_f6_stress_20261222.MetaBenign12"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w06",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w06\\apps.a_bullet_reverse_f6_stress_20261222.MetaBenign13",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_METASPACE_BENIGN_13",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.MetaBenign13",
+      "domain": "metaspace",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1798.51,
+      "requests_total": 104453,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 9,
+      "gc_names": {
+        "G1New": 9
+      },
+      "g1_new_bundle": 9,
+      "g1_new_bundle_compat": 9,
+      "heap_peak_mib": 306.0,
+      "mean_alloc_mibps": 1.2541,
+      "mean_f6": 0.002449,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1793,
+      "mechanisms_last": {
+        "MetaBenignMech": {
+          "variant": 13,
+          "bounded": true,
+          "cap": 64,
+          "classesDefinedTotal": 652,
+          "requestsSeen": 104453
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w06"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w06/apps.a_bullet_reverse_f6_stress_20261222.MetaBenign13"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w07",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w07\\apps.a_bullet_reverse_f6_stress_20261222.MetaBenign14",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_METASPACE_BENIGN_14",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.MetaBenign14",
+      "domain": "metaspace",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1799.737,
+      "requests_total": 111687,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 9,
+      "gc_names": {
+        "G1New": 9
+      },
+      "g1_new_bundle": 9,
+      "g1_new_bundle_compat": 9,
+      "heap_peak_mib": 306.11,
+      "mean_alloc_mibps": 1.2922,
+      "mean_f6": 0.002524,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1791,
+      "mechanisms_last": {
+        "MetaBenignMech": {
+          "variant": 14,
+          "bounded": true,
+          "cap": 40,
+          "classesDefinedTotal": 40,
+          "requestsSeen": 111687
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w07"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w07/apps.a_bullet_reverse_f6_stress_20261222.MetaBenign14"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w07",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w07\\apps.a_bullet_reverse_f6_stress_20261222.MetaBenign15",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_METASPACE_BENIGN_15",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.MetaBenign15",
+      "domain": "metaspace",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1798.654,
+      "requests_total": 95642,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 8,
+      "gc_names": {
+        "G1New": 8
+      },
+      "g1_new_bundle": 8,
+      "g1_new_bundle_compat": 8,
+      "heap_peak_mib": 305.97,
+      "mean_alloc_mibps": 1.126,
+      "mean_f6": 0.002199,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1791,
+      "mechanisms_last": {
+        "MetaBenignMech": {
+          "variant": 15,
+          "bounded": true,
+          "cap": 24,
+          "classesDefinedTotal": 300,
+          "requestsSeen": 95642
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w07"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w07/apps.a_bullet_reverse_f6_stress_20261222.MetaBenign15"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w01",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w01\\apps.a_bullet_reverse_f6_stress_20261222.MetaLeak01",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_METASPACE_LEAK_01",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.MetaLeak01",
+      "domain": "metaspace",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1800.504,
+      "requests_total": 151325,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 13,
+      "gc_names": {
+        "G1New": 17
+      },
+      "g1_new_bundle": 17,
+      "g1_new_bundle_compat": 17,
+      "heap_peak_mib": 307.93,
+      "mean_alloc_mibps": 2.6934,
+      "mean_f6": 0.005261,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "meta definedClasses=2000 target=2000",
+      "stateStats_rows": 1795,
+      "mechanisms_last": {
+        "MetaLeakMech": {
+          "variant": 1,
+          "targetClasses": 2000,
+          "definedClasses": 2000,
+          "targetPayloadBytes": 3000,
+          "schedule": "linear",
+          "storage": "arraylist"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w01"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w01/apps.a_bullet_reverse_f6_stress_20261222.MetaLeak01"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w01",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w01\\apps.a_bullet_reverse_f6_stress_20261222.MetaLeak02",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_METASPACE_LEAK_02",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.MetaLeak02",
+      "domain": "metaspace",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1799.484,
+      "requests_total": 165971,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 15,
+      "gc_names": {
+        "G1New": 17
+      },
+      "g1_new_bundle": 17,
+      "g1_new_bundle_compat": 17,
+      "heap_peak_mib": 309.34,
+      "mean_alloc_mibps": 2.7734,
+      "mean_f6": 0.005417,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "meta definedClasses=2600 target=2600",
+      "stateStats_rows": 1794,
+      "mechanisms_last": {
+        "MetaLeakMech": {
+          "variant": 2,
+          "targetClasses": 2600,
+          "definedClasses": 2600,
+          "targetPayloadBytes": 2395,
+          "schedule": "linear",
+          "storage": "linkedlist"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w01"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w01/apps.a_bullet_reverse_f6_stress_20261222.MetaLeak02"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w02",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w02\\apps.a_bullet_reverse_f6_stress_20261222.MetaLeak03",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_METASPACE_LEAK_03",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.MetaLeak03",
+      "domain": "metaspace",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1800.261,
+      "requests_total": 219757,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 18,
+      "gc_names": {
+        "G1New": 18
+      },
+      "g1_new_bundle": 18,
+      "g1_new_bundle_compat": 18,
+      "heap_peak_mib": 308.25,
+      "mean_alloc_mibps": 2.8524,
+      "mean_f6": 0.005571,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "meta definedClasses=3200 target=3200",
+      "stateStats_rows": 1787,
+      "mechanisms_last": {
+        "MetaLeakMech": {
+          "variant": 3,
+          "targetClasses": 3200,
+          "definedClasses": 3200,
+          "targetPayloadBytes": 2017,
+          "schedule": "linear",
+          "storage": "hashmap"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w02"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w02/apps.a_bullet_reverse_f6_stress_20261222.MetaLeak03"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w02",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w02\\apps.a_bullet_reverse_f6_stress_20261222.MetaLeak04",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_METASPACE_LEAK_04",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.MetaLeak04",
+      "domain": "metaspace",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1798.314,
+      "requests_total": 194494,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 14,
+      "gc_names": {
+        "G1New": 19
+      },
+      "g1_new_bundle": 19,
+      "g1_new_bundle_compat": 19,
+      "heap_peak_mib": 309.25,
+      "mean_alloc_mibps": 2.9308,
+      "mean_f6": 0.005724,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "meta definedClasses=3800 target=3800",
+      "stateStats_rows": 1787,
+      "mechanisms_last": {
+        "MetaLeakMech": {
+          "variant": 4,
+          "targetClasses": 3800,
+          "definedClasses": 3800,
+          "targetPayloadBytes": 1896,
+          "schedule": "delayed",
+          "storage": "arraylist"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w02"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w02/apps.a_bullet_reverse_f6_stress_20261222.MetaLeak04"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w03",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w03\\apps.a_bullet_reverse_f6_stress_20261222.MetaLeak05",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_METASPACE_LEAK_05",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.MetaLeak05",
+      "domain": "metaspace",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1800.495,
+      "requests_total": 229974,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 16,
+      "gc_names": {
+        "G1New": 18
+      },
+      "g1_new_bundle": 18,
+      "g1_new_bundle_compat": 18,
+      "heap_peak_mib": 309.83,
+      "mean_alloc_mibps": 3.0112,
+      "mean_f6": 0.005881,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "meta definedClasses=4400 target=4400",
+      "stateStats_rows": 1794,
+      "mechanisms_last": {
+        "MetaLeakMech": {
+          "variant": 5,
+          "targetClasses": 4400,
+          "definedClasses": 4400,
+          "targetPayloadBytes": 1808,
+          "schedule": "bursts4",
+          "storage": "arraylist"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w03"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w03/apps.a_bullet_reverse_f6_stress_20261222.MetaLeak05"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w03",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w03\\apps.a_bullet_reverse_f6_stress_20261222.MetaLeak06",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_METASPACE_LEAK_06",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.MetaLeak06",
+      "domain": "metaspace",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1798.576,
+      "requests_total": 223301,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 78,
+      "gc_names": {
+        "G1New": 78,
+        "G1Old": 1
+      },
+      "g1_new_bundle": 78,
+      "g1_new_bundle_compat": 78,
+      "heap_peak_mib": 306.11,
+      "mean_alloc_mibps": 3.0884,
+      "mean_f6": 0.006032,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "meta definedClasses=5000 target=5000",
+      "stateStats_rows": 1793,
+      "mechanisms_last": {
+        "MetaLeakMech": {
+          "variant": 6,
+          "targetClasses": 5000,
+          "definedClasses": 5000,
+          "targetPayloadBytes": 1742,
+          "schedule": "steps5",
+          "storage": "hashmap"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w03"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w03/apps.a_bullet_reverse_f6_stress_20261222.MetaLeak06"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w04",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w04\\apps.a_bullet_reverse_f6_stress_20261222.MetaLeak07",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_METASPACE_LEAK_07",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.MetaLeak07",
+      "domain": "metaspace",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1798.569,
+      "requests_total": 237653,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 110,
+      "gc_names": {
+        "G1New": 111,
+        "G1Old": 1
+      },
+      "g1_new_bundle": 111,
+      "g1_new_bundle_compat": 111,
+      "heap_peak_mib": 306.05,
+      "mean_alloc_mibps": 3.1697,
+      "mean_f6": 0.006191,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "meta definedClasses=5600 target=5600",
+      "stateStats_rows": 1793,
+      "mechanisms_last": {
+        "MetaLeakMech": {
+          "variant": 7,
+          "targetClasses": 5600,
+          "definedClasses": 5600,
+          "targetPayloadBytes": 1689,
+          "schedule": "front",
+          "storage": "arraylist"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w04"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w04/apps.a_bullet_reverse_f6_stress_20261222.MetaLeak07"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w04",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w04\\apps.a_bullet_reverse_f6_stress_20261222.MetaLeak08",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_METASPACE_LEAK_08",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.MetaLeak08",
+      "domain": "metaspace",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1798.589,
+      "requests_total": 180222,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 50,
+      "gc_names": {
+        "G1New": 54,
+        "G1Old": 1
+      },
+      "g1_new_bundle": 54,
+      "g1_new_bundle_compat": 54,
+      "heap_peak_mib": 306.11,
+      "mean_alloc_mibps": 2.7372,
+      "mean_f6": 0.005346,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "meta definedClasses=6200 target=6200",
+      "stateStats_rows": 1793,
+      "mechanisms_last": {
+        "MetaLeakMech": {
+          "variant": 8,
+          "targetClasses": 6200,
+          "definedClasses": 6200,
+          "targetPayloadBytes": 1647,
+          "schedule": "back",
+          "storage": "arraylist"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w04"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w04/apps.a_bullet_reverse_f6_stress_20261222.MetaLeak08"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w04",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w04\\apps.a_bullet_reverse_f6_stress_20261222.MetaLeak09",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_METASPACE_LEAK_09",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.MetaLeak09",
+      "domain": "metaspace",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1798.589,
+      "requests_total": 172897,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 93,
+      "gc_names": {
+        "G1New": 94,
+        "G1Old": 1
+      },
+      "g1_new_bundle": 94,
+      "g1_new_bundle_compat": 94,
+      "heap_peak_mib": 305.68,
+      "mean_alloc_mibps": 2.8165,
+      "mean_f6": 0.005501,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "meta definedClasses=6800 target=6800",
+      "stateStats_rows": 1793,
+      "mechanisms_last": {
+        "MetaLeakMech": {
+          "variant": 9,
+          "targetClasses": 6800,
+          "definedClasses": 6800,
+          "targetPayloadBytes": 1612,
+          "schedule": "sine",
+          "storage": "hashmap"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w04"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w04/apps.a_bullet_reverse_f6_stress_20261222.MetaLeak09"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w05",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w05\\apps.a_bullet_reverse_f6_stress_20261222.MetaLeak10",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_METASPACE_LEAK_10",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.MetaLeak10",
+      "domain": "metaspace",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1799.605,
+      "requests_total": 187329,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 190,
+      "gc_names": {
+        "G1New": 191,
+        "G1Old": 2
+      },
+      "g1_new_bundle": 191,
+      "g1_new_bundle_compat": 191,
+      "heap_peak_mib": 306.02,
+      "mean_alloc_mibps": 2.8992,
+      "mean_f6": 0.005662,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "meta definedClasses=7400 target=7400",
+      "stateStats_rows": 1794,
+      "mechanisms_last": {
+        "MetaLeakMech": {
+          "variant": 10,
+          "targetClasses": 7400,
+          "definedClasses": 7400,
+          "targetPayloadBytes": 1583,
+          "schedule": "linear",
+          "storage": "per_class_loader"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w05"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w05/apps.a_bullet_reverse_f6_stress_20261222.MetaLeak10"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w05",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w05\\apps.a_bullet_reverse_f6_stress_20261222.MetaLeak11",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_METASPACE_LEAK_11",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.MetaLeak11",
+      "domain": "metaspace",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1799.599,
+      "requests_total": 201781,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 121,
+      "gc_names": {
+        "G1New": 122,
+        "G1Old": 1
+      },
+      "g1_new_bundle": 122,
+      "g1_new_bundle_compat": 122,
+      "heap_peak_mib": 306.09,
+      "mean_alloc_mibps": 2.9742,
+      "mean_f6": 0.005809,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "meta definedClasses=8000 target=8000",
+      "stateStats_rows": 1794,
+      "mechanisms_last": {
+        "MetaLeakMech": {
+          "variant": 11,
+          "targetClasses": 8000,
+          "definedClasses": 8000,
+          "targetPayloadBytes": 1493,
+          "schedule": "linear",
+          "storage": "loader_batches"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w05"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w05/apps.a_bullet_reverse_f6_stress_20261222.MetaLeak11"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w06",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w06\\apps.a_bullet_reverse_f6_stress_20261222.MetaLeak12",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_METASPACE_LEAK_12",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.MetaLeak12",
+      "domain": "metaspace",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1798.495,
+      "requests_total": 216103,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 128,
+      "gc_names": {
+        "G1New": 132,
+        "G1Old": 1
+      },
+      "g1_new_bundle": 132,
+      "g1_new_bundle_compat": 132,
+      "heap_peak_mib": 306.07,
+      "mean_alloc_mibps": 3.0525,
+      "mean_f6": 0.005962,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "meta definedClasses=8600 target=8600",
+      "stateStats_rows": 1793,
+      "mechanisms_last": {
+        "MetaLeakMech": {
+          "variant": 12,
+          "targetClasses": 8600,
+          "definedClasses": 8600,
+          "targetPayloadBytes": 1415,
+          "schedule": "delayed",
+          "storage": "chunked_arrays"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w06"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w06/apps.a_bullet_reverse_f6_stress_20261222.MetaLeak12"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w06",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w06\\apps.a_bullet_reverse_f6_stress_20261222.MetaLeak13",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_METASPACE_LEAK_13",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.MetaLeak13",
+      "domain": "metaspace",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1798.528,
+      "requests_total": 248965,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 152,
+      "gc_names": {
+        "G1New": 155,
+        "G1Old": 1
+      },
+      "g1_new_bundle": 155,
+      "g1_new_bundle_compat": 155,
+      "heap_peak_mib": 305.41,
+      "mean_alloc_mibps": 3.133,
+      "mean_f6": 0.006119,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "meta definedClasses=9200 target=9200",
+      "stateStats_rows": 1793,
+      "mechanisms_last": {
+        "MetaLeakMech": {
+          "variant": 13,
+          "targetClasses": 9200,
+          "definedClasses": 9200,
+          "targetPayloadBytes": 1347,
+          "schedule": "sawtooth_net",
+          "storage": "arraylist"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w06"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w06/apps.a_bullet_reverse_f6_stress_20261222.MetaLeak13"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w07",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w07\\apps.a_bullet_reverse_f6_stress_20261222.MetaLeak14",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_METASPACE_LEAK_14",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.MetaLeak14",
+      "domain": "metaspace",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1798.617,
+      "requests_total": 293324,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 16,
+      "gc_names": {
+        "G1New": 20
+      },
+      "g1_new_bundle": 20,
+      "g1_new_bundle_compat": 20,
+      "heap_peak_mib": 308.61,
+      "mean_alloc_mibps": 3.207,
+      "mean_f6": 0.006264,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "meta definedClasses=5000 target=5000",
+      "stateStats_rows": 1791,
+      "mechanisms_last": {
+        "MetaLeakMech": {
+          "variant": 14,
+          "targetClasses": 5000,
+          "definedClasses": 5000,
+          "targetPayloadBytes": 1112,
+          "schedule": "delayed",
+          "storage": "linkedlist"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w07"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w07/apps.a_bullet_reverse_f6_stress_20261222.MetaLeak14"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w07",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w07\\apps.a_bullet_reverse_f6_stress_20261222.MetaLeak15",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_METASPACE_LEAK_15",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.MetaLeak15",
+      "domain": "metaspace",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1798.709,
+      "requests_total": 252152,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 189,
+      "gc_names": {
+        "G1New": 190,
+        "G1Old": 1
+      },
+      "g1_new_bundle": 190,
+      "g1_new_bundle_compat": 190,
+      "heap_peak_mib": 306.01,
+      "mean_alloc_mibps": 3.2512,
+      "mean_f6": 0.00635,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "meta definedClasses=9500 target=9500",
+      "stateStats_rows": 1790,
+      "mechanisms_last": {
+        "MetaLeakMech": {
+          "variant": 15,
+          "targetClasses": 9500,
+          "definedClasses": 9500,
+          "targetPayloadBytes": 1510,
+          "schedule": "sine",
+          "storage": "arraylist"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w07"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w07/apps.a_bullet_reverse_f6_stress_20261222.MetaLeak15"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w01",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w01\\apps.a_bullet_reverse_f6_stress_20261222.NativeBenign01",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_NATIVE_BENIGN_01",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.NativeBenign01",
+      "domain": "native",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1800.455,
+      "requests_total": 72060,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 7,
+      "gc_names": {
+        "G1New": 7
+      },
+      "g1_new_bundle": 7,
+      "g1_new_bundle_compat": 7,
+      "heap_peak_mib": 306.11,
+      "mean_alloc_mibps": 1.0269,
+      "mean_f6": 0.002006,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1795,
+      "mechanisms_last": {
+        "NativeBenignMech": {
+          "variant": 1,
+          "bounded": true,
+          "buffers": 8,
+          "slotBytes": 131072,
+          "churnBytes": 23040
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w01"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w01/apps.a_bullet_reverse_f6_stress_20261222.NativeBenign01"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w01",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w01\\apps.a_bullet_reverse_f6_stress_20261222.NativeBenign02",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_NATIVE_BENIGN_02",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.NativeBenign02",
+      "domain": "native",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1799.429,
+      "requests_total": 79290,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 7,
+      "gc_names": {
+        "G1New": 7
+      },
+      "g1_new_bundle": 7,
+      "g1_new_bundle_compat": 7,
+      "heap_peak_mib": 306.04,
+      "mean_alloc_mibps": 1.0664,
+      "mean_f6": 0.002083,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1794,
+      "mechanisms_last": {
+        "NativeBenignMech": {
+          "variant": 2,
+          "bounded": true,
+          "buffers": 16,
+          "slotBytes": 65536,
+          "churnBytes": 21880
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w01"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w01/apps.a_bullet_reverse_f6_stress_20261222.NativeBenign02"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w02",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w02\\apps.a_bullet_reverse_f6_stress_20261222.NativeBenign03",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_NATIVE_BENIGN_03",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.NativeBenign03",
+      "domain": "native",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1799.474,
+      "requests_total": 86455,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 8,
+      "gc_names": {
+        "G1New": 8
+      },
+      "g1_new_bundle": 8,
+      "g1_new_bundle_compat": 8,
+      "heap_peak_mib": 305.62,
+      "mean_alloc_mibps": 1.1053,
+      "mean_f6": 0.002159,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1787,
+      "mechanisms_last": {
+        "NativeBenignMech": {
+          "variant": 3,
+          "bounded": true,
+          "buffers": 12,
+          "slotBytes": 262144,
+          "churnBytes": 20904
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w02"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w02/apps.a_bullet_reverse_f6_stress_20261222.NativeBenign03"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w02",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w02\\apps.a_bullet_reverse_f6_stress_20261222.NativeBenign04",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_NATIVE_BENIGN_04",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.NativeBenign04",
+      "domain": "native",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1800.31,
+      "requests_total": 107709,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 8,
+      "gc_names": {
+        "G1New": 8
+      },
+      "g1_new_bundle": 8,
+      "g1_new_bundle_compat": 8,
+      "heap_peak_mib": 305.54,
+      "mean_alloc_mibps": 1.1444,
+      "mean_f6": 0.002235,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1787,
+      "mechanisms_last": {
+        "NativeBenignMech": {
+          "variant": 4,
+          "bounded": true,
+          "buffers": 4,
+          "slotBytes": 524288,
+          "churnBytes": 17464
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w02"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w02/apps.a_bullet_reverse_f6_stress_20261222.NativeBenign04"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w03",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w03\\apps.a_bullet_reverse_f6_stress_20261222.NativeBenign05",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_NATIVE_BENIGN_05",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.NativeBenign05",
+      "domain": "native",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1799.478,
+      "requests_total": 100865,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 6,
+      "gc_names": {
+        "G1New": 8
+      },
+      "g1_new_bundle": 8,
+      "g1_new_bundle_compat": 8,
+      "heap_peak_mib": 305.61,
+      "mean_alloc_mibps": 1.1846,
+      "mean_f6": 0.002314,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1794,
+      "mechanisms_last": {
+        "NativeBenignMech": {
+          "variant": 5,
+          "bounded": true,
+          "buffers": 10,
+          "slotBytes": 131072,
+          "churnBytes": 19384
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w03"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w03/apps.a_bullet_reverse_f6_stress_20261222.NativeBenign05"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w03",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w03\\apps.a_bullet_reverse_f6_stress_20261222.NativeBenign06",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_NATIVE_BENIGN_06",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.NativeBenign06",
+      "domain": "native",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1799.517,
+      "requests_total": 108040,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 8,
+      "gc_names": {
+        "G1New": 8
+      },
+      "g1_new_bundle": 8,
+      "g1_new_bundle_compat": 8,
+      "heap_peak_mib": 306.11,
+      "mean_alloc_mibps": 1.2241,
+      "mean_f6": 0.002391,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1793,
+      "mechanisms_last": {
+        "NativeBenignMech": {
+          "variant": 6,
+          "bounded": true,
+          "buffers": 32,
+          "slotBytes": 32768,
+          "churnBytes": 18776
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w03"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w03/apps.a_bullet_reverse_f6_stress_20261222.NativeBenign06"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w04",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w04\\apps.a_bullet_reverse_f6_stress_20261222.NativeBenign07",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_NATIVE_BENIGN_07",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.NativeBenign07",
+      "domain": "native",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1799.516,
+      "requests_total": 115261,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 8,
+      "gc_names": {
+        "G1New": 8
+      },
+      "g1_new_bundle": 8,
+      "g1_new_bundle_compat": 8,
+      "heap_peak_mib": 306.08,
+      "mean_alloc_mibps": 1.2633,
+      "mean_f6": 0.002467,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1794,
+      "mechanisms_last": {
+        "NativeBenignMech": {
+          "variant": 7,
+          "bounded": true,
+          "buffers": 2,
+          "slotBytes": 1048576,
+          "churnBytes": 18240
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w04"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w04/apps.a_bullet_reverse_f6_stress_20261222.NativeBenign07"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w04",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w04\\apps.a_bullet_reverse_f6_stress_20261222.NativeBenign08",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_NATIVE_BENIGN_08",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.NativeBenign08",
+      "domain": "native",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1798.534,
+      "requests_total": 68438,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 7,
+      "gc_names": {
+        "G1New": 7
+      },
+      "g1_new_bundle": 7,
+      "g1_new_bundle_compat": 7,
+      "heap_peak_mib": 305.6,
+      "mean_alloc_mibps": 1.0561,
+      "mean_f6": 0.002063,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1793,
+      "mechanisms_last": {
+        "NativeBenignMech": {
+          "variant": 8,
+          "bounded": true,
+          "buffers": 12,
+          "slotBytes": 262144,
+          "churnBytes": 25064
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w04"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w04/apps.a_bullet_reverse_f6_stress_20261222.NativeBenign08"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w05",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w05\\apps.a_bullet_reverse_f6_stress_20261222.NativeBenign09",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_NATIVE_BENIGN_09",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.NativeBenign09",
+      "domain": "native",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1799.541,
+      "requests_total": 75656,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 8,
+      "gc_names": {
+        "G1New": 8
+      },
+      "g1_new_bundle": 8,
+      "g1_new_bundle_compat": 8,
+      "heap_peak_mib": 306.11,
+      "mean_alloc_mibps": 1.0955,
+      "mean_f6": 0.00214,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1794,
+      "mechanisms_last": {
+        "NativeBenignMech": {
+          "variant": 9,
+          "bounded": true,
+          "buffers": 1,
+          "slotBytes": 2097152,
+          "churnBytes": 23648
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w05"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w05/apps.a_bullet_reverse_f6_stress_20261222.NativeBenign09"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w05",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w05\\apps.a_bullet_reverse_f6_stress_20261222.NativeBenign10",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_NATIVE_BENIGN_10",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.NativeBenign10",
+      "domain": "native",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1799.533,
+      "requests_total": 97770,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 8,
+      "gc_names": {
+        "G1New": 8
+      },
+      "g1_new_bundle": 8,
+      "g1_new_bundle_compat": 8,
+      "heap_peak_mib": 305.41,
+      "mean_alloc_mibps": 1.1356,
+      "mean_f6": 0.002218,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1794,
+      "mechanisms_last": {
+        "NativeBenignMech": {
+          "variant": 10,
+          "bounded": true,
+          "buffers": 4,
+          "slotBytes": 262144,
+          "churnBytes": 19056
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w05"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w05/apps.a_bullet_reverse_f6_stress_20261222.NativeBenign10"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w05",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w05\\apps.a_bullet_reverse_f6_stress_20261222.NativeBenign11",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_NATIVE_BENIGN_11",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.NativeBenign11",
+      "domain": "native",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1799.508,
+      "requests_total": 90086,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 6,
+      "gc_names": {
+        "G1New": 8
+      },
+      "g1_new_bundle": 8,
+      "g1_new_bundle_compat": 8,
+      "heap_peak_mib": 306.11,
+      "mean_alloc_mibps": 1.1739,
+      "mean_f6": 0.002293,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1794,
+      "mechanisms_last": {
+        "NativeBenignMech": {
+          "variant": 11,
+          "bounded": true,
+          "buffers": 6,
+          "slotBytes": 262144,
+          "churnBytes": 21504
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w05"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w05/apps.a_bullet_reverse_f6_stress_20261222.NativeBenign11"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w06",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w06\\apps.a_bullet_reverse_f6_stress_20261222.NativeBenign12",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_NATIVE_BENIGN_12",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.NativeBenign12",
+      "domain": "native",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1799.521,
+      "requests_total": 97272,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 6,
+      "gc_names": {
+        "G1New": 9
+      },
+      "g1_new_bundle": 9,
+      "g1_new_bundle_compat": 9,
+      "heap_peak_mib": 306.11,
+      "mean_alloc_mibps": 1.2138,
+      "mean_f6": 0.002371,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1794,
+      "mechanisms_last": {
+        "NativeBenignMech": {
+          "variant": 12,
+          "bounded": true,
+          "buffers": 6,
+          "slotBytes": 524288,
+          "churnBytes": 20672
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w06"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w06/apps.a_bullet_reverse_f6_stress_20261222.NativeBenign12"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w06",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w06\\apps.a_bullet_reverse_f6_stress_20261222.NativeBenign13",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_NATIVE_BENIGN_13",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.NativeBenign13",
+      "domain": "native",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1798.499,
+      "requests_total": 104452,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 9,
+      "gc_names": {
+        "G1New": 9
+      },
+      "g1_new_bundle": 9,
+      "g1_new_bundle_compat": 9,
+      "heap_peak_mib": 307.11,
+      "mean_alloc_mibps": 1.2532,
+      "mean_f6": 0.002448,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1793,
+      "mechanisms_last": {
+        "NativeBenignMech": {
+          "variant": 13,
+          "bounded": true,
+          "buffers": 8,
+          "slotBytes": 131072,
+          "churnBytes": 19952
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w06"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w06/apps.a_bullet_reverse_f6_stress_20261222.NativeBenign13"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w07",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w07\\apps.a_bullet_reverse_f6_stress_20261222.NativeBenign14",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_NATIVE_BENIGN_14",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.NativeBenign14",
+      "domain": "native",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1798.737,
+      "requests_total": 111676,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 9,
+      "gc_names": {
+        "G1New": 9
+      },
+      "g1_new_bundle": 9,
+      "g1_new_bundle_compat": 9,
+      "heap_peak_mib": 307.11,
+      "mean_alloc_mibps": 1.292,
+      "mean_f6": 0.002523,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1791,
+      "mechanisms_last": {
+        "NativeBenignMech": {
+          "variant": 14,
+          "bounded": true,
+          "buffers": 8,
+          "slotBytes": 131072,
+          "churnBytes": 19320
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w07"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w07/apps.a_bullet_reverse_f6_stress_20261222.NativeBenign14"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w07",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w07\\apps.a_bullet_reverse_f6_stress_20261222.NativeBenign15",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_NATIVE_BENIGN_15",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.NativeBenign15",
+      "domain": "native",
+      "label": "benign",
+      "exit_code": 0,
+      "duration_sec": 1798.61,
+      "requests_total": 82672,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 8,
+      "gc_names": {
+        "G1New": 8
+      },
+      "g1_new_bundle": 8,
+      "g1_new_bundle_compat": 8,
+      "heap_peak_mib": 306.11,
+      "mean_alloc_mibps": 1.1251,
+      "mean_f6": 0.002197,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "",
+      "stateStats_rows": 1791,
+      "mechanisms_last": {
+        "NativeBenignMech": {
+          "variant": 15,
+          "bounded": true,
+          "buffers": 1,
+          "slotBytes": 2097152,
+          "churnBytes": 22312
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w07"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w07/apps.a_bullet_reverse_f6_stress_20261222.NativeBenign15"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w01",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w01\\apps.a_bullet_reverse_f6_stress_20261222.NativeLeak01",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_NATIVE_LEAK_01",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.NativeLeak01",
+      "domain": "native",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1799.458,
+      "requests_total": 151350,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 13,
+      "gc_names": {
+        "G1New": 16
+      },
+      "g1_new_bundle": 16,
+      "g1_new_bundle_compat": 16,
+      "heap_peak_mib": 309.47,
+      "mean_alloc_mibps": 2.6904,
+      "mean_f6": 0.005255,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "native totalMiB=24 target=24.0",
+      "stateStats_rows": 1794,
+      "mechanisms_last": {
+        "NativeLeakMech": {
+          "variant": 1,
+          "targetMiB": 24,
+          "directMiB": 24,
+          "mappedMiB": 0,
+          "totalMiB": 24,
+          "chunks": 24,
+          "driver": "request",
+          "schedule": "linear"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w01"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w01/apps.a_bullet_reverse_f6_stress_20261222.NativeLeak01"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w01",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w01\\apps.a_bullet_reverse_f6_stress_20261222.NativeLeak02",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_NATIVE_LEAK_02",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.NativeLeak02",
+      "domain": "native",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1799.498,
+      "requests_total": 165958,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 14,
+      "gc_names": {
+        "G1New": 17
+      },
+      "g1_new_bundle": 17,
+      "g1_new_bundle_compat": 17,
+      "heap_peak_mib": 308.84,
+      "mean_alloc_mibps": 2.7698,
+      "mean_f6": 0.00541,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "native totalMiB=27 target=27.0",
+      "stateStats_rows": 1794,
+      "mechanisms_last": {
+        "NativeLeakMech": {
+          "variant": 2,
+          "targetMiB": 27,
+          "directMiB": 27,
+          "mappedMiB": 0,
+          "totalMiB": 27,
+          "chunks": 108,
+          "driver": "request",
+          "schedule": "linear"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w01"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w01/apps.a_bullet_reverse_f6_stress_20261222.NativeLeak02"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w02",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w02\\apps.a_bullet_reverse_f6_stress_20261222.NativeLeak03",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_NATIVE_LEAK_03",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.NativeLeak03",
+      "domain": "native",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1800.222,
+      "requests_total": 204820,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 18,
+      "gc_names": {
+        "G1New": 18
+      },
+      "g1_new_bundle": 18,
+      "g1_new_bundle_compat": 18,
+      "heap_peak_mib": 308.52,
+      "mean_alloc_mibps": 2.8477,
+      "mean_f6": 0.005562,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "native totalMiB=30 target=30.0",
+      "stateStats_rows": 1787,
+      "mechanisms_last": {
+        "NativeLeakMech": {
+          "variant": 3,
+          "targetMiB": 30,
+          "directMiB": 30,
+          "mappedMiB": 0,
+          "totalMiB": 30,
+          "chunks": 8,
+          "driver": "step",
+          "schedule": "delayed"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w02"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w02/apps.a_bullet_reverse_f6_stress_20261222.NativeLeak03"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w02",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w02\\apps.a_bullet_reverse_f6_stress_20261222.NativeLeak04",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_NATIVE_LEAK_04",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.NativeLeak04",
+      "domain": "native",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1799.333,
+      "requests_total": 194483,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 14,
+      "gc_names": {
+        "G1New": 19
+      },
+      "g1_new_bundle": 19,
+      "g1_new_bundle_compat": 19,
+      "heap_peak_mib": 308.59,
+      "mean_alloc_mibps": 2.9257,
+      "mean_f6": 0.005714,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "native totalMiB=33 target=33.0",
+      "stateStats_rows": 1787,
+      "mechanisms_last": {
+        "NativeLeakMech": {
+          "variant": 4,
+          "targetMiB": 33,
+          "directMiB": 0,
+          "mappedMiB": 33,
+          "totalMiB": 33,
+          "chunks": 33,
+          "driver": "step",
+          "schedule": "linear"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w02"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w02/apps.a_bullet_reverse_f6_stress_20261222.NativeLeak04"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w03",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w03\\apps.a_bullet_reverse_f6_stress_20261222.NativeLeak05",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_NATIVE_LEAK_05",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.NativeLeak05",
+      "domain": "native",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1799.539,
+      "requests_total": 208938,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 14,
+      "gc_names": {
+        "G1New": 19
+      },
+      "g1_new_bundle": 19,
+      "g1_new_bundle_compat": 19,
+      "heap_peak_mib": 309.47,
+      "mean_alloc_mibps": 3.0039,
+      "mean_f6": 0.005867,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "native totalMiB=36 target=36.0",
+      "stateStats_rows": 1794,
+      "mechanisms_last": {
+        "NativeLeakMech": {
+          "variant": 5,
+          "targetMiB": 36,
+          "directMiB": 0,
+          "mappedMiB": 36,
+          "totalMiB": 36,
+          "chunks": 18,
+          "driver": "step",
+          "schedule": "linear"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w03"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w03/apps.a_bullet_reverse_f6_stress_20261222.NativeLeak05"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w03",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w03\\apps.a_bullet_reverse_f6_stress_20261222.NativeLeak06",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_NATIVE_LEAK_06",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.NativeLeak06",
+      "domain": "native",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1800.574,
+      "requests_total": 223415,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 16,
+      "gc_names": {
+        "G1New": 20
+      },
+      "g1_new_bundle": 20,
+      "g1_new_bundle_compat": 20,
+      "heap_peak_mib": 307.86,
+      "mean_alloc_mibps": 3.0838,
+      "mean_f6": 0.006023,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "native totalMiB=39 target=39.0",
+      "stateStats_rows": 1794,
+      "mechanisms_last": {
+        "NativeLeakMech": {
+          "variant": 6,
+          "targetMiB": 39,
+          "directMiB": 20,
+          "mappedMiB": 19,
+          "totalMiB": 39,
+          "chunks": 78,
+          "driver": "request",
+          "schedule": "linear"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w03"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w03/apps.a_bullet_reverse_f6_stress_20261222.NativeLeak06"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w04",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w04\\apps.a_bullet_reverse_f6_stress_20261222.NativeLeak07",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_NATIVE_LEAK_07",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.NativeLeak07",
+      "domain": "native",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1798.535,
+      "requests_total": 237657,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 19,
+      "gc_names": {
+        "G1New": 20
+      },
+      "g1_new_bundle": 20,
+      "g1_new_bundle_compat": 20,
+      "heap_peak_mib": 309.63,
+      "mean_alloc_mibps": 3.1632,
+      "mean_f6": 0.006178,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "native totalMiB=42 target=42.0",
+      "stateStats_rows": 1793,
+      "mechanisms_last": {
+        "NativeLeakMech": {
+          "variant": 7,
+          "targetMiB": 42,
+          "directMiB": 42,
+          "mappedMiB": 0,
+          "totalMiB": 42,
+          "chunks": 6,
+          "driver": "step",
+          "schedule": "linear"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w04"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w04/apps.a_bullet_reverse_f6_stress_20261222.NativeLeak07"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w04",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w04\\apps.a_bullet_reverse_f6_stress_20261222.NativeLeak08",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_NATIVE_LEAK_08",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.NativeLeak08",
+      "domain": "native",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1798.531,
+      "requests_total": 171150,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 13,
+      "gc_names": {
+        "G1New": 17
+      },
+      "g1_new_bundle": 17,
+      "g1_new_bundle_compat": 17,
+      "heap_peak_mib": 307.82,
+      "mean_alloc_mibps": 2.7303,
+      "mean_f6": 0.005333,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "native totalMiB=45 target=45.0",
+      "stateStats_rows": 1793,
+      "mechanisms_last": {
+        "NativeLeakMech": {
+          "variant": 8,
+          "targetMiB": 45,
+          "directMiB": 45,
+          "mappedMiB": 0,
+          "totalMiB": 45,
+          "chunks": 180,
+          "driver": "request",
+          "schedule": "linear"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w04"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w04/apps.a_bullet_reverse_f6_stress_20261222.NativeLeak08"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w05",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w05\\apps.a_bullet_reverse_f6_stress_20261222.NativeLeak09",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_NATIVE_LEAK_09",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.NativeLeak09",
+      "domain": "native",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1799.578,
+      "requests_total": 207030,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 15,
+      "gc_names": {
+        "G1New": 18
+      },
+      "g1_new_bundle": 18,
+      "g1_new_bundle_compat": 18,
+      "heap_peak_mib": 307.93,
+      "mean_alloc_mibps": 2.8099,
+      "mean_f6": 0.005488,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "native totalMiB=48 target=48.0",
+      "stateStats_rows": 1794,
+      "mechanisms_last": {
+        "NativeLeakMech": {
+          "variant": 9,
+          "targetMiB": 48,
+          "directMiB": 48,
+          "mappedMiB": 0,
+          "totalMiB": 48,
+          "chunks": 96,
+          "driver": "request",
+          "schedule": "linear"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w05"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w05/apps.a_bullet_reverse_f6_stress_20261222.NativeLeak09"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w05",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w05\\apps.a_bullet_reverse_f6_stress_20261222.NativeLeak10",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_NATIVE_LEAK_10",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.NativeLeak10",
+      "domain": "native",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1799.52,
+      "requests_total": 187402,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 14,
+      "gc_names": {
+        "G1New": 18
+      },
+      "g1_new_bundle": 18,
+      "g1_new_bundle_compat": 18,
+      "heap_peak_mib": 308.95,
+      "mean_alloc_mibps": 2.8867,
+      "mean_f6": 0.005638,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "native totalMiB=51 target=51.0",
+      "stateStats_rows": 1794,
+      "mechanisms_last": {
+        "NativeLeakMech": {
+          "variant": 10,
+          "targetMiB": 51,
+          "directMiB": 0,
+          "mappedMiB": 51,
+          "totalMiB": 51,
+          "chunks": 34,
+          "driver": "step",
+          "schedule": "delayed"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w05"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w05/apps.a_bullet_reverse_f6_stress_20261222.NativeLeak10"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w06",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w06\\apps.a_bullet_reverse_f6_stress_20261222.NativeLeak11",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_NATIVE_LEAK_11",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.NativeLeak11",
+      "domain": "native",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1798.538,
+      "requests_total": 201657,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 15,
+      "gc_names": {
+        "G1New": 19
+      },
+      "g1_new_bundle": 19,
+      "g1_new_bundle_compat": 19,
+      "heap_peak_mib": 308.8,
+      "mean_alloc_mibps": 2.9656,
+      "mean_f6": 0.005792,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "native totalMiB=54 target=54.0",
+      "stateStats_rows": 1793,
+      "mechanisms_last": {
+        "NativeLeakMech": {
+          "variant": 11,
+          "targetMiB": 54,
+          "directMiB": 54,
+          "mappedMiB": 0,
+          "totalMiB": 54,
+          "chunks": 432,
+          "driver": "step",
+          "schedule": "front"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w06"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w06/apps.a_bullet_reverse_f6_stress_20261222.NativeLeak11"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w06",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w06\\apps.a_bullet_reverse_f6_stress_20261222.NativeLeak12",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_NATIVE_LEAK_12",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.NativeLeak12",
+      "domain": "native",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1798.511,
+      "requests_total": 216129,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 15,
+      "gc_names": {
+        "G1New": 19
+      },
+      "g1_new_bundle": 19,
+      "g1_new_bundle_compat": 19,
+      "heap_peak_mib": 308.73,
+      "mean_alloc_mibps": 3.0435,
+      "mean_f6": 0.005944,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "native totalMiB=55 target=55.0",
+      "stateStats_rows": 1793,
+      "mechanisms_last": {
+        "NativeLeakMech": {
+          "variant": 12,
+          "targetMiB": 55,
+          "directMiB": 24,
+          "mappedMiB": 31,
+          "totalMiB": 55,
+          "chunks": 110,
+          "driver": "step",
+          "schedule": "sine"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w06"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w06/apps.a_bullet_reverse_f6_stress_20261222.NativeLeak12"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w06",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w06\\apps.a_bullet_reverse_f6_stress_20261222.NativeLeak13",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_NATIVE_LEAK_13",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.NativeLeak13",
+      "domain": "native",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1798.464,
+      "requests_total": 281244,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 15,
+      "gc_names": {
+        "G1New": 20
+      },
+      "g1_new_bundle": 20,
+      "g1_new_bundle_compat": 20,
+      "heap_peak_mib": 309.63,
+      "mean_alloc_mibps": 3.1247,
+      "mean_f6": 0.006103,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "native totalMiB=57 target=57.0",
+      "stateStats_rows": 1793,
+      "mechanisms_last": {
+        "NativeLeakMech": {
+          "variant": 13,
+          "targetMiB": 57,
+          "directMiB": 0,
+          "mappedMiB": 57,
+          "totalMiB": 57,
+          "chunks": 29,
+          "driver": "step",
+          "schedule": "delayed"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w06"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w06/apps.a_bullet_reverse_f6_stress_20261222.NativeLeak13"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w07",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w07\\apps.a_bullet_reverse_f6_stress_20261222.NativeLeak14",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_NATIVE_LEAK_14",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.NativeLeak14",
+      "domain": "native",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1798.64,
+      "requests_total": 244961,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 15,
+      "gc_names": {
+        "G1New": 20
+      },
+      "g1_new_bundle": 20,
+      "g1_new_bundle_compat": 20,
+      "heap_peak_mib": 307.73,
+      "mean_alloc_mibps": 3.2015,
+      "mean_f6": 0.006253,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "native totalMiB=64 target=64.0",
+      "stateStats_rows": 1791,
+      "mechanisms_last": {
+        "NativeLeakMech": {
+          "variant": 14,
+          "targetMiB": 64,
+          "directMiB": 32,
+          "mappedMiB": 32,
+          "totalMiB": 64,
+          "chunks": 64,
+          "driver": "step",
+          "schedule": "sine"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w07"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w07/apps.a_bullet_reverse_f6_stress_20261222.NativeLeak14"
+    },
+    {
+      "batch": "col_absth_rev_20261222_w07",
+      "path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches\\col_absth_rev_20261222_w07\\apps.a_bullet_reverse_f6_stress_20261222.NativeLeak15",
+      "checks": {
+        "exit_code": true,
+        "files_present": true,
+        "files_parse": true,
+        "schemaVersion_2": true,
+        "duration_1500_2500": true,
+        "request_errors_zero": true,
+        "collectionErrors_empty": true,
+        "no_oom_logs": true,
+        "heap_peak_below_safety": true,
+        "leak_retention_target_reached": true,
+        "no_safety_stop": true
+      },
+      "reasons": [],
+      "scenario_id": "ABSTH_REV_NATIVE_LEAK_15",
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.NativeLeak15",
+      "domain": "native",
+      "label": "leak",
+      "exit_code": 0,
+      "duration_sec": 1798.631,
+      "requests_total": 277542,
+      "request_errors_last": 0,
+      "request_errors_max": 0,
+      "collectionErrors_bundle": 0,
+      "collectionErrors_result": 0,
+      "globalStatus": "OK",
+      "g1_status": "DEGRADED",
+      "g1_seriesType": "OLD_GEN",
+      "g1_nGc": 15,
+      "gc_names": {
+        "G1New": 19
+      },
+      "g1_new_bundle": 19,
+      "g1_new_bundle_compat": 19,
+      "heap_peak_mib": 308.68,
+      "mean_alloc_mibps": 3.2409,
+      "mean_f6": 0.00633,
+      "oom_log": false,
+      "safety_suspected": false,
+      "target_note": "native totalMiB=80 target=80.0",
+      "stateStats_rows": 1791,
+      "mechanisms_last": {
+        "NativeLeakMech": {
+          "variant": 15,
+          "targetMiB": 80,
+          "directMiB": 32,
+          "mappedMiB": 48,
+          "totalMiB": 80,
+          "chunks": 40,
+          "driver": "request",
+          "schedule": "linear"
+        }
+      },
+      "valid": true,
+      "candidate_batches": [
+        "col_absth_rev_20261222_w07"
+      ],
+      "replaced_previous": false,
+      "selected_path": "runs/v10_batches/col_absth_rev_20261222_w07/apps.a_bullet_reverse_f6_stress_20261222.NativeLeak15"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+scenario_id: BENIGN_002
+scenario_type: benign
+scenario_class: benign_stable
+entrypoint: apps.benign.Benign002
+leak_types:
+  []
+description: "Стабильная работа с крупным рабочим набором на запрос"
+expected_behavior: "память стабильна при большем объёме временных объектов"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: constant
+expected_detection_characteristics: "G1: нет устойчивого тренда"
+retention_mechanism: "короткоживущие объекты, постоянный рабочий набор"
+classification_rationale: "память стабильна: объекты умирают молодыми"
+combination: "single:StableWork"
+parameters:
+  workingKiB: 128
+load:
+  base_rps: 40.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - StableWork
+seed: 1034

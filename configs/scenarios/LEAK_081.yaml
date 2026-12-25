@@ -1,0 +1,25 @@
+scenario_id: LEAK_081
+scenario_type: leak
+scenario_class: heap_retention
+entrypoint: apps.leak.Leak081
+leak_types:
+  - Array Resize
+description: "Array Resize: старые массивы удерживаются при перевыделении"
+expected_behavior: "каждая итерация оставляет предыдущий массив"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G2: кандидат — byte[] исторических массивов"
+retention_mechanism: "старые массивы при перевыделении удерживаются"
+classification_rationale: "исторические копии массива остаются достижимыми"
+combination: "single:ArrayResizeLeak"
+parameters:
+  growBytes: 65536
+  oldLimit: 100000
+load:
+  base_rps: 100.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - ArrayResizeLeak
+seed: 1377

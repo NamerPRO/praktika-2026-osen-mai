@@ -1,0 +1,24 @@
+scenario_id: LEAK_007
+scenario_type: leak
+scenario_class: heap_retention
+entrypoint: apps.leak.Leak007
+leak_types:
+  - Shutdown Hook
+description: "Shutdown Hook: каждый запрос регистрирует хук, замыкающий кэш"
+expected_behavior: "число хуков растёт; память не освобождается ни одним GC"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G1: необратимый рост; лейбл retention via GC root"
+retention_mechanism: "поток shutdown-хука замыкает крупный объект и живёт вечно"
+classification_rationale: "зарегистрированные хуки — GC root; замыкание удерживает объект навсегда"
+combination: "single:ShutdownHookLeak"
+parameters:
+  cacheMiB: 24
+load:
+  base_rps: 25.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - ShutdownHookLeak
+seed: 119

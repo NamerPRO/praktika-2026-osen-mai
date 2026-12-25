@@ -1,0 +1,6 @@
+PyYAML>=6.0
+pytest>=8.0
+
+# Опционально: экспорт в Parquet. Без него stand.export поднимает
+# ParquetUnavailable и остальные форматы (CSV/JSONL) работают как обычно.
+# pyarrow>=15.0

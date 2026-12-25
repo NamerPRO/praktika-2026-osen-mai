@@ -1,0 +1,27 @@
+{
+  "model_id": "PrecogTrainedF1__oldgen_pct__paperC_7d",
+  "view": "oldgen_pct",
+  "config_name": "paperC_7d",
+  "fit_set": "old153_calibrated",
+  "mode": "calibrated_old153",
+  "threshold_score": 1.1142766536715267,
+  "train_diag": {
+    "f1": 0.6306306306306306,
+    "fpr": 0.09411764705882353,
+    "tpr": 0.5147058823529411,
+    "threshold": 1.1142766536715267
+  },
+  "train_scores_auc": 0.695674740484429,
+  "config": {
+    "resample_s": 5.0,
+    "smooth_s": 30.0,
+    "min_trend_s": 180.0,
+    "critical_s": 604800.0,
+    "r2_min": 0.75,
+    "min_value": 0.0,
+    "min_sep_s": 60.0,
+    "cpd_z": 3.0,
+    "limit": 100.0
+  },
+  "threshold_old153": 1.1142766536715267
+}

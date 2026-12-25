@@ -1,0 +1,23 @@
+scenario_id: BENIGN_065
+scenario_type: benign
+scenario_class: benign_pool_normal
+entrypoint: apps.benign.Benign065
+leak_types:
+  []
+description: "Один переиспользуемый HttpClient"
+expected_behavior: "число потоков и селекторов стабильно"
+expected_memory_domain:
+  - threads
+expected_growth_pattern: constant
+expected_detection_characteristics: "threads стабильно"
+retention_mechanism: "один переиспользуемый HttpClient"
+classification_rationale: "число потоков и селекторов стабильно"
+combination: "single:ReusedHttpClient"
+parameters:
+load:
+  base_rps: 80.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - ReusedHttpClient
+seed: 2105

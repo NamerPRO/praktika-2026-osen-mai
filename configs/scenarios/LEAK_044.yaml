@@ -1,0 +1,27 @@
+scenario_id: LEAK_044
+scenario_type: leak
+scenario_class: resource_leak
+entrypoint: apps.leak.Leak044
+leak_types:
+  - Connection Leak
+description: "Connection Leak: соединение не возвращается в пул при исключении"
+expected_behavior: "пул исчерпывается, удержанные соединения держат буферы"
+expected_memory_domain:
+  - native
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G1: рост; container: рост native/RSS"
+retention_mechanism: "соединение не возвращается в пул при исключении"
+classification_rationale: "пул исчерпывается, удержанные соединения держат сокеты и буферы"
+combination: "single:ConnectionLeak"
+parameters:
+  connBufferKiB: 128
+  failureRate: 0.5
+  poolSize: 256
+load:
+  base_rps: 60.0
+  base_concurrency: 8.0
+profile: constant
+mechanisms:
+  - ConnectionLeak
+seed: 748

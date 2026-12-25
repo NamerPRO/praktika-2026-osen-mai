@@ -1,0 +1,25 @@
+scenario_id: BENIGN_029
+scenario_type: benign
+scenario_class: benign_pool_normal
+entrypoint: apps.benign.Benign029
+leak_types:
+  []
+description: "Большой пул соединений"
+expected_behavior: "стабильный объём буферов пула"
+expected_memory_domain:
+  - native
+expected_growth_pattern: constant
+expected_detection_characteristics: "стабильно"
+retention_mechanism: "соединения берутся и возвращаются в пул"
+classification_rationale: "размер пула фиксирован"
+combination: "single:ConnectionPoolNormal"
+parameters:
+  connBufferKiB: 32
+  poolSize: 256
+load:
+  base_rps: 60.0
+  base_concurrency: 8.0
+profile: constant
+mechanisms:
+  - ConnectionPoolNormal
+seed: 1493

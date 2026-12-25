@@ -1,0 +1,126 @@
+{
+  "batch": "col_absth_rev_smoke2_20261222",
+  "analyzed_at_utc": "2026-12-22T11:19:50.884697+00:00",
+  "scenarios": [
+    {
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.MetaLeak01",
+      "scenario_id": "ABSTH_REV_METASPACE_LEAK_01",
+      "domain": "metaspace",
+      "label": "leak",
+      "exit": 0,
+      "batch_ok_field": false,
+      "batch_reasons": [
+        "globalStatus=INSUFFICIENT_DATA",
+        "G1=INSUFFICIENT"
+      ],
+      "schemaVersion": 2,
+      "duration_sec": 109.103,
+      "alloc_samples": 109,
+      "mean_alloc_mibps": 2.9958,
+      "median_alloc_mibps": 2.9325,
+      "max_alloc_mibps": 3.4168,
+      "mean_f6": 0.005851,
+      "first_alloc_mibps": 3.417,
+      "g1_new_count": 2,
+      "gc_names": {
+        "G1New": 2
+      },
+      "det_g1_status": "INSUFFICIENT",
+      "det_g1_nGc": 0,
+      "globalStatus": "INSUFFICIENT_DATA",
+      "collectionErrors_bundle": [],
+      "collectionErrors_result": [],
+      "requests_total": 9278,
+      "request_errors": 0,
+      "heap_peak_mib": 225.83,
+      "meta_start_mib": 6.66,
+      "meta_end_mib": 7.6,
+      "meta_delta_mib": 0.94,
+      "meta_class_delta_mib": 0.07,
+      "direct_end_mib": 0,
+      "mapped_end_mib": 0,
+      "offheap_end_mib": 0,
+      "memcur_peak_mib": 263.75,
+      "logs_oom": false,
+      "mechanisms_last": {
+        "MetaLeakMech": {
+          "variant": 1,
+          "targetClasses": 2000,
+          "definedClasses": 124,
+          "targetPayloadBytes": 2738,
+          "schedule": "linear",
+          "storage": "arraylist"
+        }
+      },
+      "bundle_path": "runs/v10_batches/col_absth_rev_smoke2_20261222/apps.a_bullet_reverse_f6_stress_20261222.MetaLeak01/bundle.json",
+      "target_check": {
+        "definedClasses": 124,
+        "targetClasses": 2000,
+        "schedule": "linear"
+      },
+      "smoke_problems": []
+    },
+    {
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.NativeLeak15",
+      "scenario_id": "ABSTH_REV_NATIVE_LEAK_15",
+      "domain": "native",
+      "label": "leak",
+      "exit": 0,
+      "batch_ok_field": false,
+      "batch_reasons": [
+        "globalStatus=INSUFFICIENT_DATA"
+      ],
+      "schemaVersion": 2,
+      "duration_sec": 109.109,
+      "alloc_samples": 109,
+      "mean_alloc_mibps": 5.7206,
+      "median_alloc_mibps": 6.938,
+      "max_alloc_mibps": 23.2999,
+      "mean_f6": 0.011173,
+      "first_alloc_mibps": 23.3,
+      "g1_new_count": 3,
+      "gc_names": {
+        "G1New": 3
+      },
+      "det_g1_status": "DEGRADED",
+      "det_g1_nGc": 3,
+      "globalStatus": "INSUFFICIENT_DATA",
+      "collectionErrors_bundle": [],
+      "collectionErrors_result": [],
+      "requests_total": 23801,
+      "request_errors": 0,
+      "heap_peak_mib": 251.77,
+      "meta_start_mib": 6.66,
+      "meta_end_mib": 7.12,
+      "meta_delta_mib": 0.46,
+      "meta_class_delta_mib": 0.01,
+      "direct_end_mib": 4,
+      "mapped_end_mib": 2,
+      "offheap_end_mib": 6,
+      "memcur_peak_mib": 295.28,
+      "logs_oom": false,
+      "mechanisms_last": {
+        "NativeLeakMech": {
+          "variant": 15,
+          "targetMiB": 80,
+          "directMiB": 4,
+          "mappedMiB": 2,
+          "totalMiB": 6,
+          "chunks": 3,
+          "driver": "request",
+          "schedule": "linear"
+        }
+      },
+      "bundle_path": "runs/v10_batches/col_absth_rev_smoke2_20261222/apps.a_bullet_reverse_f6_stress_20261222.NativeLeak15/bundle.json",
+      "target_check": {
+        "totalMiB": 6,
+        "targetMiB": 80.0,
+        "directMiB": 4,
+        "mappedMiB": 2
+      },
+      "smoke_problems": []
+    }
+  ],
+  "all_hard_checks_pass": true,
+  "notes": "G1 INSUFFICIENT/DEGRADED is not a failure; pilot duration is short, full runs use 1800 s."
+}

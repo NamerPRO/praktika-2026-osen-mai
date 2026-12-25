@@ -1,0 +1,27 @@
+{
+  "n_rows": 200,
+  "n_features": 147,
+  "source": "synthetic Full-GC + synthetic ObjectCount/OldObjectSample bundles run through existing DetectorCli v2",
+  "statuses": {
+    "G1": {
+      "VALID": 200
+    },
+    "G2": {
+      "VALID": 200
+    },
+    "G3": {
+      "VALID": 200
+    }
+  },
+  "g1_status_valid": 200,
+  "g2_status_valid": 200,
+  "g3_status_valid": 200,
+  "g2_status_missing": 0,
+  "g3_status_missing": 0,
+  "leak_mean_S_g1": 0.3435619482237993,
+  "benign_mean_S_g1": 0.1365808763635482,
+  "leak_mean_S_g2": 0.9644935707768997,
+  "benign_mean_S_g2": 0.0,
+  "leak_mean_x31": 63.904086171293976,
+  "benign_mean_x31": 66.32530911485422
+}

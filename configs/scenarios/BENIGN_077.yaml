@@ -1,0 +1,28 @@
+scenario_id: BENIGN_077
+scenario_type: benign
+scenario_class: benign_periodic
+entrypoint: apps.benign.Benign077
+leak_types:
+  []
+description: "Комбинация: периодический набор + аллокационный churn"
+expected_behavior: "периодические пики с освобождением"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: periodic
+expected_detection_characteristics: "G1: периодичность без тренда"
+retention_mechanism: "периодический рабочий набор: окно берётся и освобождается + циклы интенсивных аллокаций с молодыми объектами"
+classification_rationale: "пилообразный профиль без накопления | высокий темп аллокаций, но не рост live set"
+combination: "PeriodicWorkingSet, AllocationChurn"
+parameters:
+  periodSec: 20
+  windowMiB: 16
+  objectBytes: 1024
+  objects: 500
+load:
+  base_rps: 60.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - PeriodicWorkingSet
+  - AllocationChurn
+seed: 2309

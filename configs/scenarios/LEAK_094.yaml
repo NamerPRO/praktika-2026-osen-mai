@@ -1,0 +1,29 @@
+scenario_id: LEAK_094
+scenario_type: leak
+scenario_class: thread_leak
+entrypoint: apps.leak.Leak094
+leak_types:
+  - Thread Leak
+  - Executor Queue Growth
+description: "Комбинация: утечка потоков + накопление задач в очередях"
+expected_behavior: "растут потоки и удерживаемые задачи"
+expected_memory_domain:
+  - threads
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "container: threads и heap растут одновременно"
+retention_mechanism: "пул потоков создаётся на запрос и не закрывается + пул создаётся на запрос, задачи удерживаются в очереди"
+classification_rationale: "рабочие потоки — GC roots, накапливаются без shutdown() | незакрытые executors и их очереди накапливаются"
+combination: "ThreadLeak, ExecutorQueueGrowth"
+parameters:
+  threadsPerRequest: 2
+  payloadKiB: 64
+  tasksPerRequest: 50
+load:
+  base_rps: 20.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - ThreadLeak
+  - ExecutorQueueGrowth
+seed: 1598

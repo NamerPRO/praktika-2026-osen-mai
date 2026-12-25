@@ -1,0 +1,25 @@
+scenario_id: LEAK_020
+scenario_type: non_leak_bounded
+scenario_class: bounded_context
+entrypoint: apps.leak.Leak020
+leak_types:
+  - ThreadLocal
+description: "ThreadLocal-кэш на большом числе виртуальных потоков"
+expected_behavior: "временные виртуальные потоки завершаются; постоянная часть ограничена числом из start()"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: step
+expected_detection_characteristics: "G1: ограниченное плато"
+retention_mechanism: "ThreadLocal-кэш библиотеки на виртуальных потоках не переиспользуется"
+classification_rationale: "каждый поток создаёт заново и удерживает объект до завершения"
+combination: "single:ThreadLocalVirtualThreads"
+parameters:
+  schemaKiB: 50
+  threads: 500
+load:
+  base_rps: 60.0
+  base_concurrency: 6.0
+profile: constant
+mechanisms:
+  - ThreadLocalVirtualThreads
+seed: 340

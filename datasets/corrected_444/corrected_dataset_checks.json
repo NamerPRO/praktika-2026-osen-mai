@@ -1,0 +1,714 @@
+{
+  "n_rows": 444,
+  "n_benign": 230,
+  "n_leak": 214,
+  "provenance_counts": [
+    {
+      "provenance_source": "leak_tests",
+      "n": 84,
+      "n_leak": 84,
+      "n_benign": 0
+    },
+    {
+      "provenance_source": "real_160",
+      "n": 160,
+      "n_leak": 30,
+      "n_benign": 130
+    },
+    {
+      "provenance_source": "synthetic",
+      "n": 200,
+      "n_leak": 100,
+      "n_benign": 100
+    }
+  ],
+  "analysis_source_counts": [
+    {
+      "analysis_source": "real_challenge",
+      "n": 60,
+      "n_leak": 30,
+      "n_benign": 30
+    },
+    {
+      "analysis_source": "real_v10",
+      "n": 184,
+      "n_leak": 84,
+      "n_benign": 100
+    },
+    {
+      "analysis_source": "synthetic",
+      "n": 200,
+      "n_leak": 100,
+      "n_benign": 100
+    }
+  ],
+  "n_family_groups": 44,
+  "n_mechanism_groups": 113,
+  "family_group_sizes": {
+    "heap_retention": 31,
+    "unbounded_growth": 27,
+    "cs_benign": 25,
+    "cs_leak": 25,
+    "benign_bounded_cache": 19,
+    "benign_streaming": 16,
+    "benign_stable": 15,
+    "leak_linear": 15,
+    "benign_stable_jitter": 15,
+    "benign_pool_normal": 12,
+    "leak_accelerating_piecewise": 12,
+    "benign_bounded_cache_fill_plateau": 12,
+    "resource_leak": 10,
+    "leak_stepwise_batches": 10,
+    "leak_delayed": 10,
+    "leak_multiphase": 10,
+    "leak_sawtooth_net": 10,
+    "leak_with_outliers": 10,
+    "benign_warmup_then_stable": 10,
+    "benign_periodic_working_set": 10,
+    "benign_sawtooth_batch_clear": 10,
+    "benign_bounded_cache_outliers": 10,
+    "benign_oscillation_plateau": 9,
+    "leak_decelerating_piecewise": 8,
+    "leak_bursty_steps": 8,
+    "benign_fill_plateau_release": 8,
+    "benign_temp_spike_release": 8,
+    "benign_load_step_plateaus": 8,
+    "benign_spike_release": 7,
+    "benign_offheap_pool": 7,
+    "offheap_accumulation": 7,
+    "leak_exponential_saturation": 7,
+    "benign_warmup": 6,
+    "benign_reference": 6,
+    "benign_periodic": 5,
+    "metaspace_growth": 5,
+    "benign_load_change": 4,
+    "benign_churn": 3,
+    "benign_bounded_queue": 3,
+    "thread_leak": 3,
+    "benign_timer": 2,
+    "native_fragmentation": 2,
+    "input_driven": 2,
+    "pressure_dependent_retention": 2
+  },
+  "mechanism_group_sizes": {
+    "MECH::AllocationChurn": 90,
+    "MECH::SYN::leak_linear": 15,
+    "MECH::SYN::benign_stable_jitter": 15,
+    "MECH::ByteArrayOutputStreamGrowth": 14,
+    "MECH::SYN::leak_accelerating_piecewise": 12,
+    "MECH::SYN::benign_bounded_cache_fill_plateau": 12,
+    "MECH::SYN::leak_stepwise_batches": 10,
+    "MECH::SYN::leak_delayed": 10,
+    "MECH::SYN::leak_multiphase": 10,
+    "MECH::SYN::leak_sawtooth_net": 10,
+    "MECH::SYN::leak_with_outliers": 10,
+    "MECH::SYN::benign_warmup_then_stable": 10,
+    "MECH::SYN::benign_periodic_working_set": 10,
+    "MECH::SYN::benign_sawtooth_batch_clear": 10,
+    "MECH::SYN::benign_bounded_cache_outliers": 10,
+    "MECH::DiyCache": 9,
+    "MECH::SYN::benign_oscillation_plateau": 9,
+    "MECH::ClassLoaderLeak": 8,
+    "MECH::SYN::leak_decelerating_piecewise": 8,
+    "MECH::SYN::leak_bursty_steps": 8,
+    "MECH::SYN::benign_fill_plateau_release": 8,
+    "MECH::SYN::benign_temp_spike_release": 8,
+    "MECH::SYN::benign_load_step_plateaus": 8,
+    "MECH::SYN::leak_exponential_saturation": 7,
+    "MECH::InputRetention": 5,
+    "MECH::LegitCacheGrowthPlateau": 3,
+    "MECH::InnerClassReference": 3,
+    "MECH::XmlDomNodes": 3,
+    "MECH::StableWork": 2,
+    "MECH::NumberParseBounded": 2,
+    "MECH::FileRoundTrip": 2,
+    "MECH::ShutdownHookLeak": 2,
+    "MECH::SubListView": 2,
+    "MECH::UnboundedKeySet": 2,
+    "MECH::CacheKeyProblems": 2,
+    "MECH::TimerSseLeak": 2,
+    "MECH::PersistenceContext": 2,
+    "MECH::MetaspaceClassGrowth": 2,
+    "MECH::ConnectionLeak": 2,
+    "MECH::HttpClientLeak": 2,
+    "MECH::TimerRetention": 2,
+    "MECH::MappedBufferLeak": 2,
+    "MECH::ObserverLeak": 2,
+    "MECH::ListenerChain": 2,
+    "MECH::SessionBloat": 2,
+    "MECH::ReferenceQueueBacklog": 2,
+    "MECH::SoftRefCacheAbuse": 2,
+    "MECH::WeakHashMapMisuse": 2,
+    "MECH::ArrayResizeLeak": 2,
+    "MECH::StreamLeak": 2,
+    "MECH::InternerGrowth": 2,
+    "MECH::ResultSetLeak": 2,
+    "MECH::StartupClassloadStable": 1,
+    "MECH::benign_size_bounded_template_cache": 1,
+    "MECH::benign_two_epoch_histograms": 1,
+    "MECH::benign_checkpoint_generation_swap": 1,
+    "MECH::benign_ttl_plan_cache": 1,
+    "MECH::benign_returned_lease_pool": 1,
+    "MECH::benign_double_buffer_checkpoint": 1,
+    "MECH::benign_finite_topic_state": 1,
+    "MECH::benign_flushed_event_batches": 1,
+    "MECH::benign_per_tenant_plan_budget": 1,
+    "MECH::benign_epoch_dedup_table": 1,
+    "MECH::benign_reused_scratch_workspace": 1,
+    "MECH::benign_two_bank_rotation": 1,
+    "MECH::benign_bounded_error_samples": 1,
+    "MECH::benign_drained_weak_metadata": 1,
+    "MECH::benign_fixed_metric_cardinality": 1,
+    "MECH::benign_reused_decode_workspace": 1,
+    "MECH::benign_report_coalescing": 1,
+    "MECH::benign_checkpoint_map_reset": 1,
+    "MECH::benign_drained_read_ahead_queue": 1,
+    "MECH::benign_bounded_image_hotset": 1,
+    "MECH::benign_current_previous_refresh": 1,
+    "MECH::benign_fixed_histogram_counters": 1,
+    "MECH::benign_drained_retry_batches": 1,
+    "MECH::benign_two_generation_schema_registry": 1,
+    "MECH::benign_expiring_audit_window": 1,
+    "MECH::orphaned_configuration_snapshots": 1,
+    "MECH::failed_decode_envelopes": 1,
+    "MECH::unresolved_future_callbacks": 1,
+    "MECH::unique_schema_descriptors": 1,
+    "MECH::unique_query_plan_catalog": 1,
+    "MECH::identity_map_without_clear": 1,
+    "MECH::uncompacted_segment_index": 1,
+    "MECH::per_locale_bundle_versions": 1,
+    "MECH::image_pyramid_roots": 1,
+    "MECH::orphaned_graph_paths": 1,
+    "MECH::unacknowledged_heap_frames": 1,
+    "MECH::stale_route_snapshots": 1,
+    "MECH::high_cardinality_rule_catalog": 1,
+    "MECH::uncompacted_column_vectors": 1,
+    "MECH::append_only_audit_chain": 1,
+    "MECH::unreleased_callback_captures": 1,
+    "MECH::retained_fingerprint_sources": 1,
+    "MECH::unretired_tenant_attribute_maps": 1,
+    "MECH::tokenized_document_fragments": 1,
+    "MECH::retained_validation_contexts": 1,
+    "MECH::cross_linked_ast_roots": 1,
+    "MECH::retained_heap_buffer_views": 1,
+    "MECH::per_revision_serializer_plans": 1,
+    "MECH::unacknowledged_delivery_state": 1,
+    "MECH::blob_and_reference_index": 1,
+    "MECH::ChurnStable": 1,
+    "MECH::BoundedFill": 1,
+    "MECH::LoadStepTransient": 1,
+    "MECH::BoundedRing": 1,
+    "MECH::SoftRelease": 1,
+    "MECH::AcceleratingRetention": 1,
+    "MECH::BurstyRetention": 1,
+    "MECH::DelayedRetention": 1,
+    "MECH::SawtoothRetention": 1,
+    "MECH::SlowRetention": 1
+  },
+  "cross_source_mechanism_token_overlap": {
+    "real_160_vs_leak_tests": [],
+    "real_160_vs_synthetic": [],
+    "leak_tests_vs_synthetic": []
+  },
+  "n_mechanism_components": 113,
+  "component_members": {
+    "MECH::StableWork": [
+      "StableWork"
+    ],
+    "MECH::AllocationChurn": [
+      "AllocationChurn",
+      "BatchProcessingClear",
+      "BoundedLruCache",
+      "BoundedQueue",
+      "BoundedTtlCache",
+      "ConnectionPoolNormal",
+      "DirectBufferPool",
+      "IdempotencyCacheTtl",
+      "InputValidated",
+      "LoadChangeNoLeak",
+      "MappedBufferReleased",
+      "MetricsBoundedTags",
+      "ObserverListenerRemoved",
+      "PeriodicWorkingSet",
+      "ReportGeneration",
+      "ReusedHttpClient",
+      "SlidingWindowDeque",
+      "SoftRefRelease",
+      "StreamingParse",
+      "TempSpikeThenRelease",
+      "ThreadLocalRemoved",
+      "ThreadPoolNormal",
+      "TimerTaskCancelled",
+      "VirtualThreadsFinish",
+      "WarmupThenStable",
+      "WeakRefUsage"
+    ],
+    "MECH::LegitCacheGrowthPlateau": [
+      "LegitCacheGrowthPlateau"
+    ],
+    "MECH::NumberParseBounded": [
+      "NumberParseBounded"
+    ],
+    "MECH::StartupClassloadStable": [
+      "StartupClassloadStable"
+    ],
+    "MECH::FileRoundTrip": [
+      "FileRoundTrip"
+    ],
+    "MECH::benign_size_bounded_template_cache": [
+      "benign_size_bounded_template_cache"
+    ],
+    "MECH::benign_two_epoch_histograms": [
+      "benign_two_epoch_histograms"
+    ],
+    "MECH::benign_checkpoint_generation_swap": [
+      "benign_checkpoint_generation_swap"
+    ],
+    "MECH::benign_ttl_plan_cache": [
+      "benign_ttl_plan_cache"
+    ],
+    "MECH::benign_returned_lease_pool": [
+      "benign_returned_lease_pool"
+    ],
+    "MECH::benign_double_buffer_checkpoint": [
+      "benign_double_buffer_checkpoint"
+    ],
+    "MECH::benign_finite_topic_state": [
+      "benign_finite_topic_state"
+    ],
+    "MECH::benign_flushed_event_batches": [
+      "benign_flushed_event_batches"
+    ],
+    "MECH::benign_per_tenant_plan_budget": [
+      "benign_per_tenant_plan_budget"
+    ],
+    "MECH::benign_epoch_dedup_table": [
+      "benign_epoch_dedup_table"
+    ],
+    "MECH::benign_reused_scratch_workspace": [
+      "benign_reused_scratch_workspace"
+    ],
+    "MECH::benign_two_bank_rotation": [
+      "benign_two_bank_rotation"
+    ],
+    "MECH::benign_bounded_error_samples": [
+      "benign_bounded_error_samples"
+    ],
+    "MECH::benign_drained_weak_metadata": [
+      "benign_drained_weak_metadata"
+    ],
+    "MECH::benign_fixed_metric_cardinality": [
+      "benign_fixed_metric_cardinality"
+    ],
+    "MECH::benign_reused_decode_workspace": [
+      "benign_reused_decode_workspace"
+    ],
+    "MECH::benign_report_coalescing": [
+      "benign_report_coalescing"
+    ],
+    "MECH::benign_checkpoint_map_reset": [
+      "benign_checkpoint_map_reset"
+    ],
+    "MECH::benign_drained_read_ahead_queue": [
+      "benign_drained_read_ahead_queue"
+    ],
+    "MECH::benign_bounded_image_hotset": [
+      "benign_bounded_image_hotset"
+    ],
+    "MECH::benign_current_previous_refresh": [
+      "benign_current_previous_refresh"
+    ],
+    "MECH::benign_fixed_histogram_counters": [
+      "benign_fixed_histogram_counters"
+    ],
+    "MECH::benign_drained_retry_batches": [
+      "benign_drained_retry_batches"
+    ],
+    "MECH::benign_two_generation_schema_registry": [
+      "benign_two_generation_schema_registry"
+    ],
+    "MECH::benign_expiring_audit_window": [
+      "benign_expiring_audit_window"
+    ],
+    "MECH::orphaned_configuration_snapshots": [
+      "orphaned_configuration_snapshots"
+    ],
+    "MECH::failed_decode_envelopes": [
+      "failed_decode_envelopes"
+    ],
+    "MECH::unresolved_future_callbacks": [
+      "unresolved_future_callbacks"
+    ],
+    "MECH::unique_schema_descriptors": [
+      "unique_schema_descriptors"
+    ],
+    "MECH::unique_query_plan_catalog": [
+      "unique_query_plan_catalog"
+    ],
+    "MECH::identity_map_without_clear": [
+      "identity_map_without_clear"
+    ],
+    "MECH::uncompacted_segment_index": [
+      "uncompacted_segment_index"
+    ],
+    "MECH::per_locale_bundle_versions": [
+      "per_locale_bundle_versions"
+    ],
+    "MECH::image_pyramid_roots": [
+      "image_pyramid_roots"
+    ],
+    "MECH::orphaned_graph_paths": [
+      "orphaned_graph_paths"
+    ],
+    "MECH::unacknowledged_heap_frames": [
+      "unacknowledged_heap_frames"
+    ],
+    "MECH::stale_route_snapshots": [
+      "stale_route_snapshots"
+    ],
+    "MECH::high_cardinality_rule_catalog": [
+      "high_cardinality_rule_catalog"
+    ],
+    "MECH::uncompacted_column_vectors": [
+      "uncompacted_column_vectors"
+    ],
+    "MECH::append_only_audit_chain": [
+      "append_only_audit_chain"
+    ],
+    "MECH::unreleased_callback_captures": [
+      "unreleased_callback_captures"
+    ],
+    "MECH::retained_fingerprint_sources": [
+      "retained_fingerprint_sources"
+    ],
+    "MECH::unretired_tenant_attribute_maps": [
+      "unretired_tenant_attribute_maps"
+    ],
+    "MECH::tokenized_document_fragments": [
+      "tokenized_document_fragments"
+    ],
+    "MECH::retained_validation_contexts": [
+      "retained_validation_contexts"
+    ],
+    "MECH::cross_linked_ast_roots": [
+      "cross_linked_ast_roots"
+    ],
+    "MECH::retained_heap_buffer_views": [
+      "retained_heap_buffer_views"
+    ],
+    "MECH::per_revision_serializer_plans": [
+      "per_revision_serializer_plans"
+    ],
+    "MECH::unacknowledged_delivery_state": [
+      "unacknowledged_delivery_state"
+    ],
+    "MECH::blob_and_reference_index": [
+      "blob_and_reference_index"
+    ],
+    "MECH::ChurnStable": [
+      "ChurnStable"
+    ],
+    "MECH::BoundedFill": [
+      "BoundedFill"
+    ],
+    "MECH::LoadStepTransient": [
+      "LoadStepTransient"
+    ],
+    "MECH::BoundedRing": [
+      "BoundedRing"
+    ],
+    "MECH::SoftRelease": [
+      "SoftRelease"
+    ],
+    "MECH::AcceleratingRetention": [
+      "AcceleratingRetention"
+    ],
+    "MECH::BurstyRetention": [
+      "BurstyRetention"
+    ],
+    "MECH::DelayedRetention": [
+      "DelayedRetention"
+    ],
+    "MECH::SawtoothRetention": [
+      "SawtoothRetention"
+    ],
+    "MECH::SlowRetention": [
+      "SlowRetention"
+    ],
+    "MECH::InnerClassReference": [
+      "InnerClassReference"
+    ],
+    "MECH::ShutdownHookLeak": [
+      "ShutdownHookLeak"
+    ],
+    "MECH::SubListView": [
+      "SubListView"
+    ],
+    "MECH::XmlDomNodes": [
+      "XmlDomNodes"
+    ],
+    "MECH::UnboundedKeySet": [
+      "UnboundedKeySet"
+    ],
+    "MECH::ClassLoaderLeak": [
+      "ClassLoaderLeak",
+      "ExecutorQueueGrowth",
+      "ThreadLeak"
+    ],
+    "MECH::InputRetention": [
+      "InputRetention",
+      "UnboundedAsyncQueue"
+    ],
+    "MECH::DiyCache": [
+      "DiyCache",
+      "HighCardinalityTags",
+      "ThreadLocalReused"
+    ],
+    "MECH::CacheKeyProblems": [
+      "CacheKeyProblems"
+    ],
+    "MECH::TimerSseLeak": [
+      "TimerSseLeak"
+    ],
+    "MECH::PersistenceContext": [
+      "PersistenceContext"
+    ],
+    "MECH::MetaspaceClassGrowth": [
+      "MetaspaceClassGrowth"
+    ],
+    "MECH::ConnectionLeak": [
+      "ConnectionLeak"
+    ],
+    "MECH::HttpClientLeak": [
+      "HttpClientLeak"
+    ],
+    "MECH::TimerRetention": [
+      "TimerRetention"
+    ],
+    "MECH::ByteArrayOutputStreamGrowth": [
+      "ByteArrayOutputStreamGrowth",
+      "DirectByteBufferLeak",
+      "NativeFragmentation",
+      "PropertiesGrowth",
+      "StaticCollectionGrowth"
+    ],
+    "MECH::MappedBufferLeak": [
+      "MappedBufferLeak"
+    ],
+    "MECH::ObserverLeak": [
+      "ObserverLeak"
+    ],
+    "MECH::ListenerChain": [
+      "ListenerChain"
+    ],
+    "MECH::SessionBloat": [
+      "SessionBloat"
+    ],
+    "MECH::ReferenceQueueBacklog": [
+      "ReferenceQueueBacklog"
+    ],
+    "MECH::SoftRefCacheAbuse": [
+      "SoftRefCacheAbuse"
+    ],
+    "MECH::WeakHashMapMisuse": [
+      "WeakHashMapMisuse"
+    ],
+    "MECH::ArrayResizeLeak": [
+      "ArrayResizeLeak"
+    ],
+    "MECH::StreamLeak": [
+      "StreamLeak"
+    ],
+    "MECH::InternerGrowth": [
+      "InternerGrowth"
+    ],
+    "MECH::ResultSetLeak": [
+      "ResultSetLeak"
+    ],
+    "MECH::SYN::leak_linear": [
+      "SYN::leak_linear"
+    ],
+    "MECH::SYN::leak_accelerating_piecewise": [
+      "SYN::leak_accelerating_piecewise"
+    ],
+    "MECH::SYN::leak_decelerating_piecewise": [
+      "SYN::leak_decelerating_piecewise"
+    ],
+    "MECH::SYN::leak_stepwise_batches": [
+      "SYN::leak_stepwise_batches"
+    ],
+    "MECH::SYN::leak_delayed": [
+      "SYN::leak_delayed"
+    ],
+    "MECH::SYN::leak_multiphase": [
+      "SYN::leak_multiphase"
+    ],
+    "MECH::SYN::leak_sawtooth_net": [
+      "SYN::leak_sawtooth_net"
+    ],
+    "MECH::SYN::leak_bursty_steps": [
+      "SYN::leak_bursty_steps"
+    ],
+    "MECH::SYN::leak_with_outliers": [
+      "SYN::leak_with_outliers"
+    ],
+    "MECH::SYN::leak_exponential_saturation": [
+      "SYN::leak_exponential_saturation"
+    ],
+    "MECH::SYN::benign_stable_jitter": [
+      "SYN::benign_stable_jitter"
+    ],
+    "MECH::SYN::benign_warmup_then_stable": [
+      "SYN::benign_warmup_then_stable"
+    ],
+    "MECH::SYN::benign_bounded_cache_fill_plateau": [
+      "SYN::benign_bounded_cache_fill_plateau"
+    ],
+    "MECH::SYN::benign_fill_plateau_release": [
+      "SYN::benign_fill_plateau_release"
+    ],
+    "MECH::SYN::benign_periodic_working_set": [
+      "SYN::benign_periodic_working_set"
+    ],
+    "MECH::SYN::benign_sawtooth_batch_clear": [
+      "SYN::benign_sawtooth_batch_clear"
+    ],
+    "MECH::SYN::benign_temp_spike_release": [
+      "SYN::benign_temp_spike_release"
+    ],
+    "MECH::SYN::benign_load_step_plateaus": [
+      "SYN::benign_load_step_plateaus"
+    ],
+    "MECH::SYN::benign_oscillation_plateau": [
+      "SYN::benign_oscillation_plateau"
+    ],
+    "MECH::SYN::benign_bounded_cache_outliers": [
+      "SYN::benign_bounded_cache_outliers"
+    ]
+  },
+  "analytic_features_n": 147,
+  "analytic_no_nan": true,
+  "synthetic_g2_status_missing": 0,
+  "synthetic_g3_status_missing": 0,
+  "variants": {
+    "A2": {
+      "file_base": "dataset_444_A2_b",
+      "n_rows": 444,
+      "n_features": 8,
+      "feature_columns": [
+        "b_1",
+        "b_2",
+        "b_3",
+        "b_4",
+        "b_5",
+        "b_6",
+        "b_7",
+        "b_8"
+      ]
+    },
+    "B2": {
+      "file_base": "dataset_444_B2_bd",
+      "n_rows": 444,
+      "n_features": 16,
+      "feature_columns": [
+        "b_1",
+        "b_2",
+        "b_3",
+        "b_4",
+        "b_5",
+        "b_6",
+        "b_7",
+        "b_8",
+        "d_1",
+        "d_2",
+        "d_3",
+        "d_4",
+        "d_5",
+        "d_6",
+        "d_7",
+        "d_8"
+      ]
+    },
+    "C2": {
+      "file_base": "dataset_444_C2_bdmask",
+      "n_rows": 444,
+      "n_features": 24,
+      "feature_columns": [
+        "b_1",
+        "b_2",
+        "b_3",
+        "b_4",
+        "b_5",
+        "b_6",
+        "b_7",
+        "b_8",
+        "d_1",
+        "d_2",
+        "d_3",
+        "d_4",
+        "d_5",
+        "d_6",
+        "d_7",
+        "d_8",
+        "m_1",
+        "m_2",
+        "m_3",
+        "m_4",
+        "m_5",
+        "m_6",
+        "m_7",
+        "m_8"
+      ]
+    },
+    "D": {
+      "file_base": "dataset_444_D_b_d_hs_he_mask",
+      "n_rows": 444,
+      "n_features": 42,
+      "feature_columns": [
+        "b_1",
+        "b_2",
+        "b_3",
+        "b_4",
+        "b_5",
+        "b_6",
+        "b_7",
+        "b_8",
+        "d_1",
+        "d_2",
+        "d_3",
+        "d_4",
+        "d_5",
+        "d_6",
+        "d_7",
+        "d_8",
+        "hs_1",
+        "hs_2",
+        "hs_3",
+        "hs_4",
+        "hs_5",
+        "hs_6",
+        "hs_7",
+        "hs_8",
+        "he_1",
+        "he_2",
+        "he_3",
+        "he_4",
+        "he_5",
+        "he_6",
+        "he_7",
+        "he_8",
+        "m_1",
+        "m_2",
+        "m_3",
+        "m_4",
+        "m_5",
+        "m_6",
+        "m_7",
+        "m_8",
+        "H_window_start",
+        "H_window_end"
+      ]
+    }
+  },
+  "n_points_total": 14371
+}

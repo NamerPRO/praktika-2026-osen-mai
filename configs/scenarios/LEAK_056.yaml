@@ -1,0 +1,25 @@
+scenario_id: LEAK_056
+scenario_type: leak
+scenario_class: offheap_accumulation
+entrypoint: apps.leak.Leak056
+leak_types:
+  - Mapped ByteBuffer
+description: "Mapped Byte Buffer с крупными регионами"
+expected_behavior: "быстрый рост mapped-памяти"
+expected_memory_domain:
+  - offheap
+  - native
+expected_growth_pattern: linear
+expected_detection_characteristics: "H_native: residual growth"
+retention_mechanism: "MappedByteBuffer удерживается ссылкой"
+classification_rationale: "отображаемая память остаётся занятой"
+combination: "single:MappedBufferLeak"
+parameters:
+  mapMiB: 32
+load:
+  base_rps: 20.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - MappedBufferLeak
+seed: 952

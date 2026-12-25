@@ -1,0 +1,28 @@
+scenario_id: BENIGN_093
+scenario_type: benign
+scenario_class: benign_stable
+entrypoint: apps.benign.Benign093
+leak_types:
+  []
+description: "Комбинация: виртуальные потоки + потоковый разбор"
+expected_behavior: "потоки завершаются, чанки освобождаются"
+expected_memory_domain:
+  - heap
+  - threads
+expected_growth_pattern: constant
+expected_detection_characteristics: "стабильно"
+retention_mechanism: "виртуальные потоки завершаются и не закрепляются + потоковая обработка по чанкам без удержания входа"
+classification_rationale: "число живых потоков ограничено | память пропорциональна одному чанку"
+combination: "VirtualThreadsFinish, StreamingParse"
+parameters:
+  schemaKiB: 48
+  chunkKiB: 8
+  chunks: 48
+load:
+  base_rps: 70.0
+  base_concurrency: 8.0
+profile: constant
+mechanisms:
+  - VirtualThreadsFinish
+  - StreamingParse
+seed: 2581

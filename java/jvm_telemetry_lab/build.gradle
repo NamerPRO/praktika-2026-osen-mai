@@ -1,0 +1,70 @@
+// Экспериментальный стенд детекции утечек памяти (этап 1).
+//
+// Историческая раскладка проекта СОХРАНЕНА: исходники в java/src и java/test
+// (на эти каталоги ссылаются генератор приложений tools/gen_apps.py,
+// docker/Dockerfile и вся документация). Gradle настроен под раскладку,
+// а не наоборот. Вывод компиляции тоже оставлен на исторических путях
+// (build/classes, build/test-classes): все скрипты стенда запускают
+// приложения как `java -cp build\classes ...` и продолжают работать
+// без изменений.
+//
+// Хост: JDK 24, Gradle 9.9+. Контейнер Docker компилирует java/src своим
+// javac (JDK 21 внутри образа) — миграция на хосте его не касается.
+
+plugins {
+    id 'java'
+}
+
+group = 'ru.mai.leaklab'
+version = '1.0.0'
+
+repositories {
+    mavenCentral()
+}
+
+sourceSets {
+    main {
+        java {
+            srcDirs = ['java/src']
+            destinationDirectory = layout.buildDirectory.dir('classes')
+        }
+    }
+    test {
+        java {
+            srcDirs = ['java/test']
+            destinationDirectory = layout.buildDirectory.dir('test-classes')
+        }
+    }
+}
+
+// В исходниках есть кириллица (комментарии, строки в JSON) — кодировка
+// обязательна, иначе javac под системной кодировкой Windows ломается.
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+dependencies {
+    // JUnit 5 — ТОЛЬКО тесты; рантайм-зависимостей у стенда нет
+    // (прежний junit-platform-console-standalone-1.11.4.jar из
+    // build/testlibs остаётся офлайн-запасом, см. tools/get_junit.ps1).
+    testImplementation platform('org.junit:junit-bom:5.11.4')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+tasks.named('test') {
+    useJUnitPlatform()
+    testLogging {
+        events = ['failed', 'skipped']
+        exceptionFormat = 'short'
+    }
+    // JfrOldObjectSampleTest пишет настоящую JFR-запись (аллоцирует
+    // ~200 МБ churn) — дефолтной кучи тест-JVM достаточно.
+}
+
+// Удобные псевдонимы, чтобы команды из документации оставались короткими.
+tasks.register('standClasses') {
+    group = 'build'
+    description = 'Компиляция стенда (= classes).'
+    dependsOn tasks.named('classes')
+}

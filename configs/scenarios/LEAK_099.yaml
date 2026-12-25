@@ -1,0 +1,32 @@
+scenario_id: LEAK_099
+scenario_type: leak
+scenario_class: unbounded_growth
+entrypoint: apps.leak.Leak099
+leak_types:
+  - Static Collection
+  - Stream Growth
+  - Properties Growth
+description: "Комбинация: несколько независимо растущих структур"
+expected_behavior: "три структуры растут параллельно"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G2: несколько кандидатов с ростом"
+retention_mechanism: "статическая коллекция с постоянным ростом + ByteArrayOutputStream только дописывается + долгоживущий Properties с постоянным добавлением ключей"
+classification_rationale: "структура не имеет предела роста | буфер потока растёт без reset() | структура растёт неограниченно"
+combination: "StaticCollectionGrowth, ByteArrayOutputStreamGrowth, PropertiesGrowth"
+parameters:
+  bytes: 4096
+  perRequest: 16
+  chunkKiB: 16
+  perRequest: 100
+  valueChars: 256
+load:
+  base_rps: 50.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - StaticCollectionGrowth
+  - ByteArrayOutputStreamGrowth
+  - PropertiesGrowth
+seed: 1683

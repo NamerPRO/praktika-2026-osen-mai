@@ -1,0 +1,24 @@
+scenario_id: LEAK_016
+scenario_type: non_leak_bounded
+scenario_class: bounded_context
+entrypoint: apps.leak.Leak016
+leak_types:
+  - ThreadLocal
+description: "ThreadLocal на переиспользуемых потоках: remove() не вызывается"
+expected_behavior: "удержание контекста ограничено числом потоков пула — не неограниченная утечка"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G1: стабильный уровень; роста с запросами нет"
+retention_mechanism: "ThreadLocal не очищается на переиспользуемых потоках"
+classification_rationale: "контекст предыдущего запроса остаётся на потоке пула"
+combination: "single:ThreadLocalReused"
+parameters:
+  contextKiB: 256
+load:
+  base_rps: 60.0
+  base_concurrency: 8.0
+profile: constant
+mechanisms:
+  - ThreadLocalReused
+seed: 272

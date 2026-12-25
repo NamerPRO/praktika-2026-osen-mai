@@ -1,0 +1,18 @@
+{
+  "dataset_444_service_fields.csv": {
+    "sha256": "e8069d3154333453ef7832824fcdd48390bd2c63b7d354599c7784a14d5dcece",
+    "bytes": 176281
+  },
+  "dataset_444_C2_bdmask.csv": {
+    "sha256": "940f8f8d14b48a2795cc69c8fc72cbfaebf18d9598a98e827cc5e3601cdc862b",
+    "bytes": 262444
+  },
+  "dataset_444_D_b_d_hs_he_mask.csv": {
+    "sha256": "8429ddb39a88494d769ca6e29eb9c78cab0f92fa75f4a8e02f1393480a55ac53",
+    "bytes": 348885
+  },
+  "dataset_444_analytic_features.csv": {
+    "sha256": "9c2016f7391c461841cdfb30d16b78ab3d8097cd42804baaf8b6ee3882dd94ba",
+    "bytes": 659011
+  }
+}

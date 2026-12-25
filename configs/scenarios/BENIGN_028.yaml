@@ -1,0 +1,25 @@
+scenario_id: BENIGN_028
+scenario_type: benign
+scenario_class: benign_pool_normal
+entrypoint: apps.benign.Benign028
+leak_types:
+  []
+description: "Малый пул соединений с крупными буферами"
+expected_behavior: "корректный отказ при исчерпании пула без утечки"
+expected_memory_domain:
+  - native
+expected_growth_pattern: constant
+expected_detection_characteristics: "G1: стабильный уровень"
+retention_mechanism: "соединения берутся и возвращаются в пул"
+classification_rationale: "размер пула фиксирован"
+combination: "single:ConnectionPoolNormal"
+parameters:
+  connBufferKiB: 128
+  poolSize: 32
+load:
+  base_rps: 80.0
+  base_concurrency: 8.0
+profile: constant
+mechanisms:
+  - ConnectionPoolNormal
+seed: 1476

@@ -1,0 +1,268 @@
+{
+  "results": [
+    {
+      "target": "provenance_source",
+      "feature_set": "C2_24",
+      "n_features": 24,
+      "n": 419,
+      "accuracy": 0.7517899761336515,
+      "classes": "leak_tests;real_160;synthetic",
+      "confusion_matrix": "[[50, 9, 7], [20, 100, 33], [20, 15, 165]]",
+      "per_class_recall": "{\"leak_tests\": 0.7575757575757576, \"real_160\": 0.6535947712418301, \"synthetic\": 0.825}",
+      "mean_max_proba": 0.6691334842845696
+    },
+    {
+      "target": "provenance_source",
+      "feature_set": "G1_47",
+      "n_features": 47,
+      "n": 419,
+      "accuracy": 0.9832935560859188,
+      "classes": "leak_tests;real_160;synthetic",
+      "confusion_matrix": "[[66, 0, 0], [0, 149, 4], [0, 3, 197]]",
+      "per_class_recall": "{\"leak_tests\": 1.0, \"real_160\": 0.9738562091503268, \"synthetic\": 0.985}",
+      "mean_max_proba": 0.8726525026387538
+    },
+    {
+      "target": "provenance_source",
+      "feature_set": "G2_40",
+      "n_features": 40,
+      "n": 419,
+      "accuracy": 0.8854415274463007,
+      "classes": "leak_tests;real_160;synthetic",
+      "confusion_matrix": "[[52, 14, 0], [31, 119, 3], [0, 0, 200]]",
+      "per_class_recall": "{\"leak_tests\": 0.7878787878787878, \"real_160\": 0.7777777777777778, \"synthetic\": 1.0}",
+      "mean_max_proba": 0.8498750294237235
+    },
+    {
+      "target": "provenance_source",
+      "feature_set": "G3_25",
+      "n_features": 25,
+      "n": 419,
+      "accuracy": 0.9260143198090692,
+      "classes": "leak_tests;real_160;synthetic",
+      "confusion_matrix": "[[56, 8, 2], [15, 136, 2], [3, 1, 196]]",
+      "per_class_recall": "{\"leak_tests\": 0.8484848484848485, \"real_160\": 0.8888888888888888, \"synthetic\": 0.98}",
+      "mean_max_proba": 0.8961118614289821
+    },
+    {
+      "target": "provenance_source",
+      "feature_set": "Q_20",
+      "n_features": 20,
+      "n": 419,
+      "accuracy": 0.8305489260143198,
+      "classes": "leak_tests;real_160;synthetic",
+      "confusion_matrix": "[[59, 4, 3], [5, 127, 21], [9, 29, 162]]",
+      "per_class_recall": "{\"leak_tests\": 0.8939393939393939, \"real_160\": 0.8300653594771242, \"synthetic\": 0.81}",
+      "mean_max_proba": 0.7607879917009214
+    },
+    {
+      "target": "provenance_source",
+      "feature_set": "F_15",
+      "n_features": 15,
+      "n": 419,
+      "accuracy": 0.847255369928401,
+      "classes": "leak_tests;real_160;synthetic",
+      "confusion_matrix": "[[64, 0, 2], [0, 141, 12], [0, 50, 150]]",
+      "per_class_recall": "{\"leak_tests\": 0.9696969696969697, \"real_160\": 0.9215686274509803, \"synthetic\": 0.75}",
+      "mean_max_proba": 0.831342135881214
+    },
+    {
+      "target": "provenance_source",
+      "feature_set": "analytic_v1_147",
+      "n_features": 147,
+      "n": 419,
+      "accuracy": 1.0,
+      "classes": "leak_tests;real_160;synthetic",
+      "confusion_matrix": "[[66, 0, 0], [0, 153, 0], [0, 0, 200]]",
+      "per_class_recall": "{\"leak_tests\": 1.0, \"real_160\": 1.0, \"synthetic\": 1.0}",
+      "mean_max_proba": 0.9857902930936414
+    },
+    {
+      "target": "provenance_source",
+      "feature_set": "analytic_v2_147",
+      "n_features": 147,
+      "n": 419,
+      "accuracy": 1.0,
+      "classes": "leak_tests;real_160;synthetic",
+      "confusion_matrix": "[[66, 0, 0], [0, 153, 0], [0, 0, 200]]",
+      "per_class_recall": "{\"leak_tests\": 1.0, \"real_160\": 1.0, \"synthetic\": 1.0}",
+      "mean_max_proba": 0.9535845121466521
+    },
+    {
+      "target": "provenance_source",
+      "feature_set": "E6_F_v1_169",
+      "n_features": 169,
+      "n": 419,
+      "accuracy": 1.0,
+      "classes": "leak_tests;real_160;synthetic",
+      "confusion_matrix": "[[66, 0, 0], [0, 153, 0], [0, 0, 200]]",
+      "per_class_recall": "{\"leak_tests\": 1.0, \"real_160\": 1.0, \"synthetic\": 1.0}",
+      "mean_max_proba": 0.9854063523091535
+    },
+    {
+      "target": "provenance_source",
+      "feature_set": "E6_F_v2_169",
+      "n_features": 169,
+      "n": 419,
+      "accuracy": 1.0,
+      "classes": "leak_tests;real_160;synthetic",
+      "confusion_matrix": "[[66, 0, 0], [0, 153, 0], [0, 0, 200]]",
+      "per_class_recall": "{\"leak_tests\": 1.0, \"real_160\": 1.0, \"synthetic\": 1.0}",
+      "mean_max_proba": 0.9545824192423958
+    },
+    {
+      "target": "provenance_source",
+      "feature_set": "E5_F_v2_171",
+      "n_features": 171,
+      "n": 419,
+      "accuracy": 1.0,
+      "classes": "leak_tests;real_160;synthetic",
+      "confusion_matrix": "[[66, 0, 0], [0, 153, 0], [0, 0, 200]]",
+      "per_class_recall": "{\"leak_tests\": 1.0, \"real_160\": 1.0, \"synthetic\": 1.0}",
+      "mean_max_proba": 0.9528563451493794
+    },
+    {
+      "target": "provenance_source",
+      "feature_set": "E6_F_v2_no_status_flags",
+      "n_features": 149,
+      "n": 419,
+      "accuracy": 1.0,
+      "classes": "leak_tests;real_160;synthetic",
+      "confusion_matrix": "[[66, 0, 0], [0, 153, 0], [0, 0, 200]]",
+      "per_class_recall": "{\"leak_tests\": 1.0, \"real_160\": 1.0, \"synthetic\": 1.0}",
+      "mean_max_proba": 0.9555678383208304
+    },
+    {
+      "target": "analysis_source",
+      "feature_set": "C2_24",
+      "n_features": 24,
+      "n": 419,
+      "accuracy": 0.7589498806682577,
+      "classes": "real_challenge;real_v10;synthetic",
+      "confusion_matrix": "[[40, 17, 3], [13, 111, 35], [5, 28, 167]]",
+      "per_class_recall": "{\"real_challenge\": 0.6666666666666666, \"real_v10\": 0.6981132075471698, \"synthetic\": 0.835}",
+      "mean_max_proba": 0.5947897297674292
+    },
+    {
+      "target": "analysis_source",
+      "feature_set": "G1_47",
+      "n_features": 47,
+      "n": 419,
+      "accuracy": 0.9427207637231504,
+      "classes": "real_challenge;real_v10;synthetic",
+      "confusion_matrix": "[[52, 7, 1], [4, 149, 6], [0, 6, 194]]",
+      "per_class_recall": "{\"real_challenge\": 0.8666666666666667, \"real_v10\": 0.9371069182389937, \"synthetic\": 0.97}",
+      "mean_max_proba": 0.8331561359513665
+    },
+    {
+      "target": "analysis_source",
+      "feature_set": "G2_40",
+      "n_features": 40,
+      "n": 419,
+      "accuracy": 0.9021479713603818,
+      "classes": "real_challenge;real_v10;synthetic",
+      "confusion_matrix": "[[41, 19, 0], [20, 137, 2], [0, 0, 200]]",
+      "per_class_recall": "{\"real_challenge\": 0.6833333333333333, \"real_v10\": 0.8616352201257862, \"synthetic\": 1.0}",
+      "mean_max_proba": 0.8586317967844517
+    },
+    {
+      "target": "analysis_source",
+      "feature_set": "G3_25",
+      "n_features": 25,
+      "n": 419,
+      "accuracy": 0.9021479713603818,
+      "classes": "real_challenge;real_v10;synthetic",
+      "confusion_matrix": "[[50, 10, 0], [21, 134, 4], [0, 6, 194]]",
+      "per_class_recall": "{\"real_challenge\": 0.8333333333333334, \"real_v10\": 0.8427672955974843, \"synthetic\": 0.97}",
+      "mean_max_proba": 0.8664063782401457
+    },
+    {
+      "target": "analysis_source",
+      "feature_set": "Q_20",
+      "n_features": 20,
+      "n": 419,
+      "accuracy": 0.8114558472553699,
+      "classes": "real_challenge;real_v10;synthetic",
+      "confusion_matrix": "[[46, 10, 4], [11, 129, 19], [3, 32, 165]]",
+      "per_class_recall": "{\"real_challenge\": 0.7666666666666667, \"real_v10\": 0.8113207547169812, \"synthetic\": 0.825}",
+      "mean_max_proba": 0.7108919061020761
+    },
+    {
+      "target": "analysis_source",
+      "feature_set": "F_15",
+      "n_features": 15,
+      "n": 419,
+      "accuracy": 0.8448687350835322,
+      "classes": "real_challenge;real_v10;synthetic",
+      "confusion_matrix": "[[46, 9, 5], [4, 144, 11], [27, 9, 164]]",
+      "per_class_recall": "{\"real_challenge\": 0.7666666666666667, \"real_v10\": 0.9056603773584906, \"synthetic\": 0.82}",
+      "mean_max_proba": 0.8012855134429512
+    },
+    {
+      "target": "analysis_source",
+      "feature_set": "analytic_v1_147",
+      "n_features": 147,
+      "n": 419,
+      "accuracy": 0.9713603818615751,
+      "classes": "real_challenge;real_v10;synthetic",
+      "confusion_matrix": "[[53, 7, 0], [5, 154, 0], [0, 0, 200]]",
+      "per_class_recall": "{\"real_challenge\": 0.8833333333333333, \"real_v10\": 0.9685534591194969, \"synthetic\": 1.0}",
+      "mean_max_proba": 0.9390333905085698
+    },
+    {
+      "target": "analysis_source",
+      "feature_set": "analytic_v2_147",
+      "n_features": 147,
+      "n": 419,
+      "accuracy": 0.9689737470167065,
+      "classes": "real_challenge;real_v10;synthetic",
+      "confusion_matrix": "[[52, 8, 0], [5, 154, 0], [0, 0, 200]]",
+      "per_class_recall": "{\"real_challenge\": 0.8666666666666667, \"real_v10\": 0.9685534591194969, \"synthetic\": 1.0}",
+      "mean_max_proba": 0.9090039245117174
+    },
+    {
+      "target": "analysis_source",
+      "feature_set": "E6_F_v1_169",
+      "n_features": 169,
+      "n": 419,
+      "accuracy": 0.9713603818615751,
+      "classes": "real_challenge;real_v10;synthetic",
+      "confusion_matrix": "[[53, 7, 0], [5, 154, 0], [0, 0, 200]]",
+      "per_class_recall": "{\"real_challenge\": 0.8833333333333333, \"real_v10\": 0.9685534591194969, \"synthetic\": 1.0}",
+      "mean_max_proba": 0.9378623680088025
+    },
+    {
+      "target": "analysis_source",
+      "feature_set": "E6_F_v2_169",
+      "n_features": 169,
+      "n": 419,
+      "accuracy": 0.9713603818615751,
+      "classes": "real_challenge;real_v10;synthetic",
+      "confusion_matrix": "[[53, 7, 0], [5, 154, 0], [0, 0, 200]]",
+      "per_class_recall": "{\"real_challenge\": 0.8833333333333333, \"real_v10\": 0.9685534591194969, \"synthetic\": 1.0}",
+      "mean_max_proba": 0.9086608814052912
+    },
+    {
+      "target": "analysis_source",
+      "feature_set": "E5_F_v2_171",
+      "n_features": 171,
+      "n": 419,
+      "accuracy": 0.9665871121718377,
+      "classes": "real_challenge;real_v10;synthetic",
+      "confusion_matrix": "[[51, 9, 0], [5, 154, 0], [0, 0, 200]]",
+      "per_class_recall": "{\"real_challenge\": 0.85, \"real_v10\": 0.9685534591194969, \"synthetic\": 1.0}",
+      "mean_max_proba": 0.9042132532915358
+    },
+    {
+      "target": "analysis_source",
+      "feature_set": "E6_F_v2_no_status_flags",
+      "n_features": 149,
+      "n": 419,
+      "accuracy": 0.9713603818615751,
+      "classes": "real_challenge;real_v10;synthetic",
+      "confusion_matrix": "[[53, 7, 0], [5, 154, 0], [0, 0, 200]]",
+      "per_class_recall": "{\"real_challenge\": 0.8833333333333333, \"real_v10\": 0.9685534591194969, \"synthetic\": 1.0}",
+      "mean_max_proba": 0.9077423346409291
+    }
+  ]
+}

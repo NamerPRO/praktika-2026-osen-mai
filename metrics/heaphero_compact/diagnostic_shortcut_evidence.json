@@ -1,0 +1,116 @@
+{
+  "train300_leak_groups": {
+    "combined_benign": 0,
+    "cross_domain_leak": 15,
+    "heap_benign": 0,
+    "heap_leak": 25,
+    "heap_transient_bounded_negative": 0,
+    "legacy_heap_leak_extra": 15,
+    "metaspace_benign": 0,
+    "metaspace_leak": 25,
+    "native_benign": 0,
+    "native_leak": 25,
+    "offheap_benign": 0,
+    "offheap_leak": 15,
+    "threads_benign": 0,
+    "threads_heap_leak": 15,
+    "threads_leak": 15,
+    "threads_resource_exhaustion": 0
+  },
+  "train300_benign_groups": {
+    "combined_benign": 15,
+    "cross_domain_leak": 0,
+    "heap_benign": 25,
+    "heap_leak": 0,
+    "heap_transient_bounded_negative": 15,
+    "legacy_heap_leak_extra": 0,
+    "metaspace_benign": 25,
+    "metaspace_leak": 0,
+    "native_benign": 25,
+    "native_leak": 0,
+    "offheap_benign": 15,
+    "offheap_leak": 0,
+    "threads_benign": 15,
+    "threads_heap_leak": 0,
+    "threads_leak": 0,
+    "threads_resource_exhaustion": 15
+  },
+  "old228_domain_label": {
+    "heap": {
+      "0": 84,
+      "1": 66
+    },
+    "heap;offheap": {
+      "0": 1,
+      "1": 0
+    },
+    "heap;threads": {
+      "0": 12,
+      "1": 2
+    },
+    "metaspace": {
+      "0": 4,
+      "1": 10
+    },
+    "metaspace;threads": {
+      "0": 0,
+      "1": 1
+    },
+    "native": {
+      "0": 8,
+      "1": 8
+    },
+    "native;heap": {
+      "0": 1,
+      "1": 2
+    },
+    "native;offheap;heap": {
+      "0": 1,
+      "1": 0
+    },
+    "native;threads": {
+      "0": 1,
+      "1": 0
+    },
+    "offheap": {
+      "0": 3,
+      "1": 3
+    },
+    "offheap;heap": {
+      "0": 1,
+      "1": 1
+    },
+    "offheap;native": {
+      "0": 3,
+      "1": 3
+    },
+    "threads": {
+      "0": 8,
+      "1": 2
+    },
+    "threads;heap": {
+      "0": 0,
+      "1": 1
+    },
+    "threads;native": {
+      "0": 0,
+      "1": 2
+    }
+  },
+  "old228_heap_leak_n": 66,
+  "train300_heap_columns_note": "train300 domains are combined strings; pure heap rows = (mtr.domain=='heap')",
+  "logreg_coefficients": {
+    "hh_heap_velocity_norm_per_min": 0.09855127129445228,
+    "hh_heap_stochastic_dev_frac": -0.1326270167020373,
+    "hh_alloc_rate_mean_norm_per_min": 0.2386931580218855,
+    "hh_alloc_spike_ratio_q99_q50": -0.09297755227992849,
+    "hh_gc_pause_max_ms": 0.3344116407138554,
+    "hh_gc_pause_share": -0.46899750603337925,
+    "hh_gc_recovery_efficiency_mean": -0.4302820362949444,
+    "hh_postgc_old_baseline_slope_mib_per_cycle": 0.3223689667383555,
+    "hh_oldgen_promotion_velocity_mean_mib_per_min": -0.5235407524086414,
+    "hh_thread_count_slope_per_min": 0.03772995611744356,
+    "hh_metaspace_velocity_mib_per_min": 0.8186542410139676,
+    "hh_offheap_residual_slope_mib_per_min": 4.468867653553261
+  }
+}

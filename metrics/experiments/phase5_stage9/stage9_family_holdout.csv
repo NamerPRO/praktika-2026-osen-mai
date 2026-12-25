@@ -1,0 +1,7 @@
+probe,model,n_train,n_train_leak,n_train_benign,n_train_groups,n_test,n_test_leak,n_test_benign,n_test_groups,best_iteration,threshold,TP,FP,TN,FN,TPR,FPR,Precision,Recall,F1,BalancedAccuracy,PR_AUC,ROC_AUC,Brier,mean_prob_benign,mean_prob_leak,note
+holdout_newtests_full,catboost_C,150,25,125,63,10,5,5,7,102,0.5,2,0,5,3,0.4,0.0,1.0,0.4,0.5714285714285715,0.7,0.9666666666666667,0.9600000000000001,0.2500203164809247,0.019382268243179096,0.35852027187905394,
+holdout_newtests_full,random_forest_C,150,25,125,63,10,5,5,7,200,0.5,3,0,5,2,0.6,0.0,1.0,0.6,0.7499999999999999,0.8,0.8857142857142857,0.84,0.20294213739243308,0.030450170095821107,0.49402018432738826,
+holdout_benign_bounded_cache_family,catboost_C,141,30,111,64,19,0,19,1,54,0.5,0,0,19,0,,0.0,0.0,,0.0,,,,0.019067163313826584,0.11243129606945909,,test has only benign windows; TPR/ROC-AUC undefined
+holdout_benign_bounded_cache_family,random_forest_C,141,30,111,64,19,0,19,1,200,0.5,0,0,19,0,,0.0,0.0,,0.0,,,,0.026047287995560997,0.13244241714504357,,test has only benign windows; TPR/ROC-AUC undefined
+holdout_controlling_stake,catboost_C,110,5,105,15,50,25,25,50,49,0.5,0,0,25,25,0.0,0.0,0.0,0.0,0.0,0.5,0.6217944147355912,0.6639999999999999,0.34933155403825034,0.1629697723333658,0.1849291089572426,training set contains very few leak windows
+holdout_controlling_stake,random_forest_C,110,5,105,15,50,25,25,50,200,0.5,21,14,11,4,0.84,0.56,0.6,0.84,0.7000000000000001,0.64,0.6499817028849286,0.6952,0.23194884478493896,0.49779847926332144,0.6303796175060734,training set contains very few leak windows

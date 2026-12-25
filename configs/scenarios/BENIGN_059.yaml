@@ -1,0 +1,24 @@
+scenario_id: BENIGN_059
+scenario_type: benign
+scenario_class: benign_streaming
+entrypoint: apps.benign.Benign059
+leak_types:
+  []
+description: "Валидация чисел до разбора"
+expected_behavior: "большие входы отклоняются"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: constant
+expected_detection_characteristics: "G1: стабильно"
+retention_mechanism: "валидация диапазона до разбора числа"
+classification_rationale: "большие входы отклоняются"
+combination: "single:NumberParseBounded"
+parameters:
+  maxExponent: 1000
+load:
+  base_rps: 80.0
+  base_concurrency: 2.0
+profile: constant
+mechanisms:
+  - NumberParseBounded
+seed: 2003

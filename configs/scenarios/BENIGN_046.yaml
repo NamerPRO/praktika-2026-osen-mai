@@ -1,0 +1,25 @@
+scenario_id: BENIGN_046
+scenario_type: benign
+scenario_class: benign_timer
+entrypoint: apps.benign.Benign046
+leak_types:
+  []
+description: "Отменяемые задачи с крупными payload"
+expected_behavior: "завершённые задачи не удерживаются"
+expected_memory_domain:
+  - heap
+  - threads
+expected_growth_pattern: constant
+expected_detection_characteristics: "стабильно"
+retention_mechanism: "периодические задачи корректно отменяются"
+classification_rationale: "число активных задач ограничено"
+combination: "single:TimerTaskCancelled"
+parameters:
+  payloadKiB: 128
+load:
+  base_rps: 50.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - TimerTaskCancelled
+seed: 1782

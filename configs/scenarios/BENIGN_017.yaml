@@ -1,0 +1,25 @@
+scenario_id: BENIGN_017
+scenario_type: benign
+scenario_class: benign_periodic
+entrypoint: apps.benign.Benign017
+leak_types:
+  []
+description: "Периодический рабочий набор 16 МиБ"
+expected_behavior: "пилообразный профиль с освобождением окна"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: periodic
+expected_detection_characteristics: "G1: периодичность без устойчивого тренда"
+retention_mechanism: "периодический рабочий набор: окно берётся и освобождается"
+classification_rationale: "пилообразный профиль без накопления"
+combination: "single:PeriodicWorkingSet"
+parameters:
+  periodSec: 15
+  windowMiB: 16
+load:
+  base_rps: 50.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - PeriodicWorkingSet
+seed: 1289

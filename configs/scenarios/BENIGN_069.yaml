@@ -1,0 +1,23 @@
+scenario_id: BENIGN_069
+scenario_type: benign
+scenario_class: benign_stable
+entrypoint: apps.benign.Benign069
+leak_types:
+  []
+description: "Классы загружаются один раз при старте"
+expected_behavior: "Metaspace стабильна"
+expected_memory_domain:
+  - metaspace
+expected_growth_pattern: constant
+expected_detection_characteristics: "H_meta: наклон ~0"
+retention_mechanism: "классы загружаются один раз при старте"
+classification_rationale: "Metaspace стабильна"
+combination: "single:StartupClassloadStable"
+parameters:
+load:
+  base_rps: 60.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - StartupClassloadStable
+seed: 2173

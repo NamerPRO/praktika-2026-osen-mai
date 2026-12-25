@@ -1,0 +1,27 @@
+scenario_id: BENIGN_075
+scenario_type: benign
+scenario_class: benign_pool_normal
+entrypoint: apps.benign.Benign075
+leak_types:
+  []
+description: "Комбинация: пул соединений + переиспользуемый клиент"
+expected_behavior: "ресурсы ограничены и переиспользуются"
+expected_memory_domain:
+  - native
+  - threads
+expected_growth_pattern: constant
+expected_detection_characteristics: "стабильно"
+retention_mechanism: "соединения берутся и возвращаются в пул + один переиспользуемый HttpClient"
+classification_rationale: "размер пула фиксирован | число потоков и селекторов стабильно"
+combination: "ConnectionPoolNormal, ReusedHttpClient"
+parameters:
+  connBufferKiB: 64
+  poolSize: 64
+load:
+  base_rps: 70.0
+  base_concurrency: 8.0
+profile: constant
+mechanisms:
+  - ConnectionPoolNormal
+  - ReusedHttpClient
+seed: 2275

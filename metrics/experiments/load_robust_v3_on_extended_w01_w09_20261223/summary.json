@@ -1,0 +1,89 @@
+{
+  "experiment": "loadproof_v3_extended_w01_w09_20261223",
+  "n_eval": 117,
+  "waves": [
+    "col_absth_ext_20261223_w01",
+    "col_absth_ext_20261223_w02",
+    "col_absth_ext_20261223_w03",
+    "col_absth_ext_20261223_w04",
+    "col_absth_ext_20261223_w05",
+    "col_absth_ext_20261223_w06",
+    "col_absth_ext_20261223_w07",
+    "col_absth_ext_20261223_w08",
+    "col_absth_ext_20261223_w09"
+  ],
+  "n_leak": 59,
+  "n_nonleak": 58,
+  "label_name_counts": {
+    "leak": 59,
+    "benign": 58
+  },
+  "scenario_type_counts": {
+    "leak": 59,
+    "benign": 34,
+    "resource_exhaustion": 12,
+    "non_leak_transient": 7,
+    "non_leak_bounded": 5
+  },
+  "group_counts": {
+    "offheap_leak": 13,
+    "combined_benign": 12,
+    "heap_transient_bounded_negative": 12,
+    "legacy_heap_leak_extra": 12,
+    "threads_resource_exhaustion": 12,
+    "threads_heap_leak": 12,
+    "cross_domain_leak": 11,
+    "offheap_benign": 11,
+    "threads_benign": 11,
+    "threads_leak": 11
+  },
+  "domain_counts": {
+    "threads": 34,
+    "heap": 24,
+    "offheap": 17,
+    "heap;threads": 16,
+    "threads;native": 7,
+    "offheap;native": 7,
+    "offheap;heap": 6,
+    "native;offheap;heap": 3,
+    "native;heap": 2,
+    "metaspace;threads": 1
+  },
+  "load_band_counts": {
+    "low": 39,
+    "medium": 39,
+    "high": 39
+  },
+  "globalStatus_counts": {
+    "OK": 117
+  },
+  "g1_status_counts": {
+    "DEGRADED": 115,
+    "INSUFFICIENT": 2
+  },
+  "train_overlap": [],
+  "threshold": 0.5,
+  "models": [
+    "LOADPROOF_V3__catboost",
+    "LOADPROOF_V3__random_forest"
+  ],
+  "selected_features": 336,
+  "feature_nan_fraction_overall": 0.0013736263736263737,
+  "rows_with_any_nan_selected": 44,
+  "nan_features": {
+    "f5_object_age_median_log1p": 42,
+    "native_b_heap": 2,
+    "lif_live_yield_late_per_alloc": 2,
+    "lif_live_yield_persistence": 2,
+    "lif_late_slope": 2,
+    "lif_late_live_start_mib": 2,
+    "lif_late_live_end_mib": 2
+  },
+  "collection_validation": {
+    "n_expected": 117,
+    "n_discovered": 117,
+    "missing": [],
+    "invalid": []
+  },
+  "elapsed_sec": 49.8
+}

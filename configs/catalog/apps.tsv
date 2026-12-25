@@ -1,0 +1,201 @@
+scenario_id	entrypoint	scenario_type	scenario_class	combination
+LEAK_001	apps.leak.Leak001	non_leak_transient	transient_retention	single:LongStackFrame
+LEAK_002	apps.leak.Leak002	non_leak_transient	transient_retention	single:LongStackFrame
+LEAK_003	apps.leak.Leak003	non_leak_transient	transient_retention	single:LongStackFrame
+LEAK_004	apps.leak.Leak004	leak	heap_retention	single:InnerClassReference
+LEAK_005	apps.leak.Leak005	leak	heap_retention	single:InnerClassReference
+LEAK_006	apps.leak.Leak006	leak	heap_retention	single:InnerClassReference
+LEAK_007	apps.leak.Leak007	leak	heap_retention	single:ShutdownHookLeak
+LEAK_008	apps.leak.Leak008	leak	heap_retention	single:ShutdownHookLeak
+LEAK_009	apps.leak.Leak009	leak	heap_retention	single:SubListView
+LEAK_010	apps.leak.Leak010	leak	heap_retention	single:SubListView
+LEAK_011	apps.leak.Leak011	leak	heap_retention	single:XmlDomNodes
+LEAK_012	apps.leak.Leak012	leak	heap_retention	single:XmlDomNodes
+LEAK_013	apps.leak.Leak013	leak	heap_retention	single:XmlDomNodes
+LEAK_014	apps.leak.Leak014	leak	unbounded_growth	single:UnboundedKeySet
+LEAK_015	apps.leak.Leak015	leak	unbounded_growth	single:UnboundedKeySet
+LEAK_016	apps.leak.Leak016	non_leak_bounded	bounded_context	single:ThreadLocalReused
+LEAK_017	apps.leak.Leak017	non_leak_bounded	bounded_context	single:ThreadLocalReused
+LEAK_018	apps.leak.Leak018	non_leak_bounded	bounded_context	single:ThreadLocalReused
+LEAK_019	apps.leak.Leak019	non_leak_bounded	bounded_context	single:ThreadLocalVirtualThreads
+LEAK_020	apps.leak.Leak020	non_leak_bounded	bounded_context	single:ThreadLocalVirtualThreads
+LEAK_021	apps.leak.Leak021	leak	thread_leak	single:ThreadLeak
+LEAK_022	apps.leak.Leak022	leak	thread_leak	single:ThreadLeak
+LEAK_023	apps.leak.Leak023	leak	unbounded_growth	single:UnboundedAsyncQueue
+LEAK_024	apps.leak.Leak024	leak	unbounded_growth	single:UnboundedAsyncQueue
+LEAK_025	apps.leak.Leak025	resource_exhaustion	resource_exhaustion	single:Deadlock
+LEAK_026	apps.leak.Leak026	resource_exhaustion	resource_exhaustion	single:ConcurrentHashMapComputeDeadlock
+LEAK_027	apps.leak.Leak027	resource_exhaustion	resource_exhaustion	single:ThreadStarvation
+LEAK_028	apps.leak.Leak028	resource_exhaustion	resource_exhaustion	single:ThreadPoolSelfSubmit
+LEAK_029	apps.leak.Leak029	leak	unbounded_growth	single:DiyCache
+LEAK_030	apps.leak.Leak030	leak	unbounded_growth	single:DiyCache
+LEAK_031	apps.leak.Leak031	leak	unbounded_growth	single:DiyCache
+LEAK_032	apps.leak.Leak032	leak	unbounded_growth	single:CacheKeyProblems
+LEAK_033	apps.leak.Leak033	leak	unbounded_growth	single:CacheKeyProblems
+LEAK_034	apps.leak.Leak034	leak	unbounded_growth	single:HighCardinalityTags
+LEAK_035	apps.leak.Leak035	leak	unbounded_growth	single:HighCardinalityTags
+LEAK_036	apps.leak.Leak036	leak	heap_retention	single:TimerSseLeak
+LEAK_037	apps.leak.Leak037	leak	heap_retention	single:TimerSseLeak
+LEAK_038	apps.leak.Leak038	leak	heap_retention	single:PersistenceContext
+LEAK_039	apps.leak.Leak039	leak	heap_retention	single:PersistenceContext
+LEAK_040	apps.leak.Leak040	leak	metaspace_growth	single:ClassLoaderLeak
+LEAK_041	apps.leak.Leak041	leak	metaspace_growth	single:ClassLoaderLeak
+LEAK_042	apps.leak.Leak042	leak	metaspace_growth	single:MetaspaceClassGrowth
+LEAK_043	apps.leak.Leak043	leak	metaspace_growth	single:MetaspaceClassGrowth
+LEAK_044	apps.leak.Leak044	leak	resource_leak	single:ConnectionLeak
+LEAK_045	apps.leak.Leak045	leak	resource_leak	single:ConnectionLeak
+LEAK_046	apps.leak.Leak046	leak	resource_leak	single:HttpClientLeak
+LEAK_047	apps.leak.Leak047	leak	resource_leak	single:HttpClientLeak
+LEAK_048	apps.leak.Leak048	leak	heap_retention	single:TimerRetention
+LEAK_049	apps.leak.Leak049	leak	heap_retention	single:TimerRetention
+LEAK_050	apps.leak.Leak050	leak	offheap_accumulation	single:DirectByteBufferLeak
+LEAK_051	apps.leak.Leak051	leak	offheap_accumulation	single:DirectByteBufferLeak
+LEAK_052	apps.leak.Leak052	leak	offheap_accumulation	single:DirectByteBufferLeak
+LEAK_053	apps.leak.Leak053	leak	native_fragmentation	single:NativeFragmentation
+LEAK_054	apps.leak.Leak054	leak	native_fragmentation	single:NativeFragmentation
+LEAK_055	apps.leak.Leak055	leak	offheap_accumulation	single:MappedBufferLeak
+LEAK_056	apps.leak.Leak056	leak	offheap_accumulation	single:MappedBufferLeak
+LEAK_057	apps.leak.Leak057	non_leak_transient	input_burst_transient	single:XmlBillionLaughs
+LEAK_058	apps.leak.Leak058	non_leak_transient	input_burst_transient	single:XmlBillionLaughs
+LEAK_059	apps.leak.Leak059	non_leak_transient	input_burst_transient	single:NumberParse
+LEAK_060	apps.leak.Leak060	non_leak_transient	input_burst_transient	single:NumberParse
+LEAK_061	apps.leak.Leak061	leak	input_driven	single:InputRetention
+LEAK_062	apps.leak.Leak062	leak	input_driven	single:InputRetention
+LEAK_063	apps.leak.Leak063	leak	heap_retention	single:ObserverLeak
+LEAK_064	apps.leak.Leak064	leak	heap_retention	single:ObserverLeak
+LEAK_065	apps.leak.Leak065	leak	heap_retention	single:ListenerChain
+LEAK_066	apps.leak.Leak066	leak	heap_retention	single:ListenerChain
+LEAK_067	apps.leak.Leak067	leak	heap_retention	single:SessionBloat
+LEAK_068	apps.leak.Leak068	leak	heap_retention	single:SessionBloat
+LEAK_069	apps.leak.Leak069	leak	heap_retention	single:ReferenceQueueBacklog
+LEAK_070	apps.leak.Leak070	leak	heap_retention	single:ReferenceQueueBacklog
+LEAK_071	apps.leak.Leak071	leak	pressure_dependent_retention	single:SoftRefCacheAbuse
+LEAK_072	apps.leak.Leak072	leak	pressure_dependent_retention	single:SoftRefCacheAbuse
+LEAK_073	apps.leak.Leak073	leak	unbounded_growth	single:StaticCollectionGrowth
+LEAK_074	apps.leak.Leak074	leak	unbounded_growth	single:StaticCollectionGrowth
+LEAK_075	apps.leak.Leak075	leak	unbounded_growth	single:WeakHashMapMisuse
+LEAK_076	apps.leak.Leak076	leak	unbounded_growth	single:WeakHashMapMisuse
+LEAK_077	apps.leak.Leak077	leak	unbounded_growth	single:ByteArrayOutputStreamGrowth
+LEAK_078	apps.leak.Leak078	leak	unbounded_growth	single:ByteArrayOutputStreamGrowth
+LEAK_079	apps.leak.Leak079	leak	resource_leak	single:ExecutorQueueGrowth
+LEAK_080	apps.leak.Leak080	leak	resource_leak	single:ExecutorQueueGrowth
+LEAK_081	apps.leak.Leak081	leak	heap_retention	single:ArrayResizeLeak
+LEAK_082	apps.leak.Leak082	leak	heap_retention	single:ArrayResizeLeak
+LEAK_083	apps.leak.Leak083	leak	resource_leak	single:StreamLeak
+LEAK_084	apps.leak.Leak084	leak	resource_leak	single:StreamLeak
+LEAK_085	apps.leak.Leak085	leak	unbounded_growth	single:PropertiesGrowth
+LEAK_086	apps.leak.Leak086	leak	unbounded_growth	single:PropertiesGrowth
+LEAK_087	apps.leak.Leak087	leak	unbounded_growth	single:InternerGrowth
+LEAK_088	apps.leak.Leak088	leak	unbounded_growth	single:InternerGrowth
+LEAK_089	apps.leak.Leak089	leak	resource_leak	single:ResultSetLeak
+LEAK_090	apps.leak.Leak090	leak	resource_leak	single:ResultSetLeak
+LEAK_091	apps.leak.Leak091	leak	unbounded_growth	single:DiyCache
+LEAK_092	apps.leak.Leak092	leak	unbounded_growth	single:HighCardinalityTags
+LEAK_093	apps.leak.Leak093	leak	heap_retention	ThreadLocalReused, DiyCache
+LEAK_094	apps.leak.Leak094	leak	thread_leak	ThreadLeak, ExecutorQueueGrowth
+LEAK_095	apps.leak.Leak095	leak	unbounded_growth	HighCardinalityTags, DiyCache
+LEAK_096	apps.leak.Leak096	leak	metaspace_growth	ClassLoaderLeak, ThreadLeak
+LEAK_097	apps.leak.Leak097	leak	offheap_accumulation	DirectByteBufferLeak, StaticCollectionGrowth
+LEAK_098	apps.leak.Leak098	leak	unbounded_growth	UnboundedAsyncQueue, InputRetention
+LEAK_099	apps.leak.Leak099	leak	unbounded_growth	StaticCollectionGrowth, ByteArrayOutputStreamGrowth, PropertiesGrowth
+LEAK_100	apps.leak.Leak100	leak	offheap_accumulation	DirectByteBufferLeak, NativeFragmentation
+BENIGN_001	apps.benign.Benign001	benign	benign_stable	single:StableWork
+BENIGN_002	apps.benign.Benign002	benign	benign_stable	single:StableWork
+BENIGN_003	apps.benign.Benign003	benign	benign_warmup	single:WarmupThenStable
+BENIGN_004	apps.benign.Benign004	benign	benign_warmup	single:WarmupThenStable
+BENIGN_005	apps.benign.Benign005	benign	benign_warmup	single:WarmupThenStable
+BENIGN_006	apps.benign.Benign006	benign	benign_bounded_cache	single:BoundedLruCache
+BENIGN_007	apps.benign.Benign007	benign	benign_bounded_cache	single:BoundedLruCache
+BENIGN_008	apps.benign.Benign008	benign	benign_bounded_cache	single:BoundedLruCache
+BENIGN_009	apps.benign.Benign009	benign	benign_bounded_cache	single:BoundedTtlCache
+BENIGN_010	apps.benign.Benign010	benign	benign_bounded_cache	single:BoundedTtlCache
+BENIGN_011	apps.benign.Benign011	benign	benign_bounded_cache	single:BoundedTtlCache
+BENIGN_012	apps.benign.Benign012	benign	benign_bounded_cache	single:LegitCacheGrowthPlateau
+BENIGN_013	apps.benign.Benign013	benign	benign_bounded_cache	single:LegitCacheGrowthPlateau
+BENIGN_014	apps.benign.Benign014	benign	benign_bounded_cache	single:LegitCacheGrowthPlateau
+BENIGN_015	apps.benign.Benign015	benign	benign_load_change	single:LoadChangeNoLeak
+BENIGN_016	apps.benign.Benign016	benign	benign_load_change	single:LoadChangeNoLeak
+BENIGN_017	apps.benign.Benign017	benign	benign_periodic	single:PeriodicWorkingSet
+BENIGN_018	apps.benign.Benign018	benign	benign_periodic	single:PeriodicWorkingSet
+BENIGN_019	apps.benign.Benign019	benign	benign_periodic	single:PeriodicWorkingSet
+BENIGN_020	apps.benign.Benign020	benign	benign_spike_release	single:TempSpikeThenRelease
+BENIGN_021	apps.benign.Benign021	benign	benign_spike_release	single:TempSpikeThenRelease
+BENIGN_022	apps.benign.Benign022	benign	benign_spike_release	single:TempSpikeThenRelease
+BENIGN_023	apps.benign.Benign023	benign	benign_churn	single:AllocationChurn
+BENIGN_024	apps.benign.Benign024	benign	benign_churn	single:AllocationChurn
+BENIGN_025	apps.benign.Benign025	benign	benign_pool_normal	single:ThreadPoolNormal
+BENIGN_026	apps.benign.Benign026	benign	benign_pool_normal	single:ThreadPoolNormal
+BENIGN_027	apps.benign.Benign027	benign	benign_pool_normal	single:ConnectionPoolNormal
+BENIGN_028	apps.benign.Benign028	benign	benign_pool_normal	single:ConnectionPoolNormal
+BENIGN_029	apps.benign.Benign029	benign	benign_pool_normal	single:ConnectionPoolNormal
+BENIGN_030	apps.benign.Benign030	benign	benign_bounded_queue	single:BoundedQueue
+BENIGN_031	apps.benign.Benign031	benign	benign_bounded_queue	single:BoundedQueue
+BENIGN_032	apps.benign.Benign032	benign	benign_offheap_pool	single:DirectBufferPool
+BENIGN_033	apps.benign.Benign033	benign	benign_offheap_pool	single:DirectBufferPool
+BENIGN_034	apps.benign.Benign034	benign	benign_offheap_pool	single:DirectBufferPool
+BENIGN_035	apps.benign.Benign035	benign	benign_offheap_pool	single:MappedBufferReleased
+BENIGN_036	apps.benign.Benign036	benign	benign_offheap_pool	single:MappedBufferReleased
+BENIGN_037	apps.benign.Benign037	benign	benign_reference	single:WeakRefUsage
+BENIGN_038	apps.benign.Benign038	benign	benign_reference	single:WeakRefUsage
+BENIGN_039	apps.benign.Benign039	benign	benign_reference	single:SoftRefRelease
+BENIGN_040	apps.benign.Benign040	benign	benign_reference	single:SoftRefRelease
+BENIGN_041	apps.benign.Benign041	benign	benign_bounded_cache	single:IdempotencyCacheTtl
+BENIGN_042	apps.benign.Benign042	benign	benign_bounded_cache	single:IdempotencyCacheTtl
+BENIGN_043	apps.benign.Benign043	benign	benign_bounded_cache	single:IdempotencyCacheTtl
+BENIGN_044	apps.benign.Benign044	benign	benign_stable	single:MetricsBoundedTags
+BENIGN_045	apps.benign.Benign045	benign	benign_timer	single:TimerTaskCancelled
+BENIGN_046	apps.benign.Benign046	benign	benign_timer	single:TimerTaskCancelled
+BENIGN_047	apps.benign.Benign047	benign	benign_stable	single:ObserverListenerRemoved
+BENIGN_048	apps.benign.Benign048	benign	benign_stable	single:ObserverListenerRemoved
+BENIGN_049	apps.benign.Benign049	benign	benign_stable	single:ThreadLocalRemoved
+BENIGN_050	apps.benign.Benign050	benign	benign_stable	single:ThreadLocalRemoved
+BENIGN_051	apps.benign.Benign051	benign	benign_stable	single:ThreadLocalRemoved
+BENIGN_052	apps.benign.Benign052	benign	benign_stable	single:VirtualThreadsFinish
+BENIGN_053	apps.benign.Benign053	benign	benign_stable	single:VirtualThreadsFinish
+BENIGN_054	apps.benign.Benign054	benign	benign_streaming	single:StreamingParse
+BENIGN_055	apps.benign.Benign055	benign	benign_streaming	single:StreamingParse
+BENIGN_056	apps.benign.Benign056	benign	benign_streaming	single:BatchProcessingClear
+BENIGN_057	apps.benign.Benign057	benign	benign_streaming	single:BatchProcessingClear
+BENIGN_058	apps.benign.Benign058	benign	benign_streaming	single:BatchProcessingClear
+BENIGN_059	apps.benign.Benign059	benign	benign_streaming	single:NumberParseBounded
+BENIGN_060	apps.benign.Benign060	benign	benign_streaming	single:NumberParseBounded
+BENIGN_061	apps.benign.Benign061	benign	benign_streaming	single:SlidingWindowDeque
+BENIGN_062	apps.benign.Benign062	benign	benign_streaming	single:SlidingWindowDeque
+BENIGN_063	apps.benign.Benign063	benign	benign_spike_release	single:ReportGeneration
+BENIGN_064	apps.benign.Benign064	benign	benign_spike_release	single:ReportGeneration
+BENIGN_065	apps.benign.Benign065	benign	benign_pool_normal	single:ReusedHttpClient
+BENIGN_066	apps.benign.Benign066	benign	benign_pool_normal	single:ReusedHttpClient
+BENIGN_067	apps.benign.Benign067	benign	benign_streaming	single:InputValidated
+BENIGN_068	apps.benign.Benign068	benign	benign_streaming	single:InputValidated
+BENIGN_069	apps.benign.Benign069	benign	benign_stable	single:StartupClassloadStable
+BENIGN_070	apps.benign.Benign070	benign	benign_pool_normal	single:FileRoundTrip
+BENIGN_071	apps.benign.Benign071	benign	benign_pool_normal	single:FileRoundTrip
+BENIGN_072	apps.benign.Benign072	benign	benign_warmup	WarmupThenStable, BoundedLruCache
+BENIGN_073	apps.benign.Benign073	benign	benign_bounded_cache	BoundedLruCache, ThreadPoolNormal
+BENIGN_074	apps.benign.Benign074	benign	benign_bounded_cache	BoundedTtlCache, IdempotencyCacheTtl
+BENIGN_075	apps.benign.Benign075	benign	benign_pool_normal	ConnectionPoolNormal, ReusedHttpClient
+BENIGN_076	apps.benign.Benign076	benign	benign_offheap_pool	DirectBufferPool, BoundedQueue
+BENIGN_077	apps.benign.Benign077	benign	benign_periodic	PeriodicWorkingSet, AllocationChurn
+BENIGN_078	apps.benign.Benign078	benign	benign_spike_release	TempSpikeThenRelease, ReportGeneration
+BENIGN_079	apps.benign.Benign079	benign	benign_streaming	StreamingParse, SlidingWindowDeque
+BENIGN_080	apps.benign.Benign080	benign	benign_streaming	BatchProcessingClear, ThreadLocalRemoved
+BENIGN_081	apps.benign.Benign081	benign	benign_stable	MetricsBoundedTags, TimerTaskCancelled
+BENIGN_082	apps.benign.Benign082	benign	benign_reference	WeakRefUsage, SoftRefRelease
+BENIGN_083	apps.benign.Benign083	benign	benign_stable	VirtualThreadsFinish, ThreadPoolNormal
+BENIGN_084	apps.benign.Benign084	benign	benign_bounded_cache	BoundedLruCache, DirectBufferPool
+BENIGN_085	apps.benign.Benign085	benign	benign_warmup	WarmupThenStable, LoadChangeNoLeak
+BENIGN_086	apps.benign.Benign086	benign	benign_bounded_cache	BoundedTtlCache, MetricsBoundedTags
+BENIGN_087	apps.benign.Benign087	benign	benign_pool_normal	ConnectionPoolNormal, BoundedQueue
+BENIGN_088	apps.benign.Benign088	benign	benign_streaming	SlidingWindowDeque, ReportGeneration
+BENIGN_089	apps.benign.Benign089	benign	benign_bounded_cache	IdempotencyCacheTtl, TimerTaskCancelled
+BENIGN_090	apps.benign.Benign090	benign	benign_streaming	BatchProcessingClear, AllocationChurn
+BENIGN_091	apps.benign.Benign091	benign	benign_stable	ObserverListenerRemoved, TimerTaskCancelled
+BENIGN_092	apps.benign.Benign092	benign	benign_offheap_pool	DirectBufferPool, MappedBufferReleased
+BENIGN_093	apps.benign.Benign093	benign	benign_stable	VirtualThreadsFinish, StreamingParse
+BENIGN_094	apps.benign.Benign094	benign	benign_bounded_cache	BoundedLruCache, BoundedTtlCache, MetricsBoundedTags
+BENIGN_095	apps.benign.Benign095	benign	benign_pool_normal	ConnectionPoolNormal, DirectBufferPool, BoundedQueue
+BENIGN_096	apps.benign.Benign096	benign	benign_warmup	WarmupThenStable, BoundedLruCache, ThreadPoolNormal
+BENIGN_097	apps.benign.Benign097	benign	benign_periodic	PeriodicWorkingSet, BoundedTtlCache, SlidingWindowDeque
+BENIGN_098	apps.benign.Benign098	benign	benign_spike_release	TempSpikeThenRelease, WeakRefUsage, SoftRefRelease
+BENIGN_099	apps.benign.Benign099	benign	benign_load_change	LoadChangeNoLeak, ThreadPoolNormal, ReusedHttpClient
+BENIGN_100	apps.benign.Benign100	benign	benign_streaming	BatchProcessingClear, BoundedQueue, InputValidated

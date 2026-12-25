@@ -1,0 +1,25 @@
+scenario_id: LEAK_036
+scenario_type: leak
+scenario_class: heap_retention
+entrypoint: apps.leak.Leak036
+leak_types:
+  - Timer / SSE Leak
+description: "Timer / SSE Leak: периодические задачи не отменяются"
+expected_behavior: "зомби-задачи удерживают emitter"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G1: рост; G2: кандидат — emitter byte[]"
+retention_mechanism: "задача scheduleAtFixedRate никогда не отменяется"
+classification_rationale: "зомби-задача удерживает emitter и связанные объекты"
+combination: "single:TimerSseLeak"
+parameters:
+  payloadKiB: 128
+  periodMs: 1000
+load:
+  base_rps: 30.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - TimerSseLeak
+seed: 612

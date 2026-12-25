@@ -1,0 +1,27 @@
+scenario_id: BENIGN_088
+scenario_type: benign
+scenario_class: benign_streaming
+entrypoint: apps.benign.Benign088
+leak_types:
+  []
+description: "Комбинация: скользящее окно + генерация отчёта"
+expected_behavior: "пики с освобождением"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: spike_release
+expected_detection_characteristics: "стабильно"
+retention_mechanism: "скользящее окно на ArrayDeque фиксированного размера + генерация отчёта с освобождением промежуточных структур"
+classification_rationale: "окно ограничено, старое вытесняется | память возвращается после запроса"
+combination: "SlidingWindowDeque, ReportGeneration"
+parameters:
+  eventKiB: 8
+  maxWindow: 64
+  rows: 8000
+load:
+  base_rps: 50.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - SlidingWindowDeque
+  - ReportGeneration
+seed: 2496

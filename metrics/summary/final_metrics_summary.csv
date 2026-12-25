@@ -1,0 +1,11 @@
+block,protocol_or_scope,model,best_experiment,n,n_pos,TP,FP,TN,FN,TPR,FPR,Precision,F1,BalancedAccuracy,PR_AUC,ROC_AUC,Brier
+clean_419,family,catboost,E5_C2_G1_G2_G3_Q,419,196,175,24,199,21,0.8929,0.1076,0.8794,0.8861,0.8926,0.8918,0.9346,0.0846
+clean_419,family,random_forest,E2_C2_G1,419,196,186,26,197,10,0.949,0.1166,0.8774,0.9118,0.9162,0.7627,0.9054,0.0902
+clean_419,mechanism,catboost,E6_D_G1_G2_G3,419,196,186,14,209,10,0.949,0.0628,0.93,0.9394,0.9431,0.9782,0.9828,0.0517
+clean_419,mechanism,random_forest,E5_F_C2_G1_G2_G3_Q_F,419,196,190,20,203,6,0.9694,0.0897,0.9048,0.936,0.9399,0.9881,0.9898,0.0402
+clean_419,loso,catboost,E3_C2_G2,419,196,101,39,184,95,0.5153,0.1749,0.7214,0.6012,0.6702,0.6549,0.7582,0.2238
+clean_419,loso,random_forest,E5_F_C2_G1_G2_G3_Q_F,419,196,103,22,201,93,0.5255,0.0987,0.824,0.6417,0.7134,0.7568,0.8767,0.1676
+control_all_100,all_100,catboost,E2_C2_G1,100,50,35,0,50,15,0.7,0.0,1.0,0.8235,0.85,0.8841,0.8134,0.1444
+control_all_100,all_100,random_forest,E2_C2_G1,100,50,36,0,50,14,0.72,0.0,1.0,0.8372,0.86,0.9408,0.9104,0.1397
+control_heap_metaspace_only,heap_metaspace_only,catboost,E2_C2_G1,86,41,30,0,45,11,0.7317,0.0,1.0,0.8451,0.8659,0.8952,0.8398,0.1193
+control_heap_metaspace_only,heap_metaspace_only,random_forest,E2_C2_G1,86,41,31,0,45,10,0.7561,0.0,1.0,0.8611,0.878,0.9567,0.9355,0.1153

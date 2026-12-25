@@ -1,0 +1,24 @@
+scenario_id: LEAK_051
+scenario_type: leak
+scenario_class: offheap_accumulation
+entrypoint: apps.leak.Leak051
+leak_types:
+  - Direct ByteBuffer
+description: "Direct ByteBuffer с крупными буферами"
+expected_behavior: "быстрый рост off-heap"
+expected_memory_domain:
+  - offheap
+expected_growth_pattern: linear
+expected_detection_characteristics: "container: RSS растёт, heap стабилен"
+retention_mechanism: "прямой буфер удерживается ссылкой, Cleaner не срабатывает"
+classification_rationale: "память вне кучи ограничена MaxDirectMemorySize и не видна GC"
+combination: "single:DirectByteBufferLeak"
+parameters:
+  bufferMiB: 16
+load:
+  base_rps: 30.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - DirectByteBufferLeak
+seed: 867

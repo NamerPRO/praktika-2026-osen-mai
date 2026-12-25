@@ -1,0 +1,23 @@
+scenario_id: LEAK_026
+scenario_type: resource_exhaustion
+scenario_class: resource_exhaustion
+entrypoint: apps.leak.Leak026
+leak_types:
+  - Deadlock Pro
+description: "Deadlock Pro: вложенные compute двух карт"
+expected_behavior: "потоки залипают, память стабильна"
+expected_memory_domain:
+  - threads
+expected_growth_pattern: step
+expected_detection_characteristics: "resource_exhaustion, без ложного heap-вердикта"
+retention_mechanism: "вложенные compute двух карт — скрытый deadlock"
+classification_rationale: "циклический захват блокировок внутри библиотечного метода"
+combination: "single:ConcurrentHashMapComputeDeadlock"
+parameters:
+load:
+  base_rps: 20.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - ConcurrentHashMapComputeDeadlock
+seed: 442

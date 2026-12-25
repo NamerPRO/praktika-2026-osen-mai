@@ -1,0 +1,29 @@
+{
+  "n_rows": 228,
+  "g1_score_available": 14,
+  "yg_methods": {
+    "M1_DP_OLS_all_points": 127,
+    "M1_OLS_single_short_N_lt_3": 62,
+    "M1_DP_OLS_all_points_greedy_merge_to_K8": 39
+  },
+  "yg_short_lt3": 62,
+  "f1_any_nan": 0,
+  "f3_main_any_nan": 0,
+  "f5_sufficient": 205,
+  "f5_any_nan": 23,
+  "f6_any_nan": 0,
+  "f4_available": 15,
+  "f4_label_counts": {
+    "0": 13,
+    "1": 2
+  },
+  "nan_fraction_by_block": {
+    "G1": 0.29992534527808884,
+    "YG_M1": 0.0,
+    "F1": 0.0,
+    "F3": 0.0,
+    "F5": 0.10087719298245613,
+    "F6": 0.0,
+    "F4": 0.9342105263157895
+  }
+}

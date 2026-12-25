@@ -1,0 +1,25 @@
+scenario_id: LEAK_046
+scenario_type: leak
+scenario_class: resource_leak
+entrypoint: apps.leak.Leak046
+leak_types:
+  - HttpClient Leak
+description: "HttpClient Leak: новый клиент на каждый запрос"
+expected_behavior: "растут потоки, селекторы и внекучные структуры"
+expected_memory_domain:
+  - threads
+  - native
+expected_growth_pattern: linear
+expected_detection_characteristics: "container telemetry: рост threads и native memory"
+retention_mechanism: "новый HttpClient на каждый запрос"
+classification_rationale: "каждый клиент поднимает пул потоков и NIO-селектор вне кучи"
+combination: "single:HttpClientLeak"
+parameters:
+  clientsPerRequest: 2
+load:
+  base_rps: 40.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - HttpClientLeak
+seed: 782

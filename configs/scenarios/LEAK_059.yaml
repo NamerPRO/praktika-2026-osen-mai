@@ -1,0 +1,25 @@
+scenario_id: LEAK_059
+scenario_type: non_leak_transient
+scenario_class: input_burst_transient
+entrypoint: apps.leak.Leak059
+leak_types:
+  - Number Parse
+description: "Number Parse: 1E999999 разворачивается в огромную строку"
+expected_behavior: "временная строка при парсинге; статическое поле перезаписывается — не накопление"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: bursty
+expected_detection_characteristics: "G1: плоский; возможен кратковременный пик"
+retention_mechanism: "BigDecimal.toPlainString для 1E999999"
+classification_rationale: "один вход порождает строку астрономической длины"
+combination: "single:NumberParse"
+parameters:
+  capChars: 5000000
+  exponent: 999999
+load:
+  base_rps: 20.0
+  base_concurrency: 2.0
+profile: constant
+mechanisms:
+  - NumberParse
+seed: 1003

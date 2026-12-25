@@ -1,0 +1,25 @@
+scenario_id: LEAK_039
+scenario_type: leak
+scenario_class: heap_retention
+entrypoint: apps.leak.Leak039
+leak_types:
+  - Hibernate Persistence Context
+description: "Persistence Context с крупными сущностями"
+expected_behavior: "рост объёма контекста"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G1: устойчивый рост"
+retention_mechanism: "кэш первого уровня не очищается до конца транзакции"
+classification_rationale: "все прочитанные сущности остаются в персистентном контексте"
+combination: "single:PersistenceContext"
+parameters:
+  entitiesPerTransaction: 200
+  entityKiB: 8
+load:
+  base_rps: 50.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - PersistenceContext
+seed: 663

@@ -1,0 +1,25 @@
+scenario_id: LEAK_091
+scenario_type: leak
+scenario_class: unbounded_growth
+entrypoint: apps.leak.Leak091
+leak_types:
+  - DIY Cache
+description: "Утечка с отложенным проявлением: кэш начинает расти после периода прогрева"
+expected_behavior: "первые ~120 с медленный рост, затем устойчивая линейная утечка"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: delayed_linear
+expected_detection_characteristics: "проверка взаимодействия прогрев/G1: тренд должен проявиться после Tw"
+retention_mechanism: "HashMap-кэш без вытеснения и TTL"
+classification_rationale: "карта растёт неограниченно и удерживает крупные значения"
+combination: "single:DiyCache"
+parameters:
+  keySpace: 800000
+  valueKiB: 256
+load:
+  base_rps: 60.0
+  base_concurrency: 4.0
+profile: delayed
+mechanisms:
+  - DiyCache
+seed: 1547

@@ -1,0 +1,68 @@
+{
+  "old228": {
+    "n": 228,
+    "positive_alloc": 228,
+    "positive_requests": 228,
+    "median_total_alloc_mib": 809.8299340107507,
+    "median_total_requests": 89948.76204941157,
+    "missing": {
+      "total_alloc_mib": 0,
+      "total_requests_est": 0,
+      "duration_sec": 0,
+      "mean_alloc_mibps": 0,
+      "mean_rps": 0
+    },
+    "label_median_alloc": {
+      "0": 2270.008354788959,
+      "1": 441.976647726543
+    },
+    "label_median_requests": {
+      "0": 107914.00792471811,
+      "1": 71935.58326730423
+    }
+  },
+  "absth90": {
+    "n": 90,
+    "positive_alloc": 90,
+    "positive_requests": 90,
+    "median_total_alloc_mib": 3619.6175382030588,
+    "median_total_requests": 79478.22716226042,
+    "missing": {
+      "total_alloc_mib": 0,
+      "total_requests_est": 0,
+      "duration_sec": 0,
+      "mean_alloc_mibps": 0,
+      "mean_rps": 0
+    },
+    "label_median_alloc": {
+      "0": 8315.083845798805,
+      "1": 1310.0941615168576
+    },
+    "label_median_requests": {
+      "0": 111563.61905429054,
+      "1": 53969.621170531726
+    }
+  },
+  "reverse90": {
+    "n": 90,
+    "positive_alloc": 90,
+    "positive_requests": 90,
+    "median_total_alloc_mib": 3583.774953945567,
+    "median_total_requests": 139729.7053312998,
+    "missing": {
+      "total_alloc_mib": 0,
+      "total_requests_est": 0,
+      "duration_sec": 0,
+      "mean_alloc_mibps": 0,
+      "mean_rps": 0
+    },
+    "label_median_alloc": {
+      "0": 2060.09694085291,
+      "1": 5352.075032098488
+    },
+    "label_median_requests": {
+      "0": 93516.49950786738,
+      "1": 208699.81798760602
+    }
+  }
+}

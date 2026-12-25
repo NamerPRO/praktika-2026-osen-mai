@@ -1,0 +1,24 @@
+scenario_id: LEAK_043
+scenario_type: leak
+scenario_class: metaspace_growth
+entrypoint: apps.leak.Leak043
+leak_types:
+  - Metaspace Growth
+description: "Metaspace Class Growth с высокой скоростью"
+expected_behavior: "очень быстрый рост Metaspace"
+expected_memory_domain:
+  - metaspace
+expected_growth_pattern: linear
+expected_detection_characteristics: "H_meta: крутой тренд; риск OOM по Metaspace"
+retention_mechanism: "retained Class-объекты удерживают Metaspace"
+classification_rationale: "классы не выгружаются, Metaspace растёт"
+combination: "single:MetaspaceClassGrowth"
+parameters:
+  classesPerStep: 20
+load:
+  base_rps: 3.0
+  base_concurrency: 2.0
+profile: constant
+mechanisms:
+  - MetaspaceClassGrowth
+seed: 731

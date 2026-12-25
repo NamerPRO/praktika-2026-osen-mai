@@ -1,0 +1,35 @@
+{
+  "raw_fields": [
+    "total_alloc_mib",
+    "total_requests_est",
+    "alloc_rate_cv",
+    "alloc_rate_peak_over_mean",
+    "alloc_rate_late_early_ratio",
+    "rps_cv",
+    "rps_peak_over_mean",
+    "rps_late_early_ratio",
+    "conc_max"
+  ],
+  "derived_columns": [
+    "w_log_alloc",
+    "w_log_requests",
+    "w_log_alloc_cv",
+    "w_log_alloc_peak",
+    "w_log_alloc_late_dev",
+    "w_log_rps_cv",
+    "w_log_rps_peak",
+    "w_log_rps_late_dev",
+    "w_conc_max"
+  ],
+  "excluded_symptom_fields": [
+    "queue_mean",
+    "queue_p90",
+    "queue_max",
+    "queue_cv",
+    "queue_peak_over_mean",
+    "queue_late_early_ratio"
+  ],
+  "rationale": "queue can be affected by GC pauses/leak backlog; balance only exogenous workload and check queue as robustness audit",
+  "train_ids_n": 153,
+  "test_ids_never_used": true
+}

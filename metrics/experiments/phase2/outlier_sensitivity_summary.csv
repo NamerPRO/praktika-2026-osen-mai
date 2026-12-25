@@ -1,0 +1,2 @@
+n_windows,n_trials,mean_ari_vs_clean,median_ari_vs_clean,frac_exact_same,mean_segment_count_change,mean_segments_with_outliers
+156,780,0.6472373220136909,1.0,0.5858974358974359,0.7294871794871794,2.05

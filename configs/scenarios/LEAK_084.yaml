@@ -1,0 +1,24 @@
+scenario_id: LEAK_084
+scenario_type: leak
+scenario_class: resource_leak
+entrypoint: apps.leak.Leak084
+leak_types:
+  - Stream Leak
+description: "Stream Leak с крупными буферами"
+expected_behavior: "быстрый рост"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G1: крутой рост"
+retention_mechanism: "потоки не закрываются и удерживают буферы"
+classification_rationale: "незакрытые ресурсы остаются достижимыми"
+combination: "single:StreamLeak"
+parameters:
+  bufferKiB: 1024
+load:
+  base_rps: 30.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - StreamLeak
+seed: 1428

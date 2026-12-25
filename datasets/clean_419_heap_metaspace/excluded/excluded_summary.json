@@ -1,0 +1,37 @@
+{
+  "removed_total": 25,
+  "categories": {
+    "offheap_native_leak": [
+      "LEAK_050",
+      "LEAK_051",
+      "LEAK_052",
+      "LEAK_053",
+      "LEAK_054",
+      "LEAK_055",
+      "LEAK_056",
+      "LEAK_097",
+      "LEAK_100"
+    ],
+    "offheap_benign": [
+      "BENIGN_032",
+      "BENIGN_033",
+      "BENIGN_034",
+      "BENIGN_035",
+      "BENIGN_036",
+      "BENIGN_076",
+      "BENIGN_092"
+    ],
+    "mixed_or_unconfirmed_not_heap_metaspace": [
+      "LEAK_044",
+      "LEAK_045",
+      "LEAK_046",
+      "LEAK_047",
+      "LEAK_021",
+      "LEAK_022",
+      "LEAK_079",
+      "LEAK_080",
+      "LEAK_094"
+    ]
+  },
+  "LEAK_096_kept_note": "mixed metaspace+threads; ClassLoader/Metaspace verified by metaspace growth 14.4->38.7 MiB, G1 S=0.374, G3 ATTRIBUTED"
+}

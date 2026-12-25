@@ -1,0 +1,24 @@
+scenario_id: BENIGN_064
+scenario_type: benign
+scenario_class: benign_spike_release
+entrypoint: apps.benign.Benign064
+leak_types:
+  []
+description: "Крупный отчёт с освобождением"
+expected_behavior: "большие пики, полное освобождение"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: spike_release
+expected_detection_characteristics: "устойчивость к пикам"
+retention_mechanism: "генерация отчёта с освобождением промежуточных структур"
+classification_rationale: "память возвращается после запроса"
+combination: "single:ReportGeneration"
+parameters:
+  rows: 50000
+load:
+  base_rps: 30.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - ReportGeneration
+seed: 2088

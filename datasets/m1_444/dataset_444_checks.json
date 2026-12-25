@@ -1,0 +1,176 @@
+{
+  "n_total": 444,
+  "n_benign": 230,
+  "n_leak": 214,
+  "by_source": [
+    {
+      "source_group": "leak_tests",
+      "n": 84,
+      "n_leak": 84,
+      "n_benign": 0
+    },
+    {
+      "source_group": "real_160",
+      "n": 160,
+      "n_leak": 30,
+      "n_benign": 130
+    },
+    {
+      "source_group": "synthetic",
+      "n": 200,
+      "n_leak": 100,
+      "n_benign": 100
+    }
+  ],
+  "n_groups": 169,
+  "groups_by_source": {
+    "leak_tests": 84,
+    "real_160": 65,
+    "synthetic": 20
+  },
+  "data_quality": {
+    "OK_M1": 437,
+    "MERGED_DENSE_M1": 6,
+    "SHORT_M1_SINGLE_SEGMENT": 1
+  },
+  "n_points_total": 14371,
+  "n_points_min": 5,
+  "n_points_max": 6315,
+  "analytic_features_n": 147,
+  "variants": {
+    "A2": {
+      "file_base": "dataset_444_A2_b",
+      "n_rows": 444,
+      "n_features": 8,
+      "feature_columns": [
+        "b_1",
+        "b_2",
+        "b_3",
+        "b_4",
+        "b_5",
+        "b_6",
+        "b_7",
+        "b_8"
+      ]
+    },
+    "B2": {
+      "file_base": "dataset_444_B2_bd",
+      "n_rows": 444,
+      "n_features": 16,
+      "feature_columns": [
+        "b_1",
+        "b_2",
+        "b_3",
+        "b_4",
+        "b_5",
+        "b_6",
+        "b_7",
+        "b_8",
+        "d_1",
+        "d_2",
+        "d_3",
+        "d_4",
+        "d_5",
+        "d_6",
+        "d_7",
+        "d_8"
+      ]
+    },
+    "C2": {
+      "file_base": "dataset_444_C2_bdmask",
+      "n_rows": 444,
+      "n_features": 24,
+      "feature_columns": [
+        "b_1",
+        "b_2",
+        "b_3",
+        "b_4",
+        "b_5",
+        "b_6",
+        "b_7",
+        "b_8",
+        "d_1",
+        "d_2",
+        "d_3",
+        "d_4",
+        "d_5",
+        "d_6",
+        "d_7",
+        "d_8",
+        "m_1",
+        "m_2",
+        "m_3",
+        "m_4",
+        "m_5",
+        "m_6",
+        "m_7",
+        "m_8"
+      ]
+    },
+    "D": {
+      "file_base": "dataset_444_D_b_d_hs_he_mask",
+      "n_rows": 444,
+      "n_features": 42,
+      "feature_columns": [
+        "b_1",
+        "b_2",
+        "b_3",
+        "b_4",
+        "b_5",
+        "b_6",
+        "b_7",
+        "b_8",
+        "d_1",
+        "d_2",
+        "d_3",
+        "d_4",
+        "d_5",
+        "d_6",
+        "d_7",
+        "d_8",
+        "hs_1",
+        "hs_2",
+        "hs_3",
+        "hs_4",
+        "hs_5",
+        "hs_6",
+        "hs_7",
+        "hs_8",
+        "he_1",
+        "he_2",
+        "he_3",
+        "he_4",
+        "he_5",
+        "he_6",
+        "he_7",
+        "he_8",
+        "m_1",
+        "m_2",
+        "m_3",
+        "m_4",
+        "m_5",
+        "m_6",
+        "m_7",
+        "m_8",
+        "H_window_start",
+        "H_window_end"
+      ]
+    }
+  },
+  "analytic_no_nan": true,
+  "G1_status_missing_by_source": {
+    "leak_tests": 0.0,
+    "real": 0.0,
+    "synthetic": 0.0
+  },
+  "G2_status_missing_by_source": {
+    "leak_tests": 0.0,
+    "real": 0.0,
+    "synthetic": 200.0
+  },
+  "G3_status_missing_by_source": {
+    "leak_tests": 0.0,
+    "real": 0.0,
+    "synthetic": 200.0
+  }
+}

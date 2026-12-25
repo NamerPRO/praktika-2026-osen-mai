@@ -1,0 +1,107 @@
+test,model_id,model_kind,domain,n,n_leak,raw_TP,raw_FP,raw_TN,raw_FN,raw_F1,raw_ROC_AUC,raw_PR_AUC,raw_TPR,raw_FPR,raw_Precision,raw_Brier,predict_n,abstain_n,abstain_codes,covered_F1,covered_ROC_AUC,covered_TP,covered_FP,covered_TN,covered_FN
+old228_all,LOADPROOF_V4__catboost,catboost,heap,150,66,1.0,0.0,84.0,65.0,0.02985074626865672,0.5575396825396826,0.5161086390250307,0.015151515151515152,0.0,1.0,0.4062706692574279,116,34,"{""INSUFFICIENT_DATA"": 31, ""LOW_CONFIDENCE"": 3}",0.044444444444444446,0.6401515151515151,1.0,0.0,72.0,43.0
+old228_all,LOADPROOF_V4__catboost,catboost,heap;offheap,1,0,,,,,,,,,,,,1,0,{},,,,,,
+old228_all,LOADPROOF_V4__catboost,catboost,heap;threads,14,2,2.0,0.0,12.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0027674277212908533,9,5,"{""INSUFFICIENT_DATA"": 5}",,,,,,
+old228_all,LOADPROOF_V4__catboost,catboost,metaspace,14,10,10.0,0.0,4.0,0.0,1.0,1.0,0.9999999999999999,1.0,0.0,1.0,0.00016225555269943958,13,1,"{""INSUFFICIENT_DATA"": 1}",1.0,1.0,10.0,0.0,3.0,0.0
+old228_all,LOADPROOF_V4__catboost,catboost,metaspace;threads,1,1,,,,,,,,,,,,1,0,{},,,,,,
+old228_all,LOADPROOF_V4__catboost,catboost,native,16,8,6.0,0.0,8.0,2.0,0.8571428571428571,0.96875,0.9704861111111112,0.75,0.0,1.0,0.1272438598678311,11,5,"{""INSUFFICIENT_DATA"": 5}",1.0,1.0,6.0,0.0,5.0,0.0
+old228_all,LOADPROOF_V4__catboost,catboost,native;heap,3,2,0.0,0.0,1.0,2.0,0.0,1.0,1.0,0.0,0.0,0.0,0.6603687714809121,1,2,"{""INSUFFICIENT_DATA"": 2}",,,,,,
+old228_all,LOADPROOF_V4__catboost,catboost,native;offheap;heap,1,0,,,,,,,,,,,,1,0,{},,,,,,
+old228_all,LOADPROOF_V4__catboost,catboost,native;threads,1,0,,,,,,,,,,,,0,1,"{""INSUFFICIENT_DATA"": 1}",,,,,,
+old228_all,LOADPROOF_V4__catboost,catboost,offheap,6,3,3.0,0.0,3.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,0.013029599971544306,0,6,"{""INSUFFICIENT_DATA"": 6}",,,,,,
+old228_all,LOADPROOF_V4__catboost,catboost,offheap;heap,2,1,1.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0009182884599935914,1,1,"{""INSUFFICIENT_DATA"": 1}",,,,,,
+old228_all,LOADPROOF_V4__catboost,catboost,offheap;native,6,3,3.0,0.0,3.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,0.009894596369254998,0,6,"{""INSUFFICIENT_DATA"": 6}",,,,,,
+old228_all,LOADPROOF_V4__catboost,catboost,threads,10,2,2.0,0.0,8.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,0.007218027139813092,0,10,"{""INSUFFICIENT_DATA"": 10}",,,,,,
+old228_all,LOADPROOF_V4__catboost,catboost,threads;heap,1,1,,,,,,,,,,,,0,1,"{""INSUFFICIENT_DATA"": 1}",,,,,,
+old228_all,LOADPROOF_V4__catboost,catboost,threads;native,2,2,,,,,,,,,,,,0,2,"{""INSUFFICIENT_DATA"": 2}",,,,,,
+old228_all,LOADPROOF_V4__random_forest,random_forest,heap,150,66,5.0,1.0,83.0,61.0,0.1388888888888889,0.7045454545454546,0.6312687827173177,0.07575757575757576,0.011904761904761904,0.8333333333333334,0.24568112046481397,106,44,"{""INSUFFICIENT_DATA"": 31, ""LOW_CONFIDENCE"": 13}",0.14634146341463414,0.8347042694868783,3.0,1.0,68.0,34.0
+old228_all,LOADPROOF_V4__random_forest,random_forest,heap;offheap,1,0,,,,,,,,,,,,1,0,{},,,,,,
+old228_all,LOADPROOF_V4__random_forest,random_forest,heap;threads,14,2,2.0,0.0,12.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,0.04913869159851188,9,5,"{""INSUFFICIENT_DATA"": 5}",,,,,,
+old228_all,LOADPROOF_V4__random_forest,random_forest,metaspace,14,10,10.0,0.0,4.0,0.0,1.0,1.0,0.9999999999999999,1.0,0.0,1.0,0.036069352325934986,13,1,"{""INSUFFICIENT_DATA"": 1}",1.0,1.0,10.0,0.0,3.0,0.0
+old228_all,LOADPROOF_V4__random_forest,random_forest,metaspace;threads,1,1,,,,,,,,,,,,1,0,{},,,,,,
+old228_all,LOADPROOF_V4__random_forest,random_forest,native,16,8,6.0,0.0,8.0,2.0,0.8571428571428571,0.75,0.8708333333333333,0.75,0.0,1.0,0.13600009457219728,11,5,"{""INSUFFICIENT_DATA"": 5}",1.0,1.0,6.0,0.0,5.0,0.0
+old228_all,LOADPROOF_V4__random_forest,random_forest,native;heap,3,2,0.0,0.0,1.0,2.0,0.0,1.0,1.0,0.0,0.0,0.0,0.4500284335932965,1,2,"{""INSUFFICIENT_DATA"": 2}",,,,,,
+old228_all,LOADPROOF_V4__random_forest,random_forest,native;offheap;heap,1,0,,,,,,,,,,,,1,0,{},,,,,,
+old228_all,LOADPROOF_V4__random_forest,random_forest,native;threads,1,0,,,,,,,,,,,,0,1,"{""INSUFFICIENT_DATA"": 1}",,,,,,
+old228_all,LOADPROOF_V4__random_forest,random_forest,offheap,6,3,3.0,0.0,3.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,0.04875416413133673,0,6,"{""INSUFFICIENT_DATA"": 6}",,,,,,
+old228_all,LOADPROOF_V4__random_forest,random_forest,offheap;heap,2,1,1.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,0.039024215514342576,1,1,"{""INSUFFICIENT_DATA"": 1}",,,,,,
+old228_all,LOADPROOF_V4__random_forest,random_forest,offheap;native,6,3,3.0,0.0,3.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,0.04219508688422278,0,6,"{""INSUFFICIENT_DATA"": 6}",,,,,,
+old228_all,LOADPROOF_V4__random_forest,random_forest,threads,10,2,2.0,0.0,8.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,0.06688726308316026,0,10,"{""INSUFFICIENT_DATA"": 10}",,,,,,
+old228_all,LOADPROOF_V4__random_forest,random_forest,threads;heap,1,1,,,,,,,,,,,,0,1,"{""INSUFFICIENT_DATA"": 1}",,,,,,
+old228_all,LOADPROOF_V4__random_forest,random_forest,threads;native,2,2,,,,,,,,,,,,0,2,"{""INSUFFICIENT_DATA"": 2}",,,,,,
+old75,LOADPROOF_V4__catboost,catboost,heap,52,23,0.0,0.0,29.0,23.0,0.0,0.7211394302848575,0.6589727274546421,0.0,0.0,0.0,0.4037323002684289,46,6,"{""INSUFFICIENT_DATA"": 6}",0.0,0.7485380116959064,0.0,0.0,27.0,19.0
+old75,LOADPROOF_V4__catboost,catboost,heap;threads,4,0,,,,,,,,,,,,4,0,{},,,,,,
+old75,LOADPROOF_V4__catboost,catboost,metaspace,7,5,5.0,0.0,2.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,6.260805283123549e-05,6,1,"{""INSUFFICIENT_DATA"": 1}",1.0,1.0,5.0,0.0,1.0,0.0
+old75,LOADPROOF_V4__catboost,catboost,native,5,2,2.0,0.0,3.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,0.004038451231321351,5,0,{},1.0,1.0,2.0,0.0,3.0,0.0
+old75,LOADPROOF_V4__catboost,catboost,offheap;heap,2,1,1.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0009182884599935914,1,1,"{""INSUFFICIENT_DATA"": 1}",,,,,,
+old75,LOADPROOF_V4__catboost,catboost,offheap;native,1,0,,,,,,,,,,,,0,1,"{""INSUFFICIENT_DATA"": 1}",,,,,,
+old75,LOADPROOF_V4__catboost,catboost,threads,2,0,,,,,,,,,,,,0,2,"{""INSUFFICIENT_DATA"": 2}",,,,,,
+old75,LOADPROOF_V4__catboost,catboost,threads;native,2,2,,,,,,,,,,,,0,2,"{""INSUFFICIENT_DATA"": 2}",,,,,,
+old75,LOADPROOF_V4__random_forest,random_forest,heap,52,23,0.0,0.0,29.0,23.0,0.0,0.826086956521739,0.7743346823402306,0.0,0.0,0.0,0.22797618117744486,39,13,"{""INSUFFICIENT_DATA"": 6, ""LOW_CONFIDENCE"": 7}",0.0,0.9142011834319527,0.0,0.0,26.0,13.0
+old75,LOADPROOF_V4__random_forest,random_forest,heap;threads,4,0,,,,,,,,,,,,4,0,{},,,,,,
+old75,LOADPROOF_V4__random_forest,random_forest,metaspace,7,5,5.0,0.0,2.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,0.034906786495468856,6,1,"{""INSUFFICIENT_DATA"": 1}",1.0,1.0,5.0,0.0,1.0,0.0
+old75,LOADPROOF_V4__random_forest,random_forest,native,5,2,2.0,0.0,3.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,0.04786103138021879,5,0,{},1.0,1.0,2.0,0.0,3.0,0.0
+old75,LOADPROOF_V4__random_forest,random_forest,offheap;heap,2,1,1.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,0.039024215514342576,1,1,"{""INSUFFICIENT_DATA"": 1}",,,,,,
+old75,LOADPROOF_V4__random_forest,random_forest,offheap;native,1,0,,,,,,,,,,,,0,1,"{""INSUFFICIENT_DATA"": 1}",,,,,,
+old75,LOADPROOF_V4__random_forest,random_forest,threads,2,0,,,,,,,,,,,,0,2,"{""INSUFFICIENT_DATA"": 2}",,,,,,
+old75,LOADPROOF_V4__random_forest,random_forest,threads;native,2,2,,,,,,,,,,,,0,2,"{""INSUFFICIENT_DATA"": 2}",,,,,,
+old75_clean,LOADPROOF_V4__catboost,catboost,heap,47,23,0.0,0.0,24.0,23.0,0.0,0.7065217391304348,0.6836995581470718,0.0,0.0,0.0,0.4466735006927991,41,6,"{""INSUFFICIENT_DATA"": 6}",0.0,0.7344497607655502,0.0,0.0,22.0,19.0
+old75_clean,LOADPROOF_V4__catboost,catboost,metaspace,7,5,5.0,0.0,2.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,6.260805283123549e-05,6,1,"{""INSUFFICIENT_DATA"": 1}",1.0,1.0,5.0,0.0,1.0,0.0
+old75_clean,LOADPROOF_V4__catboost,catboost,native,5,2,2.0,0.0,3.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,0.004038451231321351,5,0,{},1.0,1.0,2.0,0.0,3.0,0.0
+old75_clean,LOADPROOF_V4__random_forest,random_forest,heap,47,23,0.0,0.0,24.0,23.0,0.0,0.8315217391304348,0.7980315376825481,0.0,0.0,0.0,0.2446593801871521,34,13,"{""INSUFFICIENT_DATA"": 6, ""LOW_CONFIDENCE"": 7}",0.0,0.9230769230769231,0.0,0.0,21.0,13.0
+old75_clean,LOADPROOF_V4__random_forest,random_forest,metaspace,7,5,5.0,0.0,2.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,0.034906786495468856,6,1,"{""INSUFFICIENT_DATA"": 1}",1.0,1.0,5.0,0.0,1.0,0.0
+old75_clean,LOADPROOF_V4__random_forest,random_forest,native,5,2,2.0,0.0,3.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,0.04786103138021879,5,0,{},1.0,1.0,2.0,0.0,3.0,0.0
+old153_all,LOADPROOF_V4__catboost,catboost,heap,98,43,1.0,0.0,55.0,42.0,0.04545454545454545,0.4651162790697674,0.46721325126595425,0.023255813953488372,0.0,1.0,0.4076175589250599,70,28,"{""INSUFFICIENT_DATA"": 25, ""LOW_CONFIDENCE"": 3}",0.07692307692307693,0.5591111111111111,1.0,0.0,45.0,24.0
+old153_all,LOADPROOF_V4__catboost,catboost,heap;offheap,1,0,,,,,,,,,,,,1,0,{},,,,,,
+old153_all,LOADPROOF_V4__catboost,catboost,heap;threads,10,2,2.0,0.0,8.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0038122562846749143,5,5,"{""INSUFFICIENT_DATA"": 5}",,,,,,
+old153_all,LOADPROOF_V4__catboost,catboost,metaspace,7,5,5.0,0.0,2.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0002619030525676437,7,0,{},1.0,1.0,5.0,0.0,2.0,0.0
+old153_all,LOADPROOF_V4__catboost,catboost,metaspace;threads,1,1,,,,,,,,,,,,1,0,{},,,,,,
+old153_all,LOADPROOF_V4__catboost,catboost,native,11,6,4.0,0.0,5.0,2.0,0.8,1.0,1.0,0.6666666666666666,0.0,1.0,0.18324631833897184,6,5,"{""INSUFFICIENT_DATA"": 5}",1.0,1.0,4.0,0.0,2.0,0.0
+old153_all,LOADPROOF_V4__catboost,catboost,native;heap,3,2,0.0,0.0,1.0,2.0,0.0,1.0,1.0,0.0,0.0,0.0,0.6603687714809121,1,2,"{""INSUFFICIENT_DATA"": 2}",,,,,,
+old153_all,LOADPROOF_V4__catboost,catboost,native;offheap;heap,1,0,,,,,,,,,,,,1,0,{},,,,,,
+old153_all,LOADPROOF_V4__catboost,catboost,native;threads,1,0,,,,,,,,,,,,0,1,"{""INSUFFICIENT_DATA"": 1}",,,,,,
+old153_all,LOADPROOF_V4__catboost,catboost,offheap,6,3,3.0,0.0,3.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,0.013029599971544306,0,6,"{""INSUFFICIENT_DATA"": 6}",,,,,,
+old153_all,LOADPROOF_V4__catboost,catboost,offheap;native,5,3,3.0,0.0,2.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,0.011854221434243053,0,5,"{""INSUFFICIENT_DATA"": 5}",,,,,,
+old153_all,LOADPROOF_V4__catboost,catboost,threads,8,2,2.0,0.0,6.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,0.009011790673495711,0,8,"{""INSUFFICIENT_DATA"": 8}",,,,,,
+old153_all,LOADPROOF_V4__catboost,catboost,threads;heap,1,1,,,,,,,,,,,,0,1,"{""INSUFFICIENT_DATA"": 1}",,,,,,
+old153_all,LOADPROOF_V4__random_forest,random_forest,heap,98,43,5.0,1.0,54.0,38.0,0.20408163265306123,0.6494714587737843,0.5810497139139865,0.11627906976744186,0.01818181818181818,0.8333333333333334,0.25507557804586695,67,31,"{""INSUFFICIENT_DATA"": 25, ""LOW_CONFIDENCE"": 6}",0.21428571428571427,0.7858527131782945,3.0,1.0,42.0,21.0
+old153_all,LOADPROOF_V4__random_forest,random_forest,heap;offheap,1,0,,,,,,,,,,,,1,0,{},,,,,,
+old153_all,LOADPROOF_V4__random_forest,random_forest,heap;threads,10,2,2.0,0.0,8.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,0.059621503933673846,5,5,"{""INSUFFICIENT_DATA"": 5}",,,,,,
+old153_all,LOADPROOF_V4__random_forest,random_forest,metaspace,7,5,5.0,0.0,2.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,0.03723191815640111,7,0,{},1.0,1.0,5.0,0.0,2.0,0.0
+old153_all,LOADPROOF_V4__random_forest,random_forest,metaspace;threads,1,1,,,,,,,,,,,,1,0,{},,,,,,
+old153_all,LOADPROOF_V4__random_forest,random_forest,native,11,6,4.0,0.0,5.0,2.0,0.8,0.6666666666666666,0.8409090909090908,0.6666666666666666,0.0,1.0,0.17606330511400567,6,5,"{""INSUFFICIENT_DATA"": 5}",1.0,1.0,4.0,0.0,2.0,0.0
+old153_all,LOADPROOF_V4__random_forest,random_forest,native;heap,3,2,0.0,0.0,1.0,2.0,0.0,1.0,1.0,0.0,0.0,0.0,0.4500284335932965,1,2,"{""INSUFFICIENT_DATA"": 2}",,,,,,
+old153_all,LOADPROOF_V4__random_forest,random_forest,native;offheap;heap,1,0,,,,,,,,,,,,1,0,{},,,,,,
+old153_all,LOADPROOF_V4__random_forest,random_forest,native;threads,1,0,,,,,,,,,,,,0,1,"{""INSUFFICIENT_DATA"": 1}",,,,,,
+old153_all,LOADPROOF_V4__random_forest,random_forest,offheap,6,3,3.0,0.0,3.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,0.04875416413133673,0,6,"{""INSUFFICIENT_DATA"": 6}",,,,,,
+old153_all,LOADPROOF_V4__random_forest,random_forest,offheap;native,5,3,3.0,0.0,2.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,0.04753765238613108,0,5,"{""INSUFFICIENT_DATA"": 5}",,,,,,
+old153_all,LOADPROOF_V4__random_forest,random_forest,threads,8,2,2.0,0.0,6.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,0.08263167541648311,0,8,"{""INSUFFICIENT_DATA"": 8}",,,,,,
+old153_all,LOADPROOF_V4__random_forest,random_forest,threads;heap,1,1,,,,,,,,,,,,0,1,"{""INSUFFICIENT_DATA"": 1}",,,,,,
+old153_clean,LOADPROOF_V4__catboost,catboost,heap,91,43,1.0,0.0,48.0,42.0,0.04545454545454545,0.4486434108527132,0.48552280475922405,0.023255813953488372,0.0,1.0,0.43897028544674394,63,28,"{""INSUFFICIENT_DATA"": 25, ""LOW_CONFIDENCE"": 3}",0.07692307692307693,0.5242105263157895,1.0,0.0,38.0,24.0
+old153_clean,LOADPROOF_V4__catboost,catboost,metaspace,7,5,5.0,0.0,2.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0002619030525676437,7,0,{},1.0,1.0,5.0,0.0,2.0,0.0
+old153_clean,LOADPROOF_V4__catboost,catboost,native,11,6,4.0,0.0,5.0,2.0,0.8,1.0,1.0,0.6666666666666666,0.0,1.0,0.18324631833897184,6,5,"{""INSUFFICIENT_DATA"": 5}",1.0,1.0,4.0,0.0,2.0,0.0
+old153_clean,LOADPROOF_V4__random_forest,random_forest,heap,91,43,5.0,1.0,47.0,38.0,0.20408163265306123,0.6128875968992248,0.5855290730167134,0.11627906976744186,0.020833333333333332,0.8333333333333334,0.2723382079806211,60,31,"{""INSUFFICIENT_DATA"": 25, ""LOW_CONFIDENCE"": 6}",0.21428571428571427,0.744212962962963,3.0,1.0,35.0,21.0
+old153_clean,LOADPROOF_V4__random_forest,random_forest,metaspace,7,5,5.0,0.0,2.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,0.03723191815640111,7,0,{},1.0,1.0,5.0,0.0,2.0,0.0
+old153_clean,LOADPROOF_V4__random_forest,random_forest,native,11,6,4.0,0.0,5.0,2.0,0.8,0.6666666666666666,0.8409090909090908,0.6666666666666666,0.0,1.0,0.17606330511400567,6,5,"{""INSUFFICIENT_DATA"": 5}",1.0,1.0,4.0,0.0,2.0,0.0
+reverse90,LOADPROOF_V4__catboost,catboost,heap,30,15,15.0,0.0,15.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0069674341980511135,30,0,{},1.0,1.0,15.0,0.0,15.0,0.0
+reverse90,LOADPROOF_V4__catboost,catboost,metaspace,30,15,13.0,0.0,15.0,2.0,0.9285714285714286,1.0,1.0,0.8666666666666667,0.0,1.0,0.037262745020044966,28,2,"{""LOW_CONFIDENCE"": 2}",0.9600000000000001,1.0,12.0,0.0,15.0,1.0
+reverse90,LOADPROOF_V4__catboost,catboost,native,30,15,15.0,0.0,15.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0024460090686268684,30,0,{},1.0,1.0,15.0,0.0,15.0,0.0
+reverse90,LOADPROOF_V4__random_forest,random_forest,heap,30,15,7.0,0.0,15.0,8.0,0.6363636363636364,1.0,1.0,0.4666666666666667,0.0,1.0,0.15353711869961856,15,15,"{""LOW_CONFIDENCE"": 15}",,,,,,
+reverse90,LOADPROOF_V4__random_forest,random_forest,metaspace,30,15,15.0,0.0,15.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0772315121007942,29,1,"{""LOW_CONFIDENCE"": 1}",1.0,1.0,14.0,0.0,15.0,0.0
+reverse90,LOADPROOF_V4__random_forest,random_forest,native,30,15,15.0,0.0,15.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,0.04135550815194402,30,0,{},1.0,1.0,15.0,0.0,15.0,0.0
+ABSTH90,LOADPROOF_V4__catboost,catboost,heap,30,15,14.0,4.0,11.0,1.0,0.8484848484848485,0.9333333333333333,0.9358593805575228,0.9333333333333333,0.26666666666666666,0.7777777777777778,0.09927636917626788,23,7,"{""LOW_CONFIDENCE"": 7}",0.9090909090909091,0.9923076923076923,10.0,2.0,11.0,0.0
+ABSTH90,LOADPROOF_V4__catboost,catboost,metaspace,30,15,15.0,4.0,11.0,0.0,0.8823529411764706,0.9466666666666668,0.947095322977676,1.0,0.26666666666666666,0.7894736842105263,0.12335423382061333,30,0,{},0.8823529411764706,0.9466666666666668,15.0,4.0,11.0,0.0
+ABSTH90,LOADPROOF_V4__catboost,catboost,native,30,15,15.0,2.0,13.0,0.0,0.9375,1.0,1.0,1.0,0.13333333333333333,0.8823529411764706,0.040668234289797774,28,2,"{""LOW_CONFIDENCE"": 2}",0.967741935483871,1.0,15.0,1.0,12.0,0.0
+ABSTH90,LOADPROOF_V4__random_forest,random_forest,heap,30,15,14.0,0.0,15.0,1.0,0.9655172413793104,0.9955555555555555,0.9958333333333333,0.9333333333333333,0.0,1.0,0.16083010548745597,18,12,"{""LOW_CONFIDENCE"": 12}",1.0,1.0,5.0,0.0,13.0,0.0
+ABSTH90,LOADPROOF_V4__random_forest,random_forest,metaspace,30,15,15.0,4.0,11.0,0.0,0.8823529411764706,0.9777777777777779,0.9790616246498598,1.0,0.26666666666666666,0.7894736842105263,0.13504167014114885,26,4,"{""LOW_CONFIDENCE"": 4}",0.8823529411764706,0.9696969696969697,15.0,4.0,7.0,0.0
+ABSTH90,LOADPROOF_V4__random_forest,random_forest,native,30,15,15.0,5.0,10.0,0.0,0.8571428571428571,1.0,1.0,1.0,0.3333333333333333,0.75,0.11534256514555656,26,4,"{""LOW_CONFIDENCE"": 4}",0.9375,1.0,15.0,2.0,9.0,0.0
+ABSTH30,LOADPROOF_V4__catboost,catboost,heap,10,5,4.0,2.0,3.0,1.0,0.7272727272727272,0.88,0.9028571428571428,0.8,0.4,0.6666666666666666,0.13292830503310493,7,3,"{""LOW_CONFIDENCE"": 3}",0.8571428571428571,1.0,3.0,1.0,3.0,0.0
+ABSTH30,LOADPROOF_V4__catboost,catboost,metaspace,10,5,5.0,3.0,2.0,0.0,0.7692307692307693,0.88,0.925,1.0,0.6,0.625,0.2821351428627065,10,0,{},0.7692307692307693,0.88,5.0,3.0,2.0,0.0
+ABSTH30,LOADPROOF_V4__catboost,catboost,native,10,5,5.0,0.0,5.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,0.005726792094363354,10,0,{},1.0,1.0,5.0,0.0,5.0,0.0
+ABSTH30,LOADPROOF_V4__random_forest,random_forest,heap,10,5,5.0,0.0,5.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,0.163121479808596,5,5,"{""LOW_CONFIDENCE"": 5}",1.0,1.0,1.0,0.0,4.0,0.0
+ABSTH30,LOADPROOF_V4__random_forest,random_forest,metaspace,10,5,5.0,3.0,2.0,0.0,0.7692307692307693,0.88,0.9028571428571428,1.0,0.6,0.625,0.22146056958068905,10,0,{},0.7692307692307693,0.88,5.0,3.0,2.0,0.0
+ABSTH30,LOADPROOF_V4__random_forest,random_forest,native,10,5,5.0,1.0,4.0,0.0,0.9090909090909091,1.0,1.0,1.0,0.2,0.8333333333333334,0.10358410501162574,8,2,"{""LOW_CONFIDENCE"": 2}",1.0,1.0,5.0,0.0,3.0,0.0
+controlling_stake_new_schema2,LOADPROOF_V4__catboost,catboost,heap,50,25,0.0,0.0,25.0,25.0,0.0,0.4352,0.4541742562940641,0.0,0.0,0.0,0.4856808538544805,0,50,"{""DEGENERATE_FEATURES"": 50}",,,,,,
+controlling_stake_new_schema2,LOADPROOF_V4__random_forest,random_forest,heap,50,25,0.0,0.0,25.0,25.0,0.0,0.4992,0.5206763477266113,0.0,0.0,0.0,0.3000946552468406,0,50,"{""DEGENERATE_FEATURES"": 50}",,,,,,
+controlling_stake_legacy_16_12,LOADPROOF_V4__catboost,catboost,heap,50,25,0.0,0.0,25.0,25.0,0.0,0.5247999999999999,0.49788952498707956,0.0,0.0,0.0,0.33278878401139783,0,50,"{""INSUFFICIENT_DATA"": 50}",,,,,,
+controlling_stake_legacy_16_12,LOADPROOF_V4__random_forest,random_forest,heap,50,25,0.0,0.0,25.0,25.0,0.0,0.39039999999999997,0.42069756334555125,0.0,0.0,0.0,0.2460424402651399,0,50,"{""INSUFFICIENT_DATA"": 50}",,,,,,

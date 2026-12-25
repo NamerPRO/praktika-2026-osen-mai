@@ -1,0 +1,854 @@
+{
+  "n_scenarios": 90,
+  "signal_ok": 90,
+  "by_group": {
+    "heap_benign": {
+      "n": 15,
+      "signal_ok": 15,
+      "target_in_range": 15,
+      "target_range_note": "leak target: heap oldgen +24..60 MiB; metaspace +8..40 MiB and 2000..10000 classes; native +24..96 MiB; benign expected bounded/plateau"
+    },
+    "heap_leak": {
+      "n": 15,
+      "signal_ok": 15,
+      "target_in_range": 14,
+      "target_range_note": "leak target: heap oldgen +24..60 MiB; metaspace +8..40 MiB and 2000..10000 classes; native +24..96 MiB; benign expected bounded/plateau"
+    },
+    "metaspace_benign": {
+      "n": 15,
+      "signal_ok": 15,
+      "target_in_range": 15,
+      "target_range_note": "leak target: heap oldgen +24..60 MiB; metaspace +8..40 MiB and 2000..10000 classes; native +24..96 MiB; benign expected bounded/plateau"
+    },
+    "metaspace_leak": {
+      "n": 15,
+      "signal_ok": 15,
+      "target_in_range": 15,
+      "target_range_note": "leak target: heap oldgen +24..60 MiB; metaspace +8..40 MiB and 2000..10000 classes; native +24..96 MiB; benign expected bounded/plateau"
+    },
+    "native_benign": {
+      "n": 15,
+      "signal_ok": 15,
+      "target_in_range": 15,
+      "target_range_note": "leak target: heap oldgen +24..60 MiB; metaspace +8..40 MiB and 2000..10000 classes; native +24..96 MiB; benign expected bounded/plateau"
+    },
+    "native_leak": {
+      "n": 15,
+      "signal_ok": 15,
+      "target_in_range": 15,
+      "target_range_note": "leak target: heap oldgen +24..60 MiB; metaspace +8..40 MiB and 2000..10000 classes; native +24..96 MiB; benign expected bounded/plateau"
+    }
+  },
+  "rows": [
+    {
+      "sample_id": "ABSTH_HEAP_BENIGN_01",
+      "class": "HeapBenign01",
+      "domain": "heap",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "oldgen_late_slope=0.03MiB/min (<1.0), oldgen_delta=4.0MiB"
+    },
+    {
+      "sample_id": "ABSTH_HEAP_BENIGN_02",
+      "class": "HeapBenign02",
+      "domain": "heap",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "oldgen_late_slope=0.64MiB/min (<1.0), oldgen_delta=14.4MiB"
+    },
+    {
+      "sample_id": "ABSTH_HEAP_BENIGN_03",
+      "class": "HeapBenign03",
+      "domain": "heap",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "oldgen_late_slope=0.54MiB/min (<1.0), oldgen_delta=14.0MiB"
+    },
+    {
+      "sample_id": "ABSTH_HEAP_LEAK_01",
+      "class": "HeapLeak01",
+      "domain": "heap",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 0,
+      "signal_note": "heap_growth=max(oldgen_delta=65.5, g1new_after_heap_delta=57.8)=65.5MiB (target 24-60), oldgen_late_slope=1.99MiB/min"
+    },
+    {
+      "sample_id": "ABSTH_HEAP_LEAK_02",
+      "class": "HeapLeak02",
+      "domain": "heap",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "heap_growth=max(oldgen_delta=56.9, g1new_after_heap_delta=54.7)=56.9MiB (target 24-60), oldgen_late_slope=1.98MiB/min"
+    },
+    {
+      "sample_id": "ABSTH_META_BENIGN_01",
+      "class": "MetaBenign01",
+      "domain": "metaspace",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "meta_late_slope=0.003MiB/min (<0.5), meta_delta=7.9MiB"
+    },
+    {
+      "sample_id": "ABSTH_META_BENIGN_02",
+      "class": "MetaBenign02",
+      "domain": "metaspace",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "meta_late_slope=0.003MiB/min (<0.5), meta_delta=12.5MiB"
+    },
+    {
+      "sample_id": "ABSTH_META_LEAK_01",
+      "class": "MetaLeak01",
+      "domain": "metaspace",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "meta_delta=30.1MiB (target 8-40), loaded_delta=7062 (target 2000-10000)"
+    },
+    {
+      "sample_id": "ABSTH_META_LEAK_02",
+      "class": "MetaLeak02",
+      "domain": "metaspace",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "meta_delta=22.7MiB (target 8-40), loaded_delta=5310 (target 2000-10000)"
+    },
+    {
+      "sample_id": "ABSTH_NATIVE_BENIGN_01",
+      "class": "NativeBenign01",
+      "domain": "native",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "native_late_slope=-0.00MiB/min (<2.0), native_max=48.1MiB (<=160)"
+    },
+    {
+      "sample_id": "ABSTH_NATIVE_BENIGN_02",
+      "class": "NativeBenign02",
+      "domain": "native",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "native_late_slope=-0.00MiB/min (<2.0), native_max=96.1MiB (<=160)"
+    },
+    {
+      "sample_id": "ABSTH_NATIVE_LEAK_01",
+      "class": "NativeLeak01",
+      "domain": "native",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "native_delta=58.0MiB (target 24-96), native_max=62.0MiB (<=160)"
+    },
+    {
+      "sample_id": "ABSTH_NATIVE_LEAK_02",
+      "class": "NativeLeak02",
+      "domain": "native",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "native_delta=59.0MiB (target 24-96), native_max=61.0MiB (<=160)"
+    },
+    {
+      "sample_id": "ABSTH_HEAP_BENIGN_04",
+      "class": "HeapBenign04",
+      "domain": "heap",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "oldgen_late_slope=0.03MiB/min (<1.0), oldgen_delta=73.1MiB"
+    },
+    {
+      "sample_id": "ABSTH_HEAP_BENIGN_05",
+      "class": "HeapBenign05",
+      "domain": "heap",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "oldgen_late_slope=0.03MiB/min (<1.0), oldgen_delta=4.1MiB"
+    },
+    {
+      "sample_id": "ABSTH_HEAP_BENIGN_06",
+      "class": "HeapBenign06",
+      "domain": "heap",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "oldgen_late_slope=-0.00MiB/min (<1.0), oldgen_delta=51.9MiB"
+    },
+    {
+      "sample_id": "ABSTH_HEAP_BENIGN_07",
+      "class": "HeapBenign07",
+      "domain": "heap",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "oldgen_late_slope=0.03MiB/min (<1.0), oldgen_delta=4.4MiB"
+    },
+    {
+      "sample_id": "ABSTH_HEAP_BENIGN_08",
+      "class": "HeapBenign08",
+      "domain": "heap",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "oldgen_late_slope=0.03MiB/min (<1.0), oldgen_delta=4.1MiB"
+    },
+    {
+      "sample_id": "ABSTH_HEAP_BENIGN_09",
+      "class": "HeapBenign09",
+      "domain": "heap",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "oldgen_late_slope=0.03MiB/min (<1.0), oldgen_delta=68.0MiB"
+    },
+    {
+      "sample_id": "ABSTH_HEAP_BENIGN_10",
+      "class": "HeapBenign10",
+      "domain": "heap",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "oldgen_late_slope=0.03MiB/min (<1.0), oldgen_delta=4.3MiB"
+    },
+    {
+      "sample_id": "ABSTH_HEAP_BENIGN_11",
+      "class": "HeapBenign11",
+      "domain": "heap",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "oldgen_late_slope=0.58MiB/min (<1.0), oldgen_delta=10.7MiB"
+    },
+    {
+      "sample_id": "ABSTH_HEAP_BENIGN_12",
+      "class": "HeapBenign12",
+      "domain": "heap",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "oldgen_late_slope=0.03MiB/min (<1.0), oldgen_delta=4.2MiB"
+    },
+    {
+      "sample_id": "ABSTH_HEAP_BENIGN_13",
+      "class": "HeapBenign13",
+      "domain": "heap",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "oldgen_late_slope=0.34MiB/min (<1.0), oldgen_delta=9.7MiB"
+    },
+    {
+      "sample_id": "ABSTH_HEAP_BENIGN_14",
+      "class": "HeapBenign14",
+      "domain": "heap",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "oldgen_late_slope=0.03MiB/min (<1.0), oldgen_delta=4.0MiB"
+    },
+    {
+      "sample_id": "ABSTH_HEAP_BENIGN_15",
+      "class": "HeapBenign15",
+      "domain": "heap",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "oldgen_late_slope=0.50MiB/min (<1.0), oldgen_delta=12.9MiB"
+    },
+    {
+      "sample_id": "ABSTH_HEAP_LEAK_03",
+      "class": "HeapLeak03",
+      "domain": "heap",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "heap_growth=max(oldgen_delta=25.6, g1new_after_heap_delta=25.2)=25.6MiB (target 24-60), oldgen_late_slope=1.63MiB/min"
+    },
+    {
+      "sample_id": "ABSTH_HEAP_LEAK_04",
+      "class": "HeapLeak04",
+      "domain": "heap",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "heap_growth=max(oldgen_delta=20.3, g1new_after_heap_delta=26.9)=26.9MiB (target 24-60), oldgen_late_slope=1.32MiB/min"
+    },
+    {
+      "sample_id": "ABSTH_HEAP_LEAK_05",
+      "class": "HeapLeak05",
+      "domain": "heap",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "heap_growth=max(oldgen_delta=18.9, g1new_after_heap_delta=24.8)=24.8MiB (target 24-60), oldgen_late_slope=0.74MiB/min"
+    },
+    {
+      "sample_id": "ABSTH_HEAP_LEAK_06",
+      "class": "HeapLeak06",
+      "domain": "heap",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "heap_growth=max(oldgen_delta=29.0, g1new_after_heap_delta=34.9)=34.9MiB (target 24-60), oldgen_late_slope=1.06MiB/min"
+    },
+    {
+      "sample_id": "ABSTH_HEAP_LEAK_07",
+      "class": "HeapLeak07",
+      "domain": "heap",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "heap_growth=max(oldgen_delta=22.4, g1new_after_heap_delta=27.8)=27.8MiB (target 24-60), oldgen_late_slope=1.66MiB/min"
+    },
+    {
+      "sample_id": "ABSTH_HEAP_LEAK_08",
+      "class": "HeapLeak08",
+      "domain": "heap",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "heap_growth=max(oldgen_delta=28.6, g1new_after_heap_delta=32.2)=32.2MiB (target 24-60), oldgen_late_slope=-0.00MiB/min"
+    },
+    {
+      "sample_id": "ABSTH_HEAP_LEAK_09",
+      "class": "HeapLeak09",
+      "domain": "heap",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "heap_growth=max(oldgen_delta=16.0, g1new_after_heap_delta=24.1)=24.1MiB (target 24-60), oldgen_late_slope=1.19MiB/min"
+    },
+    {
+      "sample_id": "ABSTH_HEAP_LEAK_10",
+      "class": "HeapLeak10",
+      "domain": "heap",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "heap_growth=max(oldgen_delta=31.8, g1new_after_heap_delta=34.3)=34.3MiB (target 24-60), oldgen_late_slope=2.91MiB/min"
+    },
+    {
+      "sample_id": "ABSTH_HEAP_LEAK_11",
+      "class": "HeapLeak11",
+      "domain": "heap",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "heap_growth=max(oldgen_delta=23.7, g1new_after_heap_delta=31.0)=31.0MiB (target 24-60), oldgen_late_slope=1.28MiB/min"
+    },
+    {
+      "sample_id": "ABSTH_HEAP_LEAK_12",
+      "class": "HeapLeak12",
+      "domain": "heap",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "heap_growth=max(oldgen_delta=18.8, g1new_after_heap_delta=29.4)=29.4MiB (target 24-60), oldgen_late_slope=1.44MiB/min"
+    },
+    {
+      "sample_id": "ABSTH_HEAP_LEAK_13",
+      "class": "HeapLeak13",
+      "domain": "heap",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "heap_growth=max(oldgen_delta=12.1, g1new_after_heap_delta=24.7)=24.7MiB (target 24-60), oldgen_late_slope=0.77MiB/min"
+    },
+    {
+      "sample_id": "ABSTH_HEAP_LEAK_14",
+      "class": "HeapLeak14",
+      "domain": "heap",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "heap_growth=max(oldgen_delta=26.3, g1new_after_heap_delta=26.5)=26.5MiB (target 24-60), oldgen_late_slope=1.33MiB/min"
+    },
+    {
+      "sample_id": "ABSTH_HEAP_LEAK_15",
+      "class": "HeapLeak15",
+      "domain": "heap",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "heap_growth=max(oldgen_delta=21.8, g1new_after_heap_delta=32.4)=32.4MiB (target 24-60), oldgen_late_slope=0.95MiB/min"
+    },
+    {
+      "sample_id": "ABSTH_META_BENIGN_03",
+      "class": "MetaBenign03",
+      "domain": "metaspace",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "meta_late_slope=0.002MiB/min (<0.5), meta_delta=18.6MiB"
+    },
+    {
+      "sample_id": "ABSTH_META_BENIGN_04",
+      "class": "MetaBenign04",
+      "domain": "metaspace",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "meta_late_slope=0.002MiB/min (<0.5), meta_delta=10.2MiB"
+    },
+    {
+      "sample_id": "ABSTH_META_BENIGN_05",
+      "class": "MetaBenign05",
+      "domain": "metaspace",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "meta_late_slope=0.002MiB/min (<0.5), meta_delta=16.9MiB"
+    },
+    {
+      "sample_id": "ABSTH_META_BENIGN_06",
+      "class": "MetaBenign06",
+      "domain": "metaspace",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "meta_late_slope=0.002MiB/min (<0.5), meta_delta=8.7MiB"
+    },
+    {
+      "sample_id": "ABSTH_META_BENIGN_07",
+      "class": "MetaBenign07",
+      "domain": "metaspace",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "meta_late_slope=0.002MiB/min (<0.5), meta_delta=11.6MiB"
+    },
+    {
+      "sample_id": "ABSTH_META_BENIGN_08",
+      "class": "MetaBenign08",
+      "domain": "metaspace",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "meta_late_slope=0.002MiB/min (<0.5), meta_delta=0.5MiB"
+    },
+    {
+      "sample_id": "ABSTH_META_BENIGN_09",
+      "class": "MetaBenign09",
+      "domain": "metaspace",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "meta_late_slope=0.002MiB/min (<0.5), meta_delta=0.4MiB"
+    },
+    {
+      "sample_id": "ABSTH_META_BENIGN_10",
+      "class": "MetaBenign10",
+      "domain": "metaspace",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "meta_late_slope=0.095MiB/min (<0.5), meta_delta=3.2MiB"
+    },
+    {
+      "sample_id": "ABSTH_META_BENIGN_11",
+      "class": "MetaBenign11",
+      "domain": "metaspace",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "meta_late_slope=0.002MiB/min (<0.5), meta_delta=5.0MiB"
+    },
+    {
+      "sample_id": "ABSTH_META_BENIGN_12",
+      "class": "MetaBenign12",
+      "domain": "metaspace",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "meta_late_slope=0.002MiB/min (<0.5), meta_delta=5.8MiB"
+    },
+    {
+      "sample_id": "ABSTH_META_BENIGN_13",
+      "class": "MetaBenign13",
+      "domain": "metaspace",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "meta_late_slope=0.003MiB/min (<0.5), meta_delta=9.1MiB"
+    },
+    {
+      "sample_id": "ABSTH_META_BENIGN_14",
+      "class": "MetaBenign14",
+      "domain": "metaspace",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "meta_late_slope=0.003MiB/min (<0.5), meta_delta=0.6MiB"
+    },
+    {
+      "sample_id": "ABSTH_META_BENIGN_15",
+      "class": "MetaBenign15",
+      "domain": "metaspace",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "meta_late_slope=0.003MiB/min (<0.5), meta_delta=8.9MiB"
+    },
+    {
+      "sample_id": "ABSTH_META_LEAK_03",
+      "class": "MetaLeak03",
+      "domain": "metaspace",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "meta_delta=28.3MiB (target 8-40), loaded_delta=6649 (target 2000-10000)"
+    },
+    {
+      "sample_id": "ABSTH_META_LEAK_04",
+      "class": "MetaLeak04",
+      "domain": "metaspace",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "meta_delta=23.9MiB (target 8-40), loaded_delta=5601 (target 2000-10000)"
+    },
+    {
+      "sample_id": "ABSTH_META_LEAK_05",
+      "class": "MetaLeak05",
+      "domain": "metaspace",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "meta_delta=28.9MiB (target 8-40), loaded_delta=6783 (target 2000-10000)"
+    },
+    {
+      "sample_id": "ABSTH_META_LEAK_06",
+      "class": "MetaLeak06",
+      "domain": "metaspace",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "meta_delta=16.8MiB (target 8-40), loaded_delta=5309 (target 2000-10000)"
+    },
+    {
+      "sample_id": "ABSTH_META_LEAK_07",
+      "class": "MetaLeak07",
+      "domain": "metaspace",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "meta_delta=11.3MiB (target 8-40), loaded_delta=3540 (target 2000-10000)"
+    },
+    {
+      "sample_id": "ABSTH_META_LEAK_08",
+      "class": "MetaLeak08",
+      "domain": "metaspace",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "meta_delta=22.2MiB (target 8-40), loaded_delta=7057 (target 2000-10000)"
+    },
+    {
+      "sample_id": "ABSTH_META_LEAK_09",
+      "class": "MetaLeak09",
+      "domain": "metaspace",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "meta_delta=21.1MiB (target 8-40), loaded_delta=3540 (target 2000-10000)"
+    },
+    {
+      "sample_id": "ABSTH_META_LEAK_10",
+      "class": "MetaLeak10",
+      "domain": "metaspace",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "meta_delta=20.2MiB (target 8-40), loaded_delta=6421 (target 2000-10000)"
+    },
+    {
+      "sample_id": "ABSTH_META_LEAK_11",
+      "class": "MetaLeak11",
+      "domain": "metaspace",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "meta_delta=15.5MiB (target 8-40), loaded_delta=4906 (target 2000-10000)"
+    },
+    {
+      "sample_id": "ABSTH_META_LEAK_12",
+      "class": "MetaLeak12",
+      "domain": "metaspace",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "meta_delta=21.0MiB (target 8-40), loaded_delta=4907 (target 2000-10000)"
+    },
+    {
+      "sample_id": "ABSTH_META_LEAK_13",
+      "class": "MetaLeak13",
+      "domain": "metaspace",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "meta_delta=16.2MiB (target 8-40), loaded_delta=5136 (target 2000-10000)"
+    },
+    {
+      "sample_id": "ABSTH_META_LEAK_14",
+      "class": "MetaLeak14",
+      "domain": "metaspace",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "meta_delta=26.2MiB (target 8-40), loaded_delta=7061 (target 2000-10000)"
+    },
+    {
+      "sample_id": "ABSTH_META_LEAK_15",
+      "class": "MetaLeak15",
+      "domain": "metaspace",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "meta_delta=29.8MiB (target 8-40), loaded_delta=7004 (target 2000-10000)"
+    },
+    {
+      "sample_id": "ABSTH_NATIVE_BENIGN_03",
+      "class": "NativeBenign03",
+      "domain": "native",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "native_late_slope=-0.00MiB/min (<2.0), native_max=64.2MiB (<=160)"
+    },
+    {
+      "sample_id": "ABSTH_NATIVE_BENIGN_04",
+      "class": "NativeBenign04",
+      "domain": "native",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "native_late_slope=0.46MiB/min (<2.0), native_max=70.2MiB (<=160)"
+    },
+    {
+      "sample_id": "ABSTH_NATIVE_BENIGN_05",
+      "class": "NativeBenign05",
+      "domain": "native",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "native_late_slope=0.85MiB/min (<2.0), native_max=97.0MiB (<=160)"
+    },
+    {
+      "sample_id": "ABSTH_NATIVE_BENIGN_06",
+      "class": "NativeBenign06",
+      "domain": "native",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "native_late_slope=-0.00MiB/min (<2.0), native_max=32.0MiB (<=160)"
+    },
+    {
+      "sample_id": "ABSTH_NATIVE_BENIGN_07",
+      "class": "NativeBenign07",
+      "domain": "native",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "native_late_slope=-0.00MiB/min (<2.0), native_max=64.1MiB (<=160)"
+    },
+    {
+      "sample_id": "ABSTH_NATIVE_BENIGN_08",
+      "class": "NativeBenign08",
+      "domain": "native",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "native_late_slope=-0.00MiB/min (<2.0), native_max=72.1MiB (<=160)"
+    },
+    {
+      "sample_id": "ABSTH_NATIVE_BENIGN_09",
+      "class": "NativeBenign09",
+      "domain": "native",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "native_late_slope=-0.00MiB/min (<2.0), native_max=12.0MiB (<=160)"
+    },
+    {
+      "sample_id": "ABSTH_NATIVE_BENIGN_10",
+      "class": "NativeBenign10",
+      "domain": "native",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "native_late_slope=0.04MiB/min (<2.0), native_max=74.1MiB (<=160)"
+    },
+    {
+      "sample_id": "ABSTH_NATIVE_BENIGN_11",
+      "class": "NativeBenign11",
+      "domain": "native",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "native_late_slope=1.38MiB/min (<2.0), native_max=76.0MiB (<=160)"
+    },
+    {
+      "sample_id": "ABSTH_NATIVE_BENIGN_12",
+      "class": "NativeBenign12",
+      "domain": "native",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "native_late_slope=0.86MiB/min (<2.0), native_max=56.0MiB (<=160)"
+    },
+    {
+      "sample_id": "ABSTH_NATIVE_BENIGN_13",
+      "class": "NativeBenign13",
+      "domain": "native",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "native_late_slope=-0.00MiB/min (<2.0), native_max=80.1MiB (<=160)"
+    },
+    {
+      "sample_id": "ABSTH_NATIVE_BENIGN_14",
+      "class": "NativeBenign14",
+      "domain": "native",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "native_late_slope=-0.00MiB/min (<2.0), native_max=128.1MiB (<=160)"
+    },
+    {
+      "sample_id": "ABSTH_NATIVE_BENIGN_15",
+      "class": "NativeBenign15",
+      "domain": "native",
+      "label": "benign",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "native_late_slope=0.18MiB/min (<2.0), native_max=105.6MiB (<=160)"
+    },
+    {
+      "sample_id": "ABSTH_NATIVE_LEAK_03",
+      "class": "NativeLeak03",
+      "domain": "native",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "native_delta=57.0MiB (target 24-96), native_max=63.0MiB (<=160)"
+    },
+    {
+      "sample_id": "ABSTH_NATIVE_LEAK_04",
+      "class": "NativeLeak04",
+      "domain": "native",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "native_delta=76.0MiB (target 24-96), native_max=80.0MiB (<=160)"
+    },
+    {
+      "sample_id": "ABSTH_NATIVE_LEAK_05",
+      "class": "NativeLeak05",
+      "domain": "native",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "native_delta=66.0MiB (target 24-96), native_max=66.0MiB (<=160)"
+    },
+    {
+      "sample_id": "ABSTH_NATIVE_LEAK_06",
+      "class": "NativeLeak06",
+      "domain": "native",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "native_delta=57.0MiB (target 24-96), native_max=57.0MiB (<=160)"
+    },
+    {
+      "sample_id": "ABSTH_NATIVE_LEAK_07",
+      "class": "NativeLeak07",
+      "domain": "native",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "native_delta=68.2MiB (target 24-96), native_max=68.8MiB (<=160)"
+    },
+    {
+      "sample_id": "ABSTH_NATIVE_LEAK_08",
+      "class": "NativeLeak08",
+      "domain": "native",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "native_delta=56.2MiB (target 24-96), native_max=57.2MiB (<=160)"
+    },
+    {
+      "sample_id": "ABSTH_NATIVE_LEAK_09",
+      "class": "NativeLeak09",
+      "domain": "native",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "native_delta=66.0MiB (target 24-96), native_max=68.0MiB (<=160)"
+    },
+    {
+      "sample_id": "ABSTH_NATIVE_LEAK_10",
+      "class": "NativeLeak10",
+      "domain": "native",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "native_delta=75.0MiB (target 24-96), native_max=78.0MiB (<=160)"
+    },
+    {
+      "sample_id": "ABSTH_NATIVE_LEAK_11",
+      "class": "NativeLeak11",
+      "domain": "native",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "native_delta=52.0MiB (target 24-96), native_max=54.0MiB (<=160)"
+    },
+    {
+      "sample_id": "ABSTH_NATIVE_LEAK_12",
+      "class": "NativeLeak12",
+      "domain": "native",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "native_delta=78.0MiB (target 24-96), native_max=80.0MiB (<=160)"
+    },
+    {
+      "sample_id": "ABSTH_NATIVE_LEAK_13",
+      "class": "NativeLeak13",
+      "domain": "native",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "native_delta=72.0MiB (target 24-96), native_max=84.0MiB (<=160)"
+    },
+    {
+      "sample_id": "ABSTH_NATIVE_LEAK_14",
+      "class": "NativeLeak14",
+      "domain": "native",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "native_delta=56.0MiB (target 24-96), native_max=56.0MiB (<=160)"
+    },
+    {
+      "sample_id": "ABSTH_NATIVE_LEAK_15",
+      "class": "NativeLeak15",
+      "domain": "native",
+      "label": "leak",
+      "signal_ok": 1,
+      "signal_target_in_range": 1,
+      "signal_note": "native_delta=77.6MiB (target 24-96), native_max=86.8MiB (<=160)"
+    }
+  ]
+}

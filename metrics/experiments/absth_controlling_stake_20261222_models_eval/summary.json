@@ -1,0 +1,88 @@
+{
+  "corpus": "absth_controlling_stake_20261221",
+  "n_scenarios": 90,
+  "n_leak": 45,
+  "n_benign": 45,
+  "models_evaluated": 26,
+  "threshold": 0.5,
+  "n_boot": 2000,
+  "ci_seed": 2026,
+  "table_used": {
+    "ABC": "dataset_all_features.csv (G1 masked B0_new_nan + YG_M1 + F_i)",
+    "baseline_all_features": "dataset_legacy_raw_features.csv (raw legacy)"
+  },
+  "elapsed_sec": 877.1,
+  "univariate_checks": {
+    "ablation:f6_alloc_rate_over_xmx_per_s": {
+      "overall_auc_leak_vs_benign": 0.0,
+      "domains": {
+        "heap": 0.0,
+        "metaspace": 0.0,
+        "native": 0.0
+      },
+      "median_benign": 0.009025287052248743,
+      "median_leak": 0.0014225070160435783
+    },
+    "ablation:alloc_rate_late_med": {
+      "overall_auc_leak_vs_benign": 0.0,
+      "domains": {
+        "heap": 0.0,
+        "metaspace": 0.0,
+        "native": 0.0
+      },
+      "median_benign": 4.58113579648811,
+      "median_leak": 0.6945967393585772
+    },
+    "ablation:load_rps_late_med": {
+      "overall_auc_leak_vs_benign": 0.0,
+      "domains": {
+        "heap": 0.0,
+        "metaspace": 0.0,
+        "native": 0.0
+      },
+      "median_benign": 61.691542288557216,
+      "median_leak": 29.821073558648113
+    },
+    "ablation:ygc_h_window_end_frac": {
+      "overall_auc_leak_vs_benign": 0.5328395061728395,
+      "domains": {
+        "heap": 0.7822222222222223,
+        "metaspace": 0.6622222222222223,
+        "native": 0.09333333333333332
+      },
+      "median_benign": 0.012433722615242004,
+      "median_leak": 0.01742894947528839
+    },
+    "ablation:f1_oldgen_occupancy_last": {
+      "overall_auc_leak_vs_benign": 0.5106172839506173,
+      "domains": {
+        "heap": 0.6755555555555556,
+        "metaspace": 0.6133333333333334,
+        "native": 0.0
+      },
+      "median_benign": 0.01043526828289032,
+      "median_leak": 0.01525808870792389
+    },
+    "ablation:f3_positive_oldgen_delta_over_window_share_xmx": {
+      "overall_auc_leak_vs_benign": 0.5303703703703704,
+      "domains": {
+        "heap": 0.7866666666666666,
+        "metaspace": 0.6177777777777778,
+        "native": 0.0
+      },
+      "median_benign": 0.008259102702140808,
+      "median_leak": 0.013334333896636963
+    },
+    "ablation:f5_object_age_p95_log1p": {
+      "overall_auc_leak_vs_benign": 0.537283950617284,
+      "domains": {
+        "heap": 0.5733333333333333,
+        "metaspace": 0.4311111111111111,
+        "native": 0.6111111111111112
+      },
+      "median_benign": 6.592573509816935,
+      "median_leak": 6.584098963477541
+    }
+  },
+  "note": "External stress-control evaluation only; no model training/tuning on this corpus."
+}

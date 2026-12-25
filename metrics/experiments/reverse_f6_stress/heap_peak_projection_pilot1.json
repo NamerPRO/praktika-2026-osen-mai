@@ -1,0 +1,443 @@
+{
+  "batch": "col_absth_rev_pilot_20261222",
+  "analyzed_at_utc": "2026-12-22T11:21:46.152528+00:00",
+  "assumptions": {
+    "g1_young_cap_mib": 307.2,
+    "safety_threshold_mib": 471.04,
+    "empirical_projection": "observed 300 s heap peak + remaining heap retention target (assumes same G1 young/peak regime; no growth of young cap beyond observed)",
+    "conservative_bound": "G1 max young cap (60% of 512 MiB = 307.2) + full heap retention target + baseline/overhead allowance (>=10 MiB)",
+    "decision_rule": "proceed if conservative bound < 400 MiB with margin >= 20 MiB; otherwise reduce churn/retention and re-pilot"
+  },
+  "note": "pilot v1 (pre-mitigation): leak band 2.85-3.93 MiB/s, heap retention up to 60 MiB",
+  "worst_conservative_bound": {
+    "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.HeapLeak13",
+    "scenario_id": "ABSTH_REV_HEAP_LEAK_13",
+    "domain": "heap",
+    "label": "leak",
+    "exit": 0,
+    "duration_sec": 300.16,
+    "heap_peak_observed_mib": 304.01,
+    "t_peak_sec": 294.1,
+    "g1_new_count": 5,
+    "gc_names": {
+      "G1New": 5
+    },
+    "eden_garbage_peak_mib": 292.14,
+    "live_after_gc_max_mib": 14.87,
+    "heap_retention_target_mib": 60.0,
+    "heap_retention_at_300s_mib": 8.83,
+    "remaining_retention_mib": 51.17,
+    "projected_1800s_peak_empirical_mib": 355.18,
+    "projected_1800s_peak_conservative_bound_mib": 377.24,
+    "g1_young_cap_mib": 307.2,
+    "safety_threshold_mib": 471.04,
+    "target_peak_mib": 400.0,
+    "margin_bound_to_400_mib": 22.76,
+    "margin_bound_to_safety_mib": 93.8,
+    "targets": {
+      "heap": {
+        "retainMiB": 46.0
+      },
+      "meta": null,
+      "native": null
+    },
+    "mechanisms_last": {
+      "HeapLeakMech": {
+        "variant": 13,
+        "targetMiB": 60,
+        "retainedMiB": 8.83,
+        "units": 4519,
+        "driver": "request"
+      }
+    }
+  },
+  "highest_observed_peak": {
+    "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.NativeLeak15",
+    "scenario_id": "ABSTH_REV_NATIVE_LEAK_15",
+    "domain": "native",
+    "label": "leak",
+    "exit": 0,
+    "duration_sec": 298.96,
+    "heap_peak_observed_mib": 304.94,
+    "t_peak_sec": 246.4,
+    "g1_new_count": 4,
+    "gc_names": {
+      "G1New": 4
+    },
+    "eden_garbage_peak_mib": 302.06,
+    "live_after_gc_max_mib": 5.06,
+    "heap_retention_target_mib": 2.0,
+    "heap_retention_at_300s_mib": null,
+    "remaining_retention_mib": 0.0,
+    "projected_1800s_peak_empirical_mib": 304.94,
+    "projected_1800s_peak_conservative_bound_mib": 319.2,
+    "g1_young_cap_mib": 307.2,
+    "safety_threshold_mib": 471.04,
+    "target_peak_mib": 400.0,
+    "margin_bound_to_400_mib": 80.8,
+    "margin_bound_to_safety_mib": 151.84,
+    "targets": {
+      "heap": null,
+      "meta": null,
+      "native": {
+        "totalMiB": 80.0,
+        "chunkBytes": 2097152
+      }
+    },
+    "mechanisms_last": {
+      "NativeLeakMech": {
+        "variant": 15,
+        "targetMiB": 80,
+        "directMiB": 0,
+        "mappedMiB": 0,
+        "totalMiB": 0,
+        "chunks": 0,
+        "driver": "request",
+        "schedule": "linear"
+      }
+    }
+  },
+  "rows": [
+    {
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.HeapBenign01",
+      "scenario_id": "ABSTH_REV_HEAP_BENIGN_01",
+      "domain": "heap",
+      "label": "benign",
+      "exit": 0,
+      "duration_sec": 300.08,
+      "heap_peak_observed_mib": 227.62,
+      "t_peak_sec": 218.3,
+      "g1_new_count": 2,
+      "gc_names": {
+        "G1New": 2
+      },
+      "eden_garbage_peak_mib": 222.26,
+      "live_after_gc_max_mib": 6.62,
+      "heap_retention_target_mib": 0.0,
+      "heap_retention_at_300s_mib": 0.0,
+      "remaining_retention_mib": 0.0,
+      "projected_1800s_peak_empirical_mib": 227.62,
+      "projected_1800s_peak_conservative_bound_mib": 317.82,
+      "g1_young_cap_mib": 307.2,
+      "safety_threshold_mib": 471.04,
+      "target_peak_mib": 400.0,
+      "margin_bound_to_400_mib": 82.18,
+      "margin_bound_to_safety_mib": 153.22,
+      "targets": {
+        "heap": null,
+        "meta": null,
+        "native": null
+      },
+      "mechanisms_last": {
+        "HeapBenignMech": {
+          "variant": 1,
+          "bounded": true,
+          "cap": 64,
+          "churnBytes": 23040,
+          "requestsSeen": 12050
+        }
+      }
+    },
+    {
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.MetaBenign01",
+      "scenario_id": "ABSTH_REV_METASPACE_BENIGN_01",
+      "domain": "metaspace",
+      "label": "benign",
+      "exit": 0,
+      "duration_sec": 300.16,
+      "heap_peak_observed_mib": 227.29,
+      "t_peak_sec": 217.3,
+      "g1_new_count": 2,
+      "gc_names": {
+        "G1New": 2
+      },
+      "eden_garbage_peak_mib": 224.22,
+      "live_after_gc_max_mib": 5.29,
+      "heap_retention_target_mib": 0.0,
+      "heap_retention_at_300s_mib": null,
+      "remaining_retention_mib": 0.0,
+      "projected_1800s_peak_empirical_mib": 227.29,
+      "projected_1800s_peak_conservative_bound_mib": 317.2,
+      "g1_young_cap_mib": 307.2,
+      "safety_threshold_mib": 471.04,
+      "target_peak_mib": 400.0,
+      "margin_bound_to_400_mib": 82.8,
+      "margin_bound_to_safety_mib": 153.84,
+      "targets": {
+        "heap": null,
+        "meta": null,
+        "native": null
+      },
+      "mechanisms_last": {
+        "MetaBenignMech": {
+          "variant": 1,
+          "bounded": true,
+          "cap": 32,
+          "classesDefinedTotal": 100,
+          "requestsSeen": 12046
+        }
+      }
+    },
+    {
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.NativeBenign01",
+      "scenario_id": "ABSTH_REV_NATIVE_BENIGN_01",
+      "domain": "native",
+      "label": "benign",
+      "exit": 0,
+      "duration_sec": 300.12,
+      "heap_peak_observed_mib": 146.11,
+      "t_peak_sec": 223.3,
+      "g1_new_count": 3,
+      "gc_names": {
+        "G1New": 3
+      },
+      "eden_garbage_peak_mib": 142.0,
+      "live_after_gc_max_mib": 5.35,
+      "heap_retention_target_mib": 0.0,
+      "heap_retention_at_300s_mib": null,
+      "remaining_retention_mib": 0.0,
+      "projected_1800s_peak_empirical_mib": 146.11,
+      "projected_1800s_peak_conservative_bound_mib": 317.2,
+      "g1_young_cap_mib": 307.2,
+      "safety_threshold_mib": 471.04,
+      "target_peak_mib": 400.0,
+      "margin_bound_to_400_mib": 82.8,
+      "margin_bound_to_safety_mib": 153.84,
+      "targets": {
+        "heap": null,
+        "meta": null,
+        "native": null
+      },
+      "mechanisms_last": {
+        "NativeBenignMech": {
+          "variant": 1,
+          "bounded": true,
+          "buffers": 8,
+          "slotBytes": 131072,
+          "churnBytes": 23040
+        }
+      }
+    },
+    {
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.HeapLeak13",
+      "scenario_id": "ABSTH_REV_HEAP_LEAK_13",
+      "domain": "heap",
+      "label": "leak",
+      "exit": 0,
+      "duration_sec": 300.16,
+      "heap_peak_observed_mib": 304.01,
+      "t_peak_sec": 294.1,
+      "g1_new_count": 5,
+      "gc_names": {
+        "G1New": 5
+      },
+      "eden_garbage_peak_mib": 292.14,
+      "live_after_gc_max_mib": 14.87,
+      "heap_retention_target_mib": 60.0,
+      "heap_retention_at_300s_mib": 8.83,
+      "remaining_retention_mib": 51.17,
+      "projected_1800s_peak_empirical_mib": 355.18,
+      "projected_1800s_peak_conservative_bound_mib": 377.24,
+      "g1_young_cap_mib": 307.2,
+      "safety_threshold_mib": 471.04,
+      "target_peak_mib": 400.0,
+      "margin_bound_to_400_mib": 22.76,
+      "margin_bound_to_safety_mib": 93.8,
+      "targets": {
+        "heap": {
+          "retainMiB": 46.0
+        },
+        "meta": null,
+        "native": null
+      },
+      "mechanisms_last": {
+        "HeapLeakMech": {
+          "variant": 13,
+          "targetMiB": 60,
+          "retainedMiB": 8.83,
+          "units": 4519,
+          "driver": "request"
+        }
+      }
+    },
+    {
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.HeapLeak04",
+      "scenario_id": "ABSTH_REV_HEAP_LEAK_04",
+      "domain": "heap",
+      "label": "leak",
+      "exit": 0,
+      "duration_sec": 300.02,
+      "heap_peak_observed_mib": 293.5,
+      "t_peak_sec": 249.5,
+      "g1_new_count": 3,
+      "gc_names": {
+        "G1New": 3
+      },
+      "eden_garbage_peak_mib": 286.41,
+      "live_after_gc_max_mib": 9.09,
+      "heap_retention_target_mib": 33.0,
+      "heap_retention_at_300s_mib": 4.59,
+      "remaining_retention_mib": 28.41,
+      "projected_1800s_peak_empirical_mib": 321.91,
+      "projected_1800s_peak_conservative_bound_mib": 350.2,
+      "g1_young_cap_mib": 307.2,
+      "safety_threshold_mib": 471.04,
+      "target_peak_mib": 400.0,
+      "margin_bound_to_400_mib": 49.8,
+      "margin_bound_to_safety_mib": 120.84,
+      "targets": {
+        "heap": {
+          "retainMiB": 28.0
+        },
+        "meta": null,
+        "native": null
+      },
+      "mechanisms_last": {
+        "HeapLeakMech": {
+          "variant": 4,
+          "targetMiB": 33,
+          "retainedMiB": 4.59,
+          "units": 147,
+          "driver": "request"
+        }
+      }
+    },
+    {
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.MetaLeak15",
+      "scenario_id": "ABSTH_REV_METASPACE_LEAK_15",
+      "domain": "metaspace",
+      "label": "leak",
+      "exit": 0,
+      "duration_sec": 300.02,
+      "heap_peak_observed_mib": 304.35,
+      "t_peak_sec": 283.9,
+      "g1_new_count": 5,
+      "gc_names": {
+        "G1New": 5
+      },
+      "eden_garbage_peak_mib": 301.05,
+      "live_after_gc_max_mib": 5.42,
+      "heap_retention_target_mib": 2.0,
+      "heap_retention_at_300s_mib": null,
+      "remaining_retention_mib": 0.0,
+      "projected_1800s_peak_empirical_mib": 304.35,
+      "projected_1800s_peak_conservative_bound_mib": 319.2,
+      "g1_young_cap_mib": 307.2,
+      "safety_threshold_mib": 471.04,
+      "target_peak_mib": 400.0,
+      "margin_bound_to_400_mib": 80.8,
+      "margin_bound_to_safety_mib": 151.84,
+      "targets": {
+        "heap": null,
+        "meta": {
+          "targetMetaMiB": 34.0,
+          "targetClasses": 9500,
+          "payloadBytes": 1510
+        },
+        "native": null
+      },
+      "mechanisms_last": {
+        "MetaLeakMech": {
+          "variant": 15,
+          "targetClasses": 9500,
+          "definedClasses": 2099,
+          "targetPayloadBytes": 3603,
+          "schedule": "sine",
+          "storage": "arraylist"
+        }
+      }
+    },
+    {
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.NativeLeak15",
+      "scenario_id": "ABSTH_REV_NATIVE_LEAK_15",
+      "domain": "native",
+      "label": "leak",
+      "exit": 0,
+      "duration_sec": 298.96,
+      "heap_peak_observed_mib": 304.94,
+      "t_peak_sec": 246.4,
+      "g1_new_count": 4,
+      "gc_names": {
+        "G1New": 4
+      },
+      "eden_garbage_peak_mib": 302.06,
+      "live_after_gc_max_mib": 5.06,
+      "heap_retention_target_mib": 2.0,
+      "heap_retention_at_300s_mib": null,
+      "remaining_retention_mib": 0.0,
+      "projected_1800s_peak_empirical_mib": 304.94,
+      "projected_1800s_peak_conservative_bound_mib": 319.2,
+      "g1_young_cap_mib": 307.2,
+      "safety_threshold_mib": 471.04,
+      "target_peak_mib": 400.0,
+      "margin_bound_to_400_mib": 80.8,
+      "margin_bound_to_safety_mib": 151.84,
+      "targets": {
+        "heap": null,
+        "meta": null,
+        "native": {
+          "totalMiB": 80.0,
+          "chunkBytes": 2097152
+        }
+      },
+      "mechanisms_last": {
+        "NativeLeakMech": {
+          "variant": 15,
+          "targetMiB": 80,
+          "directMiB": 0,
+          "mappedMiB": 0,
+          "totalMiB": 0,
+          "chunks": 0,
+          "driver": "request",
+          "schedule": "linear"
+        }
+      }
+    },
+    {
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.NativeLeak06",
+      "scenario_id": "ABSTH_REV_NATIVE_LEAK_06",
+      "domain": "native",
+      "label": "leak",
+      "exit": 0,
+      "duration_sec": 298.96,
+      "heap_peak_observed_mib": 302.83,
+      "t_peak_sec": 269.7,
+      "g1_new_count": 4,
+      "gc_names": {
+        "G1New": 4
+      },
+      "eden_garbage_peak_mib": 301.72,
+      "live_after_gc_max_mib": 5.11,
+      "heap_retention_target_mib": 2.0,
+      "heap_retention_at_300s_mib": null,
+      "remaining_retention_mib": 0.0,
+      "projected_1800s_peak_empirical_mib": 302.83,
+      "projected_1800s_peak_conservative_bound_mib": 319.2,
+      "g1_young_cap_mib": 307.2,
+      "safety_threshold_mib": 471.04,
+      "target_peak_mib": 400.0,
+      "margin_bound_to_400_mib": 80.8,
+      "margin_bound_to_safety_mib": 151.84,
+      "targets": {
+        "heap": null,
+        "meta": null,
+        "native": {
+          "totalMiB": 39.0,
+          "chunkBytes": 524288
+        }
+      },
+      "mechanisms_last": {
+        "NativeLeakMech": {
+          "variant": 6,
+          "targetMiB": 39,
+          "directMiB": 3.5,
+          "mappedMiB": 3,
+          "totalMiB": 6.5,
+          "chunks": 13,
+          "driver": "request",
+          "schedule": "linear"
+        }
+      }
+    }
+  ]
+}

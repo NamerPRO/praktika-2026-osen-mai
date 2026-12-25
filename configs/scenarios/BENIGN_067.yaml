@@ -1,0 +1,24 @@
+scenario_id: BENIGN_067
+scenario_type: benign
+scenario_class: benign_streaming
+entrypoint: apps.benign.Benign067
+leak_types:
+  []
+description: "Валидация размера входа"
+expected_behavior: "большие входы отклоняются"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: constant
+expected_detection_characteristics: "стабильно"
+retention_mechanism: "слишком большой вход отклоняется до обработки"
+classification_rationale: "объём памяти ограничен валидацией"
+combination: "single:InputValidated"
+parameters:
+  maxInputKiB: 256
+load:
+  base_rps: 60.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - InputValidated
+seed: 2139

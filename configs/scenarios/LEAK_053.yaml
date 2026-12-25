@@ -1,0 +1,27 @@
+scenario_id: LEAK_053
+scenario_type: leak
+scenario_class: native_fragmentation
+entrypoint: apps.leak.Leak053
+leak_types:
+  - Native Fragmentation
+description: "Native Fragmentation: чередующиеся выделения/освобождения разных размеров"
+expected_behavior: "живые данные ~50% RSS, остальное — дырки; heap стабилен"
+expected_memory_domain:
+  - native
+expected_growth_pattern: constant
+expected_detection_characteristics: "container: RSS выше ожидаемого при стабильном heap"
+retention_mechanism: "чередующиеся выделения/освобождения буферов разных размеров"
+classification_rationale: "освобождённые блоки дробят память на дырки; RSS не падает"
+combination: "single:NativeFragmentation"
+parameters:
+  liveLimit: 2000
+  maxKiB: 4096
+  minKiB: 16
+  opsPerStep: 40
+load:
+  base_rps: 60.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - NativeFragmentation
+seed: 901

@@ -1,0 +1,27 @@
+{
+  "model_id": "PrecogTrainedFPR5__heap_pct__scaled_2520",
+  "view": "heap_pct",
+  "config_name": "scaled_2520",
+  "fit_set": "old153_calibrated",
+  "mode": "calibrated_old153",
+  "threshold_score": 42.65721115049658,
+  "train_diag": {
+    "f1": 0.6166666666666667,
+    "fpr": 0.17647058823529413,
+    "tpr": 0.5441176470588235,
+    "threshold": 8.081305356850708
+  },
+  "train_scores_auc": 0.6870242214532871,
+  "config": {
+    "resample_s": 2.0,
+    "smooth_s": 15.0,
+    "min_trend_s": 120.0,
+    "critical_s": 2520.0,
+    "r2_min": 0.75,
+    "min_value": 0.0,
+    "min_sep_s": 60.0,
+    "cpd_z": 3.0,
+    "limit": 100.0
+  },
+  "threshold_old153": 42.65721115049658
+}

@@ -1,0 +1,30 @@
+scenario_id: LEAK_100
+scenario_type: leak
+scenario_class: offheap_accumulation
+entrypoint: apps.leak.Leak100
+leak_types:
+  - Direct ByteBuffer
+  - Native Fragmentation
+description: "Комбинация: удержание прямых буферов + фрагментация нативной памяти"
+expected_behavior: "off-heap растёт и фрагментируется, heap стабилен"
+expected_memory_domain:
+  - offheap
+  - native
+expected_growth_pattern: linear
+expected_detection_characteristics: "H_native: residual growth + фрагментация"
+retention_mechanism: "прямой буфер удерживается ссылкой, Cleaner не срабатывает + чередующиеся выделения/освобождения буферов разных размеров"
+classification_rationale: "память вне кучи ограничена MaxDirectMemorySize и не видна GC | освобождённые блоки дробят память на дырки; RSS не падает"
+combination: "DirectByteBufferLeak, NativeFragmentation"
+parameters:
+  bufferMiB: 4
+  maxKiB: 4096
+  minKiB: 16
+  opsPerStep: 40
+load:
+  base_rps: 50.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - DirectByteBufferLeak
+  - NativeFragmentation
+seed: 1700

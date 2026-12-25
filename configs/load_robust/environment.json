@@ -1,0 +1,33 @@
+{
+  "captured_local": "2026-12-23T13:59:33",
+  "os": "Windows-11-10.0.26300-SP0",
+  "python": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]",
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit_learn": "1.10.0",
+    "scipy": "1.18.1",
+    "catboost": "1.2.10",
+    "joblib": "1.6.0"
+  },
+  "model_hashes": {
+    "LOADPROOF_V3__catboost": {
+      "model_kind": "catboost",
+      "candidate_path": "models/loadproof_v3_20261223/LOADPROOF_V3__catboost.cbm",
+      "sha256": "523706e583252cdd02db3ca6c7469be803fbfdd58d5aa662cd51ede85e7e0720",
+      "size_bytes": 61920,
+      "threshold": 0.5,
+      "n_features": 336,
+      "n_train": 200
+    },
+    "LOADPROOF_V3__random_forest": {
+      "model_kind": "random_forest",
+      "candidate_path": "models/loadproof_v3_20261223/LOADPROOF_V3__random_forest.joblib",
+      "sha256": "3e223d85be8ad3ca4a30d165e894527e1f53714c22dee698b5dcc514d33c1289",
+      "size_bytes": 3147659,
+      "threshold": 0.5,
+      "n_features": 336,
+      "n_train": 200
+    }
+  }
+}

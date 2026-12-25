@@ -1,0 +1,98 @@
+{
+  "corpus": "absth_reverse_f6_stress_20261222",
+  "n_scenarios": 90,
+  "n_leak": 45,
+  "n_benign": 45,
+  "threshold": 0.5,
+  "n_boot": 2000,
+  "ci_seed": 2026,
+  "ci_method": "stratified sample-level bootstrap (2000, seed 2026)",
+  "models_evaluated": 26,
+  "univariate_checks": {
+    "F6_by_type": {
+      "benign": {
+        "n": 45,
+        "min": 0.002005628418400508,
+        "median": 0.0022353004459962026,
+        "max": 0.0025251292444602126
+      },
+      "leak": {
+        "n": 45,
+        "min": 0.005254678352069712,
+        "median": 0.005808900347566034,
+        "max": 0.0063810578220992896
+      }
+    },
+    "F6_by_group": {
+      "heap_benign": {
+        "n": 15,
+        "min": 0.0020058811927732784,
+        "median": 0.0022397146450399232,
+        "max": 0.0025251292444602126
+      },
+      "heap_leak": {
+        "n": 15,
+        "min": 0.005279802740201467,
+        "median": 0.005837509810740255,
+        "max": 0.0063810578220992896
+      },
+      "metaspace_benign": {
+        "n": 15,
+        "min": 0.002007720111216257,
+        "median": 0.0022353004459962026,
+        "max": 0.0025237451741726828
+      },
+      "metaspace_leak": {
+        "n": 15,
+        "min": 0.005260528959345936,
+        "median": 0.005808900347566034,
+        "max": 0.006349996830329067
+      },
+      "native_benign": {
+        "n": 15,
+        "min": 0.002005628418400508,
+        "median": 0.0022351395942000122,
+        "max": 0.002523397660438494
+      },
+      "native_leak": {
+        "n": 15,
+        "min": 0.005254678352069712,
+        "median": 0.005792090933868552,
+        "max": 0.0063299357001318085
+      }
+    },
+    "F6_all_leak_above_all_benign": true,
+    "F6_auc_leak_vs_benign": 1.0,
+    "f6_alloc_rate_over_xmx_per_s": {
+      "auc_leak_vs_benign": 1.0,
+      "benign_median": 0.0022353004459962026,
+      "leak_median": 0.005808900347566034
+    },
+    "ygc_d_1": {
+      "auc_leak_vs_benign": 0.004938271604938274,
+      "benign_median": 0.3047853174589103,
+      "leak_median": 0.12715661993730193
+    },
+    "f1_oldgen_occupancy_last": {
+      "auc_leak_vs_benign": 1.0,
+      "benign_median": 0.0021761655807495117,
+      "leak_median": 0.013840392231941223
+    },
+    "f3_positive_oldgen_delta_over_window_share_xmx": {
+      "auc_leak_vs_benign": 1.0,
+      "benign_median": 0.0,
+      "leak_median": 0.011664226651191711
+    },
+    "f5_object_age_p95_log1p": {
+      "auc_leak_vs_benign": 0.5948148148148148,
+      "benign_median": 6.447305138301648,
+      "leak_median": 6.577703711987294
+    },
+    "ygc_h_window_end_frac": {
+      "auc_leak_vs_benign": 0.6745679012345679,
+      "benign_median": 0.011850148439407349,
+      "leak_median": 0.014094635844230652
+    }
+  },
+  "elapsed_sec": 1009406.2
+}

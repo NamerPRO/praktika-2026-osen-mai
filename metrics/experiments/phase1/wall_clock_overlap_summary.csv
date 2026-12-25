@@ -1,0 +1,2 @@
+n_runs,n_running_windows_definition,n_overlapping_wall_clock_interval_pairs,n_same_batch_overlapping_pairs,max_concurrent_recordings,n_unique_pids,note
+160,one 1800 s recording per independent run (160 recording intervals),915,915,13,160,"Parallel execution of different independent JVM runs; one window per run, no shared data points."

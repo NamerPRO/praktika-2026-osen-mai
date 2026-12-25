@@ -1,0 +1,20 @@
+{
+  "protocol_grouping": "family",
+  "model": "catboost",
+  "experiments": [
+    "E1_C2",
+    "E2_C2_G1",
+    "E3_C2_G2",
+    "E4_C2_G1_G2",
+    "E5_C2_G1_G2_G3_Q",
+    "E6_D_G1_G2_G3",
+    "E5_F_C2_G1_G2_G3_Q_F",
+    "E6_F_D_G1_G2_G3_F"
+  ],
+  "protocol_info": {
+    "protocol": "family",
+    "groups": "group_key_family",
+    "n_groups": 40
+  },
+  "runtime_s": 200.29240390006453
+}

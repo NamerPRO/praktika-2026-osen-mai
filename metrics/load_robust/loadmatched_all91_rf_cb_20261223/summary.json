@@ -1,0 +1,43 @@
+{
+  "experiment": "loadmatched_all91_rf_cb",
+  "train": {
+    "corpus": "col_absth_loadmatched_20261222_w01-w07 all 91 valid",
+    "n": 91,
+    "leak": 47,
+    "benign": 44,
+    "manifest_split_counts_in_training": {
+      "train": 66,
+      "test": 25
+    },
+    "exception_note": "25 manifest test scenarios were included in training by explicit user authorization"
+  },
+  "tests": {
+    "reverse90": 90,
+    "old228": 228
+  },
+  "bases": {
+    "ALL": 924,
+    "NO_LOAD_GC": 708,
+    "RETENTION_STRICT": 429,
+    "RETENTION_STRICT_LIF": 432
+  },
+  "models": [
+    "catboost",
+    "random_forest"
+  ],
+  "threshold": 0.5,
+  "n_models": 8,
+  "elapsed_sec": 21.3,
+  "best_reverse90_F1": {
+    "model_id": "LM91__ALL__catboost",
+    "F1": 0.9069767441860465,
+    "ROC_AUC": 0.974320987654321,
+    "PR_AUC": 0.9772767367778439
+  },
+  "best_old228_F1": {
+    "model_id": "LM91__NO_LOAD_GC__catboost",
+    "F1": 0.4892086330935252,
+    "ROC_AUC": 0.7938723006158883,
+    "PR_AUC": 0.7655878046242136
+  }
+}

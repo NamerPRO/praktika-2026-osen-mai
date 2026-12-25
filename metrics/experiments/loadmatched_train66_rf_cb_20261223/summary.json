@@ -1,0 +1,48 @@
+{
+  "experiment": "loadmatched_train66_rf_cb_reverse90",
+  "train": {
+    "corpus": "col_absth_loadmatched_20261222_w01-w07 train split only",
+    "n": 66,
+    "leak": 34,
+    "benign": 32,
+    "frozen_test25_used": false
+  },
+  "test": {
+    "corpus": "absth_reverse_f6_stress_20261222",
+    "n": 90,
+    "leak": 45,
+    "benign": 45,
+    "domain_counts": {
+      "heap": 30,
+      "metaspace": 30,
+      "native": 30
+    }
+  },
+  "bases": {
+    "ALL": 924,
+    "NO_LOAD_GC": 708,
+    "RETENTION_STRICT": 429,
+    "RETENTION_STRICT_LIF": 432
+  },
+  "models": [
+    "catboost",
+    "random_forest"
+  ],
+  "threshold": 0.5,
+  "n_models": 8,
+  "elapsed_sec": 36.3,
+  "best_F1": {
+    "model_id": "LM66__ALL__random_forest",
+    "F1": 0.9655172413793104,
+    "ROC_AUC": 1.0,
+    "PR_AUC": 1.0
+  },
+  "best_ROC_AUC": {
+    "model_id": "LM66__ALL__random_forest",
+    "ROC_AUC": 1.0
+  },
+  "best_PR_AUC": {
+    "model_id": "LM66__ALL__random_forest",
+    "PR_AUC": 1.0
+  }
+}

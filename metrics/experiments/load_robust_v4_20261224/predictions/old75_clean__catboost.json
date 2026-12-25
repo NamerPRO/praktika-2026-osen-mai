@@ -1,0 +1,1352 @@
+[
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "BENIGN_001",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.009664673773448517,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 335,
+        "nan_fraction": 0.002976,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": [
+          "f5_object_age_median_log1p"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "BENIGN_002",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.005641072369497636,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 335,
+        "nan_fraction": 0.002976,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": [
+          "f5_object_age_median_log1p"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "BENIGN_003",
+    "content": {
+      "code": "INSUFFICIENT_DATA",
+      "reason": "Недостаточно данных: отсутствуют критические признаки native_b_heap, lif_live_yield_late_per_alloc."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "model_probability": 0.004546313548621088,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "BENIGN_004",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.011166533391807568,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 335,
+        "nan_fraction": 0.002976,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": [
+          "lif_live_yield_persistence"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "BENIGN_005",
+    "content": {
+      "code": "INSUFFICIENT_DATA",
+      "reason": "Недостаточно данных: отсутствуют критические признаки native_b_heap, lif_live_yield_late_per_alloc."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "model_probability": 0.004748438721718422,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "BENIGN_017",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.021590757229012433,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 335,
+        "nan_fraction": 0.002976,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": [
+          "lif_live_yield_persistence"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "BENIGN_018",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.0016539130413113089,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 336,
+        "nan_fraction": 0.0,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": []
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "BENIGN_019",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.0015346448550076224,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 335,
+        "nan_fraction": 0.002976,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": [
+          "lif_live_yield_persistence"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "BENIGN_020",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.0012711391483122077,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 335,
+        "nan_fraction": 0.002976,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": [
+          "native_b_heap"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "BENIGN_021",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.002971474204449855,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 336,
+        "nan_fraction": 0.0,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": []
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "BENIGN_022",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.0014068123298163929,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 336,
+        "nan_fraction": 0.0,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": []
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "BENIGN_037",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.008087264635551442,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 335,
+        "nan_fraction": 0.002976,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": [
+          "f5_object_age_median_log1p"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "BENIGN_038",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.009122185870745425,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 335,
+        "nan_fraction": 0.002976,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": [
+          "f5_object_age_median_log1p"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "BENIGN_063",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.0050100411544736325,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 336,
+        "nan_fraction": 0.0,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": []
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "BENIGN_064",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.017680277018274654,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 336,
+        "nan_fraction": 0.0,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": []
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "BENIGN_067",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.006341461291553847,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 336,
+        "nan_fraction": 0.0,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": []
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "BENIGN_068",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.005968100482034629,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 336,
+        "nan_fraction": 0.0,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": []
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "BENIGN_069",
+    "content": {
+      "code": "INSUFFICIENT_DATA",
+      "reason": "Недостаточно данных: отсутствуют критические признаки native_b_heap, lif_live_yield_late_per_alloc."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "model_probability": 0.004665202393060534,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "BENIGN_070",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.006530276302969538,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 336,
+        "nan_fraction": 0.0,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": []
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "BENIGN_071",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.005319836296498356,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 335,
+        "nan_fraction": 0.002976,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": [
+          "f5_object_age_median_log1p"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "BENIGN_072",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.013223102450436631,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 336,
+        "nan_fraction": 0.0,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": []
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "BENIGN_074",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.03134484495000252,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 336,
+        "nan_fraction": 0.0,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": []
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "BENIGN_086",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.09121456364264395,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 336,
+        "nan_fraction": 0.0,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": []
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "BENIGN_088",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.004969447292254622,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 336,
+        "nan_fraction": 0.0,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": []
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "BENIGN_090",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.06187190456818639,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 336,
+        "nan_fraction": 0.0,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": []
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "LEAK_023",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.019444065998749822,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 336,
+        "nan_fraction": 0.0,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": []
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "LEAK_024",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.018402158898845864,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 336,
+        "nan_fraction": 0.0,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": []
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "LEAK_032",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.012489544453944509,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 334,
+        "nan_fraction": 0.005952,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_persistence"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "LEAK_033",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.007512582048518968,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 334,
+        "nan_fraction": 0.005952,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_persistence"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "LEAK_034",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.3077368046066371,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 336,
+        "nan_fraction": 0.0,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": []
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "LEAK_035",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.01642342697818859,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 334,
+        "nan_fraction": 0.005952,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_persistence"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "LEAK_036",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.029351590700984132,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 334,
+        "nan_fraction": 0.005952,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_persistence"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "LEAK_037",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.26470813771776475,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 336,
+        "nan_fraction": 0.0,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": []
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "LEAK_038",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.007992348904441029,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 334,
+        "nan_fraction": 0.005952,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_persistence"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "LEAK_039",
+    "content": {
+      "code": "INSUFFICIENT_DATA",
+      "reason": "Недостаточно данных: отсутствуют критические признаки native_b_heap, lif_live_yield_late_per_alloc."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "model_probability": 0.004426207338202737,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "LEAK_040",
+    "content": {
+      "verdict": "leak",
+      "probability": 0.9880650756156615,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 336,
+        "nan_fraction": 0.0,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": []
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "LEAK_041",
+    "content": {
+      "verdict": "leak",
+      "probability": 0.9892742689598503,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 336,
+        "nan_fraction": 0.0,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": []
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "LEAK_061",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.008248182784570344,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 334,
+        "nan_fraction": 0.005952,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_persistence"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "LEAK_062",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.007862812667204929,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 334,
+        "nan_fraction": 0.005952,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_persistence"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "LEAK_067",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.01276353929744674,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 334,
+        "nan_fraction": 0.005952,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_persistence"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "LEAK_068",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.011520267750004396,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 334,
+        "nan_fraction": 0.005952,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_persistence"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "LEAK_075",
+    "content": {
+      "code": "INSUFFICIENT_DATA",
+      "reason": "Недостаточно данных: отсутствуют критические признаки native_b_heap, lif_live_yield_late_per_alloc."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "model_probability": 0.0063469097653576214,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "LEAK_076",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.003660737547185761,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 334,
+        "nan_fraction": 0.005952,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_persistence"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "LEAK_081",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.011903135108211768,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 336,
+        "nan_fraction": 0.0,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": []
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "LEAK_082",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.016093342922052525,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 335,
+        "nan_fraction": 0.002976,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": [
+          "lif_live_yield_persistence"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "LEAK_083",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.035434549427359956,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 336,
+        "nan_fraction": 0.0,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": []
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "LEAK_084",
+    "content": {
+      "code": "INSUFFICIENT_DATA",
+      "reason": "Недостаточно данных: отсутствуют критические признаки native_b_heap, lif_live_yield_late_per_alloc."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "model_probability": 0.004743585821466345,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "LEAK_092",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.30574756237969947,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 336,
+        "nan_fraction": 0.0,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": []
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "LEAK_098",
+    "content": {
+      "code": "INSUFFICIENT_DATA",
+      "reason": "Недостаточно данных: отсутствуют критические признаки native_b_heap, lif_live_yield_late_per_alloc."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "model_probability": 0.020914590181849452,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "MS_BENIGN_02",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.011505307383028853,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 335,
+        "nan_fraction": 0.002976,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": [
+          "f5_object_age_median_log1p"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "MS_LEAK_01",
+    "content": {
+      "verdict": "leak",
+      "probability": 0.9969562007557224,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 336,
+        "nan_fraction": 0.0,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": []
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "MS_LEAK_02",
+    "content": {
+      "verdict": "leak",
+      "probability": 0.9986228356648547,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 336,
+        "nan_fraction": 0.0,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": []
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "MS_LEAK_06",
+    "content": {
+      "verdict": "leak",
+      "probability": 0.996066154982529,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 336,
+        "nan_fraction": 0.0,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": []
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "NATIVE_BENIGN_02",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.013532671450227591,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 335,
+        "nan_fraction": 0.002976,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": [
+          "f5_object_age_median_log1p"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "NATIVE_LEAK_03",
+    "content": {
+      "verdict": "leak",
+      "probability": 0.9064491977694042,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 336,
+        "nan_fraction": 0.0,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": []
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "NATIVE_LEAK_06",
+    "content": {
+      "verdict": "leak",
+      "probability": 0.8942341019268297,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 335,
+        "nan_fraction": 0.002976,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": [
+          "f5_object_age_median_log1p"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "NT_BENIGN_CHURN",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.005872953879984471,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 336,
+        "nan_fraction": 0.0,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": []
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "NT_BENIGN_LOAD",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.002474787796569222,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 334,
+        "nan_fraction": 0.005952,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_persistence"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "predict",
+    "sample_id": "NT_LEAK_ACCEL",
+    "content": {
+      "verdict": "benign",
+      "probability": 0.008332860344586825,
+      "threshold": 0.5
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__catboost",
+      "input_health": {
+        "finite_features": 334,
+        "nan_fraction": 0.005952,
+        "batch_size": 59,
+        "constant_feature_count": 27,
+        "batch_constant_feature_fraction": 0.080357,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_persistence"
+        ]
+      }
+    }
+  }
+]

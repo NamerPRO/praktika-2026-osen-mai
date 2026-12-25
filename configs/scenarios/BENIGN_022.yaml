@@ -1,0 +1,25 @@
+scenario_id: BENIGN_022
+scenario_type: benign
+scenario_class: benign_spike_release
+entrypoint: apps.benign.Benign022
+leak_types:
+  []
+description: "Частые небольшие пики"
+expected_behavior: "частые колебания с освобождением"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: spike_release
+expected_detection_characteristics: "G1: колебания без тренда"
+retention_mechanism: "временный большой пик с последующим освобождением"
+classification_rationale: "heap возвращается к базовому уровню"
+combination: "single:TempSpikeThenRelease"
+parameters:
+  cooldownSec: 10
+  spikeMiB: 32
+load:
+  base_rps: 50.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - TempSpikeThenRelease
+seed: 1374

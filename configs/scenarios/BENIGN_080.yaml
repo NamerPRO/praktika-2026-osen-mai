@@ -1,0 +1,27 @@
+scenario_id: BENIGN_080
+scenario_type: benign
+scenario_class: benign_streaming
+entrypoint: apps.benign.Benign080
+leak_types:
+  []
+description: "Комбинация: батчи + очищаемый ThreadLocal"
+expected_behavior: "память ограничена размером пакета и очищается"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: fill_then_flat
+expected_detection_characteristics: "стабильно"
+retention_mechanism: "пакетная обработка с периодической очисткой + ThreadLocal очищается через remove() в finally"
+classification_rationale: "объём ограничен размером пакета | контекст не остаётся на потоке"
+combination: "BatchProcessingClear, ThreadLocalRemoved"
+parameters:
+  batchSize: 32000
+  itemKiB: 2
+  contextKiB: 64
+load:
+  base_rps: 60.0
+  base_concurrency: 8.0
+profile: constant
+mechanisms:
+  - BatchProcessingClear
+  - ThreadLocalRemoved
+seed: 2360

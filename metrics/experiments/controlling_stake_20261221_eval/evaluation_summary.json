@@ -1,0 +1,11 @@
+{
+  "batch": "col_controlling_stake_20261221",
+  "n_scenarios": 50,
+  "n_leak": 25,
+  "n_benign": 25,
+  "threshold": 0.5,
+  "n_boot": 2000,
+  "ci_seed": 2026,
+  "models_evaluated": 26,
+  "note": "controlling_stake used only for this post-hoc evaluation; no model training/tuning/threshold selection performed."
+}

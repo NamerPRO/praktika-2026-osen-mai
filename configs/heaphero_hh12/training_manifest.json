@@ -1,0 +1,75 @@
+{
+  "release": "CANDIDATE_FINAL_MODEL_3",
+  "author": "Авдиянц Петр Станиславович, группа М8О-206СВ-25",
+  "date": "2026-12-25",
+  "feature_set": "HH12",
+  "n_features": 12,
+  "feature_columns_file": "config/feature_columns.json",
+  "training": {
+    "corpora": [
+      {
+        "name": "loadmatched150",
+        "source": "a_bullet_load_matched_train_20261222",
+        "n": 150,
+        "leak": 75,
+        "benign": 75,
+        "domains": "heap 50, metaspace 50, native 50",
+        "waves": "col_absth_loadmatched_20261222_w01..w12"
+      },
+      {
+        "name": "extended150",
+        "source": "a_bullet_load_matched_extended_20261223",
+        "n": 150,
+        "leak": 75,
+        "non_leak": 75,
+        "groups": "10 groups x 15 scenarios, including 60 threads scenarios and thread telemetry",
+        "waves": "col_absth_ext_20261223_w01..w12"
+      }
+    ],
+    "combined_n": 300,
+    "combined_leak": 150,
+    "combined_benign": 150,
+    "files": [
+      "data/training/features_loadmatched150.csv",
+      "data/training/service_fields_loadmatched150.csv",
+      "data/training/features_extended150.csv",
+      "data/training/service_fields_extended150.csv",
+      "data/training/features_train300.csv",
+      "data/training/service_fields_train300.csv"
+    ]
+  },
+  "validation": {
+    "type": "5-fold stratified OOF on train300 only",
+    "folds": 5,
+    "shuffle": true,
+    "random_state": 2026,
+    "threshold": 0.5,
+    "threshold_tuned_on_external": false
+  },
+  "external_tests": {
+    "old228_all": 228,
+    "old75": 75,
+    "old75_clean": 59,
+    "old153_all": 153,
+    "old153_clean": 109,
+    "reverse90": 90,
+    "ABSTH90": 90,
+    "ABSTH30": 30,
+    "controlling_stake_new": 50,
+    "controlling_stake_legacy": 50
+  },
+  "models": [
+    "HEAPHERO_LOGREG__HH12",
+    "HEAPHERO_LOGREG_XGBOOST_50_50__HH12",
+    "HEAPHERO_LOGREG_RANDOM_FOREST_50_50__HH12",
+    "HEAPHERO_LOGREG_CATBOOST_50_50__HH12"
+  ],
+  "blend_rule": "probability = 0.5 * p_logreg + 0.5 * p_tree, decision threshold 0.5",
+  "forbidden_inputs": [
+    "load descriptors (rps, conc, queue)",
+    "stateStats/mechanism fields",
+    "scenario metadata and ids as features",
+    "test labels"
+  ],
+  "disjointness": "external test sample_id sets are disjoint from train300; checked in training script"
+}

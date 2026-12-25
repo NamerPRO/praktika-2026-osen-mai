@@ -1,0 +1,91 @@
+{
+  "corpus": "a_bullet_load_matched_extended_20261223",
+  "n_expected": 150,
+  "n_found": 150,
+  "n_invalid": 0,
+  "invalid": [],
+  "schemaVersion_counts": {
+    "2": 150
+  },
+  "globalStatus_counts": {
+    "OK": 150
+  },
+  "g1_status_counts": {
+    "DEGRADED": 148,
+    "INSUFFICIENT": 2
+  },
+  "label_counts": {
+    "benign": 75,
+    "leak": 75
+  },
+  "scenario_type_counts": {
+    "leak": 75,
+    "benign": 45,
+    "resource_exhaustion": 15,
+    "non_leak_transient": 9,
+    "non_leak_bounded": 6
+  },
+  "group_counts": {
+    "combined_benign": 15,
+    "cross_domain_leak": 15,
+    "heap_transient_bounded_negative": 15,
+    "legacy_heap_leak_extra": 15,
+    "offheap_benign": 15,
+    "offheap_leak": 15,
+    "threads_benign": 15,
+    "threads_resource_exhaustion": 15,
+    "threads_heap_leak": 15,
+    "threads_leak": 15
+  },
+  "domain_counts": {
+    "threads": 45,
+    "heap": 30,
+    "heap;threads": 21,
+    "offheap": 21,
+    "threads;native": 9,
+    "offheap;native": 9,
+    "offheap;heap": 6,
+    "native;heap": 3,
+    "metaspace;threads": 3,
+    "native;offheap;heap": 3
+  },
+  "load_band_counts": {
+    "low": 50,
+    "medium": 50,
+    "high": 50
+  },
+  "request_errors_nonzero": 0,
+  "oom_count": 0,
+  "safety_stop_count": 0,
+  "threads_samples_min_max": [
+    1778,
+    1800
+  ],
+  "threadSupport_all_true_count": 150,
+  "feature_nan_fraction": 0.001388888888888889,
+  "rows_with_any_nan": 55,
+  "nan_features": {
+    "f5_object_age_median_log1p": 52,
+    "native_b_heap": 3,
+    "lif_live_yield_late_per_alloc": 3,
+    "lif_live_yield_persistence": 3,
+    "lif_late_slope": 3,
+    "lif_late_live_start_mib": 3,
+    "lif_late_live_end_mib": 3
+  },
+  "batch_ok_counts_from_summaries": {
+    "col_absth_ext_20261223_w01": 13,
+    "col_absth_ext_20261223_w02": 12,
+    "col_absth_ext_20261223_w03": 13,
+    "col_absth_ext_20261223_w04": 12,
+    "col_absth_ext_20261223_w05": 13,
+    "col_absth_ext_20261223_w06": 13,
+    "col_absth_ext_20261223_w07": 13,
+    "col_absth_ext_20261223_w08": 13,
+    "col_absth_ext_20261223_w09": 13,
+    "col_absth_ext_20261223_w10": 13,
+    "col_absth_ext_20261223_w11": 13,
+    "col_absth_ext_20261223_w12": 7
+  },
+  "elapsed_sec": 36.9
+}

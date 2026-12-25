@@ -1,0 +1,27 @@
+scenario_id: BENIGN_086
+scenario_type: benign
+scenario_class: benign_bounded_cache
+entrypoint: apps.benign.Benign086
+leak_types:
+  []
+description: "Комбинация: TTL-кэш + ограниченные метрики"
+expected_behavior: "ограниченные структуры"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: constant
+expected_detection_characteristics: "стабильно"
+retention_mechanism: "кэш с истечением записей по TTL + метрики с ограниченным набором значений тегов"
+classification_rationale: "записи удаляются, объём ограничен | кардинальность ограничена"
+combination: "BoundedTtlCache, MetricsBoundedTags"
+parameters:
+  keySpace: 40000
+  ttlSec: 30
+  valueKiB: 16
+load:
+  base_rps: 70.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - BoundedTtlCache
+  - MetricsBoundedTags
+seed: 2462

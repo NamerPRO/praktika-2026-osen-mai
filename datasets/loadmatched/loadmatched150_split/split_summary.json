@@ -1,0 +1,231 @@
+{
+  "corpus": "a_bullet_load_matched_train_20261222",
+  "manifest_path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\a_bullet_load_matched_train_20261222\\manifest.json",
+  "selection_seed": 20261222,
+  "selection_uses_only_manifest_metadata": true,
+  "n_total": 150,
+  "n_test": 45,
+  "n_train": 105,
+  "test_by_domain": {
+    "heap": 15,
+    "metaspace": 15,
+    "native": 15
+  },
+  "test_by_label": {
+    "benign": 23,
+    "leak": 22
+  },
+  "test_by_domain_label": {
+    "heap_benign": 8,
+    "heap_leak": 7,
+    "metaspace_benign": 7,
+    "metaspace_leak": 8,
+    "native_benign": 8,
+    "native_leak": 7
+  },
+  "test_by_band": {
+    "high": 18,
+    "medium": 15,
+    "low": 12
+  },
+  "test_by_domain_label_band": {
+    "heap_benign": {
+      "medium": 3,
+      "high": 3,
+      "low": 2
+    },
+    "heap_leak": {
+      "high": 3,
+      "low": 2,
+      "medium": 2
+    },
+    "metaspace_benign": {
+      "high": 3,
+      "low": 2,
+      "medium": 2
+    },
+    "metaspace_leak": {
+      "high": 3,
+      "medium": 3,
+      "low": 2
+    },
+    "native_benign": {
+      "medium": 3,
+      "high": 3,
+      "low": 2
+    },
+    "native_leak": {
+      "high": 3,
+      "medium": 2,
+      "low": 2
+    }
+  },
+  "train_by_label": {
+    "leak": 53,
+    "benign": 52
+  },
+  "train_by_domain_label": {
+    "heap_benign": 17,
+    "heap_leak": 18,
+    "metaspace_benign": 18,
+    "metaspace_leak": 17,
+    "native_benign": 17,
+    "native_leak": 18
+  },
+  "selection_detail": {
+    "heap_benign_low": {
+      "available": 8,
+      "selected": 2,
+      "test_ids": [
+        "ABSTH_TRAIN_HEAP_BENIGN_06",
+        "ABSTH_TRAIN_HEAP_BENIGN_07"
+      ]
+    },
+    "heap_benign_medium": {
+      "available": 8,
+      "selected": 3,
+      "test_ids": [
+        "ABSTH_TRAIN_HEAP_BENIGN_10",
+        "ABSTH_TRAIN_HEAP_BENIGN_13",
+        "ABSTH_TRAIN_HEAP_BENIGN_16"
+      ]
+    },
+    "heap_benign_high": {
+      "available": 9,
+      "selected": 3,
+      "test_ids": [
+        "ABSTH_TRAIN_HEAP_BENIGN_17",
+        "ABSTH_TRAIN_HEAP_BENIGN_22",
+        "ABSTH_TRAIN_HEAP_BENIGN_23"
+      ]
+    },
+    "heap_leak_low": {
+      "available": 8,
+      "selected": 2,
+      "test_ids": [
+        "ABSTH_TRAIN_HEAP_LEAK_03",
+        "ABSTH_TRAIN_HEAP_LEAK_04"
+      ]
+    },
+    "heap_leak_medium": {
+      "available": 8,
+      "selected": 2,
+      "test_ids": [
+        "ABSTH_TRAIN_HEAP_LEAK_09",
+        "ABSTH_TRAIN_HEAP_LEAK_13"
+      ]
+    },
+    "heap_leak_high": {
+      "available": 9,
+      "selected": 3,
+      "test_ids": [
+        "ABSTH_TRAIN_HEAP_LEAK_20",
+        "ABSTH_TRAIN_HEAP_LEAK_22",
+        "ABSTH_TRAIN_HEAP_LEAK_24"
+      ]
+    },
+    "metaspace_benign_low": {
+      "available": 8,
+      "selected": 2,
+      "test_ids": [
+        "ABSTH_TRAIN_METASPACE_BENIGN_05",
+        "ABSTH_TRAIN_METASPACE_BENIGN_06"
+      ]
+    },
+    "metaspace_benign_medium": {
+      "available": 8,
+      "selected": 2,
+      "test_ids": [
+        "ABSTH_TRAIN_METASPACE_BENIGN_12",
+        "ABSTH_TRAIN_METASPACE_BENIGN_14"
+      ]
+    },
+    "metaspace_benign_high": {
+      "available": 9,
+      "selected": 3,
+      "test_ids": [
+        "ABSTH_TRAIN_METASPACE_BENIGN_18",
+        "ABSTH_TRAIN_METASPACE_BENIGN_19",
+        "ABSTH_TRAIN_METASPACE_BENIGN_22"
+      ]
+    },
+    "metaspace_leak_low": {
+      "available": 8,
+      "selected": 2,
+      "test_ids": [
+        "ABSTH_TRAIN_METASPACE_LEAK_02",
+        "ABSTH_TRAIN_METASPACE_LEAK_06"
+      ]
+    },
+    "metaspace_leak_medium": {
+      "available": 8,
+      "selected": 3,
+      "test_ids": [
+        "ABSTH_TRAIN_METASPACE_LEAK_09",
+        "ABSTH_TRAIN_METASPACE_LEAK_10",
+        "ABSTH_TRAIN_METASPACE_LEAK_16"
+      ]
+    },
+    "metaspace_leak_high": {
+      "available": 9,
+      "selected": 3,
+      "test_ids": [
+        "ABSTH_TRAIN_METASPACE_LEAK_18",
+        "ABSTH_TRAIN_METASPACE_LEAK_20",
+        "ABSTH_TRAIN_METASPACE_LEAK_22"
+      ]
+    },
+    "native_benign_low": {
+      "available": 8,
+      "selected": 2,
+      "test_ids": [
+        "ABSTH_TRAIN_NATIVE_BENIGN_02",
+        "ABSTH_TRAIN_NATIVE_BENIGN_06"
+      ]
+    },
+    "native_benign_medium": {
+      "available": 8,
+      "selected": 3,
+      "test_ids": [
+        "ABSTH_TRAIN_NATIVE_BENIGN_09",
+        "ABSTH_TRAIN_NATIVE_BENIGN_12",
+        "ABSTH_TRAIN_NATIVE_BENIGN_15"
+      ]
+    },
+    "native_benign_high": {
+      "available": 9,
+      "selected": 3,
+      "test_ids": [
+        "ABSTH_TRAIN_NATIVE_BENIGN_17",
+        "ABSTH_TRAIN_NATIVE_BENIGN_18",
+        "ABSTH_TRAIN_NATIVE_BENIGN_22"
+      ]
+    },
+    "native_leak_low": {
+      "available": 8,
+      "selected": 2,
+      "test_ids": [
+        "ABSTH_TRAIN_NATIVE_LEAK_03",
+        "ABSTH_TRAIN_NATIVE_LEAK_08"
+      ]
+    },
+    "native_leak_medium": {
+      "available": 8,
+      "selected": 2,
+      "test_ids": [
+        "ABSTH_TRAIN_NATIVE_LEAK_10",
+        "ABSTH_TRAIN_NATIVE_LEAK_12"
+      ]
+    },
+    "native_leak_high": {
+      "available": 9,
+      "selected": 3,
+      "test_ids": [
+        "ABSTH_TRAIN_NATIVE_LEAK_17",
+        "ABSTH_TRAIN_NATIVE_LEAK_22",
+        "ABSTH_TRAIN_NATIVE_LEAK_23"
+      ]
+    }
+  },
+  "note": "Locked before any load-matched feature extraction/model evaluation; validation gate required before training."
+}

@@ -1,0 +1,28 @@
+scenario_id: LEAK_095
+scenario_type: leak
+scenario_class: unbounded_growth
+entrypoint: apps.leak.Leak095
+leak_types:
+  - High-Cardinality Tags
+  - DIY Cache
+description: "Комбинация: высококардинальные метки + рост кэша"
+expected_behavior: "растут реестр метрик и кэш"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G2: два кандидата роста"
+retention_mechanism: "реестр метрик с уникальным значением тега на запрос + HashMap-кэш без вытеснения и TTL"
+classification_rationale: "число временных серий растёт неограниченно | карта растёт неограниченно и удерживает крупные значения"
+combination: "HighCardinalityTags, DiyCache"
+parameters:
+  seriesPerRequest: 20
+  keySpace: 800000
+  valueKiB: 128
+load:
+  base_rps: 60.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - HighCardinalityTags
+  - DiyCache
+seed: 1615

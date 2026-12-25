@@ -1,0 +1,24 @@
+scenario_id: BENIGN_037
+scenario_type: benign
+scenario_class: benign_reference
+entrypoint: apps.benign.Benign037
+leak_types:
+  []
+description: "Слабые ссылки: объекты освобождаются"
+expected_behavior: "собранные ссылки не удерживают память"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: constant
+expected_detection_characteristics: "G2: WeakReference без роста live set"
+retention_mechanism: "слабые ссылки: объекты освобождаются сразу"
+classification_rationale: "собранные ссылки не удерживают память"
+combination: "single:WeakRefUsage"
+parameters:
+  valueKiB: 16
+load:
+  base_rps: 60.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - WeakRefUsage
+seed: 1629

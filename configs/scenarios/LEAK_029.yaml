@@ -1,0 +1,25 @@
+scenario_id: LEAK_029
+scenario_type: leak
+scenario_class: unbounded_growth
+entrypoint: apps.leak.Leak029
+leak_types:
+  - DIY Cache
+description: "DIY Cache: HashMap-кэш без вытеснения, мелкие значения"
+expected_behavior: "медленный рост при высоком RPS"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G1: устойчивый рост; G2: кандидат — byte[] значения"
+retention_mechanism: "HashMap-кэш без вытеснения и TTL"
+classification_rationale: "карта растёт неограниченно и удерживает крупные значения"
+combination: "single:DiyCache"
+parameters:
+  keySpace: 2000000
+  valueKiB: 64
+load:
+  base_rps: 80.0
+  base_concurrency: 6.0
+profile: constant
+mechanisms:
+  - DiyCache
+seed: 493

@@ -1,0 +1,339 @@
+{
+  "batch": "col_absth_rev_smoke_20261222",
+  "analyzed_at_utc": "2026-12-22T11:00:53.521233+00:00",
+  "scenarios": [
+    {
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.HeapBenign15",
+      "scenario_id": "ABSTH_REV_HEAP_BENIGN_15",
+      "domain": "heap",
+      "label": "benign",
+      "exit": 0,
+      "batch_ok_field": false,
+      "batch_reasons": [
+        "globalStatus=INSUFFICIENT_DATA",
+        "G1=INSUFFICIENT"
+      ],
+      "schemaVersion": 2,
+      "duration_sec": 19.172,
+      "alloc_samples": 20,
+      "mean_alloc_mibps": 1.1299,
+      "median_alloc_mibps": 1.093,
+      "max_alloc_mibps": 1.4495,
+      "mean_f6": 0.002207,
+      "first_alloc_mibps": 1.449,
+      "g1_new_count": 1,
+      "gc_names": {
+        "G1New": 1
+      },
+      "det_g1_status": "INSUFFICIENT",
+      "det_g1_nGc": 0,
+      "globalStatus": "INSUFFICIENT_DATA",
+      "collectionErrors_bundle": [],
+      "collectionErrors_result": [],
+      "requests_total": 928,
+      "request_errors": 0,
+      "heap_peak_mib": 47.11,
+      "meta_start_mib": 6.63,
+      "meta_end_mib": 6.84,
+      "meta_delta_mib": 0.21,
+      "meta_class_delta_mib": 0.0,
+      "direct_end_mib": 0,
+      "mapped_end_mib": 0,
+      "offheap_end_mib": 0,
+      "memcur_peak_mib": 85.12,
+      "logs_oom": false,
+      "mechanisms_last": {
+        "HeapBenignMech": {
+          "variant": 15,
+          "bounded": true,
+          "cap": 64,
+          "churnBytes": 22752,
+          "requestsSeen": 928
+        }
+      },
+      "bundle_path": "runs/v10_batches/col_absth_rev_smoke_20261222/apps.a_bullet_reverse_f6_stress_20261222.HeapBenign15/bundle.json",
+      "smoke_problems": []
+    },
+    {
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.HeapLeak13",
+      "scenario_id": "ABSTH_REV_HEAP_LEAK_13",
+      "domain": "heap",
+      "label": "leak",
+      "exit": 0,
+      "batch_ok_field": false,
+      "batch_reasons": [
+        "globalStatus=INSUFFICIENT_DATA",
+        "G1=INSUFFICIENT"
+      ],
+      "schemaVersion": 2,
+      "duration_sec": 19.196,
+      "alloc_samples": 20,
+      "mean_alloc_mibps": 3.5432,
+      "median_alloc_mibps": 3.4439,
+      "max_alloc_mibps": 3.8903,
+      "mean_f6": 0.00692,
+      "first_alloc_mibps": 3.89,
+      "g1_new_count": 1,
+      "gc_names": {
+        "G1New": 1
+      },
+      "det_g1_status": "INSUFFICIENT",
+      "det_g1_nGc": 0,
+      "globalStatus": "INSUFFICIENT_DATA",
+      "collectionErrors_bundle": [],
+      "collectionErrors_result": [],
+      "requests_total": 2637,
+      "request_errors": 0,
+      "heap_peak_mib": 60.07,
+      "meta_start_mib": 6.64,
+      "meta_end_mib": 6.85,
+      "meta_delta_mib": 0.2,
+      "meta_class_delta_mib": 0.0,
+      "direct_end_mib": 0,
+      "mapped_end_mib": 0,
+      "offheap_end_mib": 0,
+      "memcur_peak_mib": 98.75,
+      "logs_oom": false,
+      "mechanisms_last": {
+        "HeapLeakMech": {
+          "variant": 13,
+          "targetMiB": 60,
+          "retainedMiB": 0.6,
+          "units": 309,
+          "driver": "request"
+        }
+      },
+      "bundle_path": "runs/v10_batches/col_absth_rev_smoke_20261222/apps.a_bullet_reverse_f6_stress_20261222.HeapLeak13/bundle.json",
+      "target_check": {
+        "retainedMiB": 0.6,
+        "targetMiB": 60.0
+      },
+      "smoke_problems": []
+    },
+    {
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.MetaBenign08",
+      "scenario_id": "ABSTH_REV_METASPACE_BENIGN_08",
+      "domain": "metaspace",
+      "label": "benign",
+      "exit": 0,
+      "batch_ok_field": false,
+      "batch_reasons": [
+        "globalStatus=INSUFFICIENT_DATA",
+        "G1=INSUFFICIENT"
+      ],
+      "schemaVersion": 2,
+      "duration_sec": 19.173,
+      "alloc_samples": 20,
+      "mean_alloc_mibps": 1.9857,
+      "median_alloc_mibps": 1.0272,
+      "max_alloc_mibps": 19.6621,
+      "mean_f6": 0.003878,
+      "first_alloc_mibps": 19.662,
+      "g1_new_count": 1,
+      "gc_names": {
+        "G1New": 1
+      },
+      "det_g1_status": "INSUFFICIENT",
+      "det_g1_nGc": 0,
+      "globalStatus": "INSUFFICIENT_DATA",
+      "collectionErrors_bundle": [],
+      "collectionErrors_result": [],
+      "requests_total": 801,
+      "request_errors": 0,
+      "heap_peak_mib": 45.11,
+      "meta_start_mib": 6.7,
+      "meta_end_mib": 6.92,
+      "meta_delta_mib": 0.23,
+      "meta_class_delta_mib": 0.01,
+      "direct_end_mib": 0,
+      "mapped_end_mib": 0,
+      "offheap_end_mib": 0,
+      "memcur_peak_mib": 82.35,
+      "logs_oom": false,
+      "mechanisms_last": {
+        "MetaBenignMech": {
+          "variant": 8,
+          "bounded": true,
+          "cap": 8,
+          "classesDefinedTotal": 36,
+          "requestsSeen": 801
+        }
+      },
+      "bundle_path": "runs/v10_batches/col_absth_rev_smoke_20261222/apps.a_bullet_reverse_f6_stress_20261222.MetaBenign08/bundle.json",
+      "smoke_problems": []
+    },
+    {
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.MetaLeak07",
+      "scenario_id": "ABSTH_REV_METASPACE_LEAK_07",
+      "domain": "metaspace",
+      "label": "leak",
+      "exit": 0,
+      "batch_ok_field": false,
+      "batch_reasons": [
+        "globalStatus=INSUFFICIENT_DATA",
+        "G1=INSUFFICIENT"
+      ],
+      "schemaVersion": 2,
+      "duration_sec": 19.218,
+      "alloc_samples": 20,
+      "mean_alloc_mibps": 2.006,
+      "median_alloc_mibps": 1.9508,
+      "max_alloc_mibps": 2.3111,
+      "mean_f6": 0.003918,
+      "first_alloc_mibps": 2.311,
+      "g1_new_count": 1,
+      "gc_names": {
+        "G1New": 1
+      },
+      "det_g1_status": "INSUFFICIENT",
+      "det_g1_nGc": 0,
+      "globalStatus": "INSUFFICIENT_DATA",
+      "collectionErrors_bundle": [],
+      "collectionErrors_result": [],
+      "requests_total": 1263,
+      "request_errors": 0,
+      "heap_peak_mib": 46.11,
+      "meta_start_mib": 6.67,
+      "meta_end_mib": 7.42,
+      "meta_delta_mib": 0.75,
+      "meta_class_delta_mib": 0.07,
+      "direct_end_mib": 0,
+      "mapped_end_mib": 0,
+      "offheap_end_mib": 0,
+      "memcur_peak_mib": 86.7,
+      "logs_oom": false,
+      "mechanisms_last": {
+        "MetaLeakMech": {
+          "variant": 7,
+          "targetClasses": 5600,
+          "definedClasses": 128,
+          "targetPayloadBytes": 3484,
+          "schedule": "front",
+          "storage": "arraylist"
+        }
+      },
+      "bundle_path": "runs/v10_batches/col_absth_rev_smoke_20261222/apps.a_bullet_reverse_f6_stress_20261222.MetaLeak07/bundle.json",
+      "target_check": {
+        "definedClasses": 128,
+        "targetClasses": 5600,
+        "schedule": "front"
+      },
+      "smoke_problems": []
+    },
+    {
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.NativeBenign04",
+      "scenario_id": "ABSTH_REV_NATIVE_BENIGN_04",
+      "domain": "native",
+      "label": "benign",
+      "exit": 0,
+      "batch_ok_field": false,
+      "batch_reasons": [
+        "globalStatus=INSUFFICIENT_DATA",
+        "G1=INSUFFICIENT"
+      ],
+      "schemaVersion": 2,
+      "duration_sec": 18.22,
+      "alloc_samples": 19,
+      "mean_alloc_mibps": 1.0251,
+      "median_alloc_mibps": 0.9769,
+      "max_alloc_mibps": 1.3099,
+      "mean_f6": 0.002002,
+      "first_alloc_mibps": 1.298,
+      "g1_new_count": 1,
+      "gc_names": {
+        "G1New": 1
+      },
+      "det_g1_status": "INSUFFICIENT",
+      "det_g1_nGc": 0,
+      "globalStatus": "INSUFFICIENT_DATA",
+      "collectionErrors_bundle": [],
+      "collectionErrors_result": [],
+      "requests_total": 1076,
+      "request_errors": 0,
+      "heap_peak_mib": 46.11,
+      "meta_start_mib": 6.65,
+      "meta_end_mib": 6.86,
+      "meta_delta_mib": 0.21,
+      "meta_class_delta_mib": 0.0,
+      "direct_end_mib": 0,
+      "mapped_end_mib": 2,
+      "offheap_end_mib": 2,
+      "memcur_peak_mib": 84.7,
+      "logs_oom": false,
+      "mechanisms_last": {
+        "NativeBenignMech": {
+          "variant": 4,
+          "bounded": true,
+          "buffers": 4,
+          "slotBytes": 524288,
+          "churnBytes": 17464
+        }
+      },
+      "bundle_path": "runs/v10_batches/col_absth_rev_smoke_20261222/apps.a_bullet_reverse_f6_stress_20261222.NativeBenign04/bundle.json",
+      "smoke_problems": []
+    },
+    {
+      "fqcn": "apps.a_bullet_reverse_f6_stress_20261222.NativeLeak08",
+      "scenario_id": "ABSTH_REV_NATIVE_LEAK_08",
+      "domain": "native",
+      "label": "leak",
+      "exit": 0,
+      "batch_ok_field": false,
+      "batch_reasons": [
+        "globalStatus=INSUFFICIENT_DATA",
+        "G1=INSUFFICIENT"
+      ],
+      "schemaVersion": 2,
+      "duration_sec": 19.175,
+      "alloc_samples": 20,
+      "mean_alloc_mibps": 5.84,
+      "median_alloc_mibps": 4.9303,
+      "max_alloc_mibps": 21.4956,
+      "mean_f6": 0.011406,
+      "first_alloc_mibps": 21.496,
+      "g1_new_count": 1,
+      "gc_names": {
+        "G1New": 1
+      },
+      "det_g1_status": "INSUFFICIENT",
+      "det_g1_nGc": 0,
+      "globalStatus": "INSUFFICIENT_DATA",
+      "collectionErrors_bundle": [],
+      "collectionErrors_result": [],
+      "requests_total": 3264,
+      "request_errors": 0,
+      "heap_peak_mib": 87.95,
+      "meta_start_mib": 6.65,
+      "meta_end_mib": 6.85,
+      "meta_delta_mib": 0.21,
+      "meta_class_delta_mib": 0.0,
+      "direct_end_mib": 0.75,
+      "mapped_end_mib": 0,
+      "offheap_end_mib": 0.75,
+      "memcur_peak_mib": 125.35,
+      "logs_oom": false,
+      "mechanisms_last": {
+        "NativeLeakMech": {
+          "variant": 8,
+          "targetMiB": 45,
+          "directMiB": 0.75,
+          "mappedMiB": 0,
+          "totalMiB": 0.75,
+          "chunks": 3,
+          "driver": "request",
+          "schedule": "linear"
+        }
+      },
+      "bundle_path": "runs/v10_batches/col_absth_rev_smoke_20261222/apps.a_bullet_reverse_f6_stress_20261222.NativeLeak08/bundle.json",
+      "target_check": {
+        "totalMiB": 0.75,
+        "targetMiB": 45.0,
+        "directMiB": 0.75,
+        "mappedMiB": 0
+      },
+      "smoke_problems": []
+    }
+  ],
+  "all_hard_checks_pass": true,
+  "notes": "G1 INSUFFICIENT/DEGRADED is not a failure; pilot duration is short, full runs use 1800 s."
+}

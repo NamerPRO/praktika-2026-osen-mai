@@ -1,0 +1,30 @@
+scenario_id: BENIGN_073
+scenario_type: benign
+scenario_class: benign_bounded_cache
+entrypoint: apps.benign.Benign073
+leak_types:
+  []
+description: "Комбинация: ограниченный кэш + нормальный пул потоков"
+expected_behavior: "стабилизация кэша и потоков"
+expected_memory_domain:
+  - heap
+  - threads
+expected_growth_pattern: fill_then_flat
+expected_detection_characteristics: "FPR-проверка"
+retention_mechanism: "LRU-кэш с вытеснением по maximumSize + один управляемый пул, корректное завершение"
+classification_rationale: "размер ограничен, память стабилизируется | число потоков ограничено"
+combination: "BoundedLruCache, ThreadPoolNormal"
+parameters:
+  keySpace: 30000
+  maxEntries: 8192
+  valueKiB: 16
+  poolSize: 8
+  taskKiB: 32
+load:
+  base_rps: 60.0
+  base_concurrency: 8.0
+profile: constant
+mechanisms:
+  - BoundedLruCache
+  - ThreadPoolNormal
+seed: 2241

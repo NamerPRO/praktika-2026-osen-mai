@@ -1,0 +1,24 @@
+scenario_id: BENIGN_016
+scenario_type: benign
+scenario_class: benign_load_change
+entrypoint: apps.benign.Benign016
+leak_types:
+  []
+description: "Периодическое изменение нагрузки без утечки"
+expected_behavior: "память колеблется, но тренд нулевой"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: periodic
+expected_detection_characteristics: "G1: списание на периодичность, не утечка"
+retention_mechanism: "память не зависит от интенсивности запросов"
+classification_rationale: "аллокация и освобождение, память стабильна"
+combination: "single:LoadChangeNoLeak"
+parameters:
+  perRequestKiB: 64
+load:
+  base_rps: 50.0
+  base_concurrency: 4.0
+profile: periodic
+mechanisms:
+  - LoadChangeNoLeak
+seed: 1272

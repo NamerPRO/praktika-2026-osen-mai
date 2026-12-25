@@ -1,0 +1,13 @@
+{
+  "n_rows": 200,
+  "n_features": 147,
+  "source": "existing Java DetectorCli run on minimal synthetic Full-GC bundles (G1/Q/F computed; G2/G3 unavailable due to absent ObjectSample/ObjectCount telemetry; status_missing flags reflect that)",
+  "g1_status_counts": {
+    "VALID": 200,
+    "DEGRADED": 0,
+    "other": 0
+  },
+  "g1_status_missing": 0,
+  "g2_status_missing": 200,
+  "g3_status_missing": 200
+}

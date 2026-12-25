@@ -1,0 +1,23 @@
+{
+  "n_rows": 90,
+  "labels": {
+    "0": 45,
+    "1": 45
+  },
+  "domains": {
+    "heap": 30,
+    "metaspace": 30,
+    "native": 30
+  },
+  "legacy_features": 862,
+  "ablation_features": 110,
+  "legacy_nan_fraction": 0.017040474349059035,
+  "ablation_nan_fraction": 0.15545454545454546,
+  "g1_score_available": 0,
+  "f5_sufficient": 57,
+  "f4_available": 0,
+  "f3_available": 90,
+  "f6_available": 90,
+  "service_feature_overlap": [],
+  "elapsed_sec": 15.1
+}

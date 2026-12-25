@@ -1,0 +1,68 @@
+{
+  "model_id": "HEAPHERO_LOGREG__HH12",
+  "release": "CANDIDATE_FINAL_MODEL_3",
+  "date": "2026-12-25",
+  "author": "Авдиянц Петр Станиславович",
+  "feature_set": "HH12",
+  "features": [
+    "hh_heap_velocity_norm_per_min",
+    "hh_heap_stochastic_dev_frac",
+    "hh_alloc_rate_mean_norm_per_min",
+    "hh_alloc_spike_ratio_q99_q50",
+    "hh_gc_pause_max_ms",
+    "hh_gc_pause_share",
+    "hh_gc_recovery_efficiency_mean",
+    "hh_postgc_old_baseline_slope_mib_per_cycle",
+    "hh_oldgen_promotion_velocity_mean_mib_per_min",
+    "hh_thread_count_slope_per_min",
+    "hh_metaspace_velocity_mib_per_min",
+    "hh_offheap_residual_slope_mib_per_min"
+  ],
+  "n_features": 12,
+  "train_corpus": "loadmatched150 + extended150 (300 rows: 150 leak / 150 benign)",
+  "n_train": 300,
+  "threshold": 0.5,
+  "seed": 42,
+  "cv_seed": 2026,
+  "components": [
+    "model.joblib"
+  ],
+  "weights": {
+    "logreg": 1.0
+  },
+  "folder": "HEAPHERO_LOGREG__HH12",
+  "model_relpath": "models/HEAPHERO_LOGREG__HH12",
+  "logreg_params": {
+    "penalty": "l2",
+    "C": 1.0,
+    "solver": "lbfgs",
+    "max_iter": 2000,
+    "class_weight": "balanced",
+    "imputer": "median",
+    "scaler": "standard"
+  },
+  "tree_params": {
+    "catboost": {
+      "iterations": 300,
+      "depth": 2,
+      "learning_rate": 0.05,
+      "l2_leaf_reg": 6.0,
+      "bootstrap_type": "Bayesian",
+      "bagging_temperature": 1.0
+    },
+    "random_forest": {
+      "n_estimators": 400,
+      "max_depth": 4,
+      "min_samples_leaf": 2,
+      "class_weight": "balanced_subsample"
+    },
+    "xgboost": {
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "reg_lambda": 2.0
+    }
+  }
+}

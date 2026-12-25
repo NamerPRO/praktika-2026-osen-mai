@@ -1,0 +1,24 @@
+scenario_id: BENIGN_063
+scenario_type: benign
+scenario_class: benign_spike_release
+entrypoint: apps.benign.Benign063
+leak_types:
+  []
+description: "Генерация отчёта с освобождением"
+expected_behavior: "память возвращается после запроса"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: spike_release
+expected_detection_characteristics: "G1: пики без тренда"
+retention_mechanism: "генерация отчёта с освобождением промежуточных структур"
+classification_rationale: "память возвращается после запроса"
+combination: "single:ReportGeneration"
+parameters:
+  rows: 5000
+load:
+  base_rps: 50.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - ReportGeneration
+seed: 2071

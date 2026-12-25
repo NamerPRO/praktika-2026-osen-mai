@@ -1,0 +1,89 @@
+{
+  "n_scenarios": 497,
+  "n_png": 497,
+  "by_corpus": {
+    "old228": {
+      "n_scenarios": 228,
+      "n_segments_total": 771,
+      "n_young_gc_total": 38660,
+      "n_critical_7d_segments": 313,
+      "n_critical_scaled_segments": 221
+    },
+    "controlling_stake50": {
+      "n_scenarios": 50,
+      "n_segments_total": 50,
+      "n_young_gc_total": 55,
+      "n_critical_7d_segments": 4,
+      "n_critical_scaled_segments": 0
+    },
+    "absth90": {
+      "n_scenarios": 90,
+      "n_segments_total": 158,
+      "n_young_gc_total": 3841,
+      "n_critical_7d_segments": 49,
+      "n_critical_scaled_segments": 1
+    },
+    "reverse90": {
+      "n_scenarios": 90,
+      "n_segments_total": 130,
+      "n_young_gc_total": 2170,
+      "n_critical_7d_segments": 40,
+      "n_critical_scaled_segments": 0
+    },
+    "loadmatched150_available": {
+      "n_scenarios": 39,
+      "n_segments_total": 45,
+      "n_young_gc_total": 803,
+      "n_critical_7d_segments": 18,
+      "n_critical_scaled_segments": 1
+    }
+  },
+  "methods": {
+    "Precog_CPD_z3_OLS_no_interior_cp": 285,
+    "Precog_CPD_z3_OLS": 100,
+    "Precog_single_N_lt_3": 112
+  },
+  "parameters": {
+    "cpd": "abs first differences of heapUsedMiB after G1New After GC; z-score > 3",
+    "segment_fit": "OLS heapUsedMiB = slope_mib_per_min * t_min + intercept; all points covered, no K cap",
+    "r2_min": 0.75,
+    "critical_7d_s": 604800.0,
+    "critical_scaled_s": 2520.0,
+    "limit_pct": 100.0,
+    "xmx_source": "max heapMaxMiB from bundle heap records (fallback 512)"
+  },
+  "n_young_gc": {
+    "min": 1,
+    "median": 8.0,
+    "mean": 91.6076458752515,
+    "max": 13357,
+    "n_lt_3": 112,
+    "n_zero": 0
+  },
+  "n_segments": {
+    "min": 1,
+    "median": 1.0,
+    "mean": 2.3219315895372232,
+    "max": 271,
+    "total": 1154
+  },
+  "n_interior_change_points": {
+    "min": 0,
+    "median": 0.0,
+    "mean": 1.3219315895372235,
+    "max": 270,
+    "total": 657
+  },
+  "all_points_covered": true,
+  "n_critical_7d_segments": 424,
+  "n_critical_scaled_segments": 223,
+  "excluded": [
+    "pilot",
+    "smoke",
+    "backup",
+    "failed",
+    "rerun batches"
+  ],
+  "note": "loadmatched150_available is partial (waves completed at run time); rerun script to update.",
+  "elapsed_sec": 289.3
+}

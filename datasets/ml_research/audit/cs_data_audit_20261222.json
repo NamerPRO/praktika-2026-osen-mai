@@ -1,0 +1,457 @@
+{
+  "training_228": {
+    "name": "col_20261220_full_w01..w18",
+    "n": 228,
+    "labels": {
+      "0": 127,
+      "1": 101
+    },
+    "scenario_types": {
+      "benign": 111,
+      "leak": 101,
+      "non_leak_transient": 7,
+      "non_leak_bounded": 5,
+      "resource_exhaustion": 4
+    },
+    "domains": {
+      "heap": 150,
+      "native": 16,
+      "heap;threads": 14,
+      "metaspace": 14,
+      "threads": 10,
+      "offheap": 6,
+      "offheap;native": 6,
+      "native;heap": 3,
+      "offheap;heap": 2,
+      "threads;native": 2,
+      "native;threads": 1,
+      "heap;offheap": 1,
+      "native;offheap;heap": 1,
+      "threads;heap": 1,
+      "metaspace;threads": 1
+    },
+    "schemaVersion": {
+      "2": 228
+    },
+    "duration_sec": {
+      "min": 1798.3680000305176,
+      "median": 1799.483999967575,
+      "max": 1800.8499999046326
+    },
+    "gc": {
+      "young_total": 38660,
+      "young_median": 5.0,
+      "young_quantiles": {
+        "q25": 2.0,
+        "q50": 5.0,
+        "q75": 35.0
+      },
+      "young_min": 1,
+      "young_max": 13357,
+      "young_dist": {
+        "1": 6,
+        "2": 56,
+        "3": 38,
+        "4": 11,
+        "5": 9,
+        "6": 10,
+        "7": 4,
+        "8": 4,
+        "9": 5,
+        "10": 2,
+        "11": 1,
+        "12": 1,
+        "13": 1,
+        "14": 3,
+        "15": 1,
+        "18": 1,
+        "20": 1,
+        "21": 4,
+        "22": 1,
+        "24": 1,
+        "25": 4,
+        "26": 1,
+        "27": 1,
+        "28": 2,
+        "29": 2,
+        "35": 2,
+        "37": 1,
+        "39": 1,
+        "40": 1,
+        "41": 1,
+        "42": 1,
+        "43": 1,
+        "44": 2,
+        "46": 2,
+        "48": 1,
+        "56": 1,
+        "60": 1,
+        "63": 1,
+        "64": 1,
+        "67": 1,
+        "72": 1,
+        "79": 1,
+        "81": 1,
+        "82": 1,
+        "85": 1,
+        "86": 1,
+        "88": 1,
+        "90": 1,
+        "91": 1,
+        "97": 1,
+        "99": 1,
+        "126": 1,
+        "160": 1,
+        "175": 1,
+        "181": 1,
+        "182": 1,
+        "184": 1,
+        "185": 1,
+        "187": 1,
+        "188": 1,
+        "206": 1,
+        "233": 1,
+        "248": 1,
+        "426": 1,
+        "428": 1,
+        "480": 1,
+        "488": 1,
+        "541": 1,
+        "705": 1,
+        "719": 1,
+        "866": 1,
+        "1060": 1,
+        "1117": 1,
+        "1182": 1,
+        "1196": 1,
+        "1695": 1,
+        "1756": 1,
+        "2200": 1,
+        "5355": 1,
+        "13357": 1
+      },
+      "old_total": 15247,
+      "scenarios_with_old": 54,
+      "full_total": 8357,
+      "scenarios_with_full": 15,
+      "f3_valid_pairs_total": 38660,
+      "f3_valid_pairs_median": 5.0,
+      "scenarios_f3_available": 228,
+      "f4_available_scenarios": 15,
+      "first_gc_t_median": 13.90429151058197,
+      "first_gc_t_min": -0.6890637874603271,
+      "first_gc_t_max": 1477.6069159507751
+    },
+    "g1_status": {
+      "DEGRADED": 153,
+      "INSUFFICIENT": 64,
+      "VALID": 11
+    },
+    "g1_score_available": 14,
+    "old_samples": {
+      "median": 1055.0,
+      "min": 0,
+      "max": 39757,
+      "f5_sufficient": 205
+    },
+    "object_count_slices_total": 22917,
+    "scenarios_with_object_count": 53,
+    "alloc_mean_mibps": {
+      "median": 0.45042289090331367,
+      "min": 0.14349902667798017,
+      "max": 1098.9947590081026
+    },
+    "rps_mean": {
+      "median": 49.97674093957127,
+      "min": 0.08221703922671475,
+      "max": 973.0786168446449
+    },
+    "heap_peak_mib": {
+      "median": 305.3791275024414,
+      "max": 509.6007614135742
+    },
+    "req_errors_nonzero": 0,
+    "collection_errors_nonzero": 0
+  },
+  "old_controlling_stake_50": {
+    "name": "col_controlling_stake_20261221",
+    "n": 50,
+    "labels": {
+      "0": 25,
+      "1": 25
+    },
+    "scenario_types": {
+      "benign": 25,
+      "leak": 25
+    },
+    "domains": {
+      "heap": 50
+    },
+    "schemaVersion": {
+      "2": 50
+    },
+    "duration_sec": {
+      "min": 1798.5190000534058,
+      "median": 1799.4835000038147,
+      "max": 1800.6370000839233
+    },
+    "gc": {
+      "young_total": 55,
+      "young_median": 1.0,
+      "young_quantiles": {
+        "q25": 1.0,
+        "q50": 1.0,
+        "q75": 1.0
+      },
+      "young_min": 1,
+      "young_max": 2,
+      "young_dist": {
+        "1": 45,
+        "2": 5
+      },
+      "old_total": 0,
+      "scenarios_with_old": 0,
+      "full_total": 0,
+      "scenarios_with_full": 0,
+      "f3_valid_pairs_total": 55,
+      "f3_valid_pairs_median": 1.0,
+      "scenarios_f3_available": 50,
+      "f4_available_scenarios": 0,
+      "first_gc_t_median": 1147.9685726165771,
+      "first_gc_t_min": 377.04698848724365,
+      "first_gc_t_max": 1377.9795093536377
+    },
+    "g1_status": {
+      "INSUFFICIENT": 50
+    },
+    "g1_score_available": 0,
+    "old_samples": {
+      "median": 914.5,
+      "min": 499,
+      "max": 10311,
+      "f5_sufficient": 50
+    },
+    "object_count_slices_total": 0,
+    "scenarios_with_object_count": 0,
+    "alloc_mean_mibps": {
+      "median": 0.1894600574384198,
+      "min": 0.1648880581179832,
+      "max": 0.2187141287933459
+    },
+    "rps_mean": {
+      "median": 11.920565569651666,
+      "min": 0.041622331591709145,
+      "max": 28.010881653239274
+    },
+    "heap_peak_mib": {
+      "median": 225.07244873046875,
+      "max": 281.07244873046875
+    },
+    "req_errors_nonzero": 0,
+    "collection_errors_nonzero": 0
+  },
+  "new_absth_controlling_stake_90": {
+    "name": "col_absth_20261221_w01..w07",
+    "n": 90,
+    "labels": {
+      "0": 45,
+      "1": 45
+    },
+    "scenario_types": {
+      "benign": 45,
+      "leak": 45
+    },
+    "domains": {
+      "heap": 30,
+      "metaspace": 30,
+      "native": 30
+    },
+    "schemaVersion": {
+      "2": 90
+    },
+    "duration_sec": {
+      "min": 1798.4209997653961,
+      "median": 1799.4505001306534,
+      "max": 1800.5329999923706
+    },
+    "gc": {
+      "young_total": 3841,
+      "young_median": 26.0,
+      "young_quantiles": {
+        "q25": 6.0,
+        "q50": 26.0,
+        "q75": 37.5
+      },
+      "young_min": 4,
+      "young_max": 399,
+      "young_dist": {
+        "4": 14,
+        "5": 5,
+        "6": 9,
+        "7": 2,
+        "10": 1,
+        "21": 1,
+        "23": 5,
+        "24": 4,
+        "25": 1,
+        "26": 4,
+        "27": 1,
+        "28": 3,
+        "29": 1,
+        "31": 3,
+        "32": 5,
+        "33": 2,
+        "34": 1,
+        "35": 3,
+        "36": 2,
+        "38": 3,
+        "40": 3,
+        "41": 2,
+        "43": 2,
+        "45": 1,
+        "47": 2,
+        "48": 1,
+        "51": 1,
+        "52": 1,
+        "53": 1,
+        "252": 1,
+        "264": 1,
+        "290": 1,
+        "345": 1,
+        "356": 1,
+        "399": 1
+      },
+      "old_total": 28,
+      "scenarios_with_old": 21,
+      "full_total": 0,
+      "scenarios_with_full": 0,
+      "f3_valid_pairs_total": 3841,
+      "f3_valid_pairs_median": 26.0,
+      "scenarios_f3_available": 90,
+      "f4_available_scenarios": 0,
+      "first_gc_t_median": 64.33597528934479,
+      "first_gc_t_min": 23.854703187942505,
+      "first_gc_t_max": 324.83521819114685
+    },
+    "g1_status": {
+      "DEGRADED": 90
+    },
+    "g1_score_available": 0,
+    "old_samples": {
+      "median": 47.0,
+      "min": 0,
+      "max": 11346,
+      "f5_sufficient": 67
+    },
+    "object_count_slices_total": 28,
+    "scenarios_with_object_count": 21,
+    "alloc_mean_mibps": {
+      "median": 2.011911423911612,
+      "min": 0.6653199826522115,
+      "max": 7.0254779334959485
+    },
+    "rps_mean": {
+      "median": 44.16784970910524,
+      "min": 24.00042299858637,
+      "max": 67.54692300186802
+    },
+    "heap_peak_mib": {
+      "median": 309.61769104003906,
+      "max": 378.6867218017578
+    },
+    "req_errors_nonzero": 0,
+    "collection_errors_nonzero": 0,
+    "by_group": {
+      "heap_benign": {
+        "n": 15,
+        "young_median": 33.0,
+        "young_min": 25,
+        "young_max": 45,
+        "young_quantiles": {
+          "q25": 29.5,
+          "q50": 33.0,
+          "q75": 38.0
+        },
+        "alloc_median": 5.412646616685464,
+        "old_samples_median": 29.0,
+        "f5_sufficient": 9,
+        "f3_available": 15
+      },
+      "heap_leak": {
+        "n": 15,
+        "young_median": 6.0,
+        "young_min": 5,
+        "young_max": 7,
+        "young_quantiles": {
+          "q25": 5.5,
+          "q50": 6.0,
+          "q75": 6.0
+        },
+        "alloc_median": 0.8355249125307265,
+        "old_samples_median": 118.0,
+        "f5_sufficient": 15,
+        "f3_available": 15
+      },
+      "metaspace_benign": {
+        "n": 15,
+        "young_median": 35.0,
+        "young_min": 21,
+        "young_max": 399,
+        "young_quantiles": {
+          "q25": 24.0,
+          "q50": 35.0,
+          "q75": 277.0
+        },
+        "alloc_median": 4.020673513569474,
+        "old_samples_median": 33.0,
+        "f5_sufficient": 10,
+        "f3_available": 15
+      },
+      "metaspace_leak": {
+        "n": 15,
+        "young_median": 43.0,
+        "young_min": 10,
+        "young_max": 53,
+        "young_quantiles": {
+          "q25": 38.0,
+          "q50": 43.0,
+          "q75": 47.5
+        },
+        "alloc_median": 0.723877647845189,
+        "old_samples_median": 180.0,
+        "f5_sufficient": 15,
+        "f3_available": 15
+      },
+      "native_benign": {
+        "n": 15,
+        "young_median": 26.0,
+        "young_min": 23,
+        "young_max": 35,
+        "young_quantiles": {
+          "q25": 24.0,
+          "q50": 26.0,
+          "q75": 31.5
+        },
+        "alloc_median": 4.387004489972455,
+        "old_samples_median": 20.0,
+        "f5_sufficient": 8,
+        "f3_available": 15
+      },
+      "native_leak": {
+        "n": 15,
+        "young_median": 4.0,
+        "young_min": 4,
+        "young_max": 5,
+        "young_quantiles": {
+          "q25": 4.0,
+          "q50": 4.0,
+          "q75": 4.0
+        },
+        "alloc_median": 0.7120322236841297,
+        "old_samples_median": 24.0,
+        "f5_sufficient": 10,
+        "f3_available": 15
+      }
+    }
+  }
+}

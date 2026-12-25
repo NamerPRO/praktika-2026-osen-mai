@@ -1,0 +1,4 @@
+variant,file_base,n_rows,n_features,feature_names,n_service_fields,n_leak,n_benign,n_quality_not_ok,n_nan,feature_std_overall_min,feature_std_overall_max
+A,dataset_A_b,160,8,b_1;b_2;b_3;b_4;b_5;b_6;b_7;b_8,21,30,130,4,0,24.38398591425427,55300.63461928621
+B,dataset_B_bd,160,16,b_1;b_2;b_3;b_4;b_5;b_6;b_7;b_8;d_1;d_2;d_3;d_4;d_5;d_6;d_7;d_8,21,30,130,4,0,0.009706311171490806,55300.63461928621
+C,dataset_C_bdmask,160,24,b_1;b_2;b_3;b_4;b_5;b_6;b_7;b_8;d_1;d_2;d_3;d_4;d_5;d_6;d_7;d_8;m_1;m_2;m_3;m_4;m_5;m_6;m_7;m_8,21,30,130,4,0,0.0,55300.63461928621

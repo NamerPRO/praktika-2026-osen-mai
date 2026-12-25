@@ -1,0 +1,26 @@
+scenario_id: BENIGN_082
+scenario_type: benign
+scenario_class: benign_reference
+entrypoint: apps.benign.Benign082
+leak_types:
+  []
+description: "Комбинация: слабые и мягкие ссылки"
+expected_behavior: "объекты освобождаются"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: constant
+expected_detection_characteristics: "стабильно"
+retention_mechanism: "слабые ссылки: объекты освобождаются сразу + SoftReference-кэш освобождается под давлением"
+classification_rationale: "собранные ссылки не удерживают память | записи вычищаются, объём ограничен"
+combination: "WeakRefUsage, SoftRefRelease"
+parameters:
+  valueKiB: 32
+  valueKiB: 64
+load:
+  base_rps: 60.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - WeakRefUsage
+  - SoftRefRelease
+seed: 2394

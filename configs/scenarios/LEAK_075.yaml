@@ -1,0 +1,24 @@
+scenario_id: LEAK_075
+scenario_type: leak
+scenario_class: unbounded_growth
+entrypoint: apps.leak.Leak075
+leak_types:
+  - WeakHashMap Misuse
+description: "WeakHashMap Misuse: ключи сильно удерживаются в другом списке"
+expected_behavior: "записи никогда не вытесняются"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G2: рост WeakHashMap-записей"
+retention_mechanism: "ключи WeakHashMap сильно удерживаются в другом месте"
+classification_rationale: "записи никогда не вытесняются"
+combination: "single:WeakHashMapMisuse"
+parameters:
+  valueKiB: 64
+load:
+  base_rps: 60.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - WeakHashMapMisuse
+seed: 1275

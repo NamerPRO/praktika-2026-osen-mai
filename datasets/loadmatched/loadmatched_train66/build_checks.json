@@ -1,0 +1,36 @@
+{
+  "n_rows": 66,
+  "n_feature_columns": 943,
+  "label_counts": {
+    "1": 34,
+    "0": 32
+  },
+  "domain_label_counts": {
+    "heap_benign": 8,
+    "heap_leak": 12,
+    "metaspace_benign": 13,
+    "metaspace_leak": 11,
+    "native_benign": 11,
+    "native_leak": 11
+  },
+  "load_band_label_counts": {
+    "high_benign": 11,
+    "high_leak": 14,
+    "low_benign": 11,
+    "low_leak": 8,
+    "medium_benign": 10,
+    "medium_leak": 12
+  },
+  "waves": {
+    "col_absth_loadmatched_20261222_w04": 11,
+    "col_absth_loadmatched_20261222_w06": 11,
+    "col_absth_loadmatched_20261222_w05": 11,
+    "col_absth_loadmatched_20261222_w02": 9,
+    "col_absth_loadmatched_20261222_w03": 9,
+    "col_absth_loadmatched_20261222_w07": 8,
+    "col_absth_loadmatched_20261222_w01": 7
+  },
+  "frozen_test25_used": false,
+  "nan_fraction": 0.03407885857514702,
+  "elapsed_sec": 31.4
+}

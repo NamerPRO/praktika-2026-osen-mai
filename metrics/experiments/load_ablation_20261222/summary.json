@@ -1,0 +1,117 @@
+{
+  "experiment": "load_ablation_20261222",
+  "train": {
+    "n": 153,
+    "leak": 68,
+    "benign": 85
+  },
+  "tests": {
+    "old75": 75,
+    "absth90": 90,
+    "absth30": 30,
+    "reverse90": 90
+  },
+  "feature_sets": {
+    "ALL": 924,
+    "NO_LOAD": 860,
+    "NO_LOAD_GC": 708,
+    "RETENTION": 508,
+    "RETENTION_STRICT": 429,
+    "RETENTION_STRICT_LIF": 432,
+    "RETENTION_LIF": 519,
+    "RETENTION_LIF_MAIN": 511,
+    "LIF_ONLY": 11,
+    "LIF_MAIN_ONLY": 3
+  },
+  "n_models": 30,
+  "threshold": 0.5,
+  "n_boot": 2000,
+  "seed": 42,
+  "elapsed_sec": 59.1,
+  "best_by_test_set": {
+    "old75": {
+      "best_F1": {
+        "model_id": "RETENTION_logistic",
+        "F1": 0.96875,
+        "TPR": 0.9393939393939394,
+        "FPR": 0.0,
+        "Brier": 0.03644324318476491
+      },
+      "best_ROC_AUC": {
+        "model_id": "RETENTION_STRICT_LIF_logistic",
+        "ROC_AUC": 0.9985569985569985
+      },
+      "best_PR_AUC": {
+        "model_id": "RETENTION_STRICT_LIF_logistic",
+        "PR_AUC": 0.9981904607573056
+      },
+      "best_Brier": {
+        "model_id": "RETENTION_STRICT_LIF_logistic",
+        "Brier": 0.031922966231620525
+      }
+    },
+    "absth90": {
+      "best_F1": {
+        "model_id": "RETENTION_STRICT_LIF_catboost",
+        "F1": 0.8817204301075269,
+        "TPR": 0.9111111111111111,
+        "FPR": 0.15555555555555556,
+        "Brier": 0.17237573372016252
+      },
+      "best_ROC_AUC": {
+        "model_id": "ALL_catboost",
+        "ROC_AUC": 0.9881481481481481
+      },
+      "best_PR_AUC": {
+        "model_id": "ALL_catboost",
+        "PR_AUC": 0.9870901695484187
+      },
+      "best_Brier": {
+        "model_id": "RETENTION_catboost",
+        "Brier": 0.12233925776704119
+      }
+    },
+    "absth30": {
+      "best_F1": {
+        "model_id": "RETENTION_STRICT_LIF_catboost",
+        "F1": 0.8387096774193549,
+        "TPR": 0.8666666666666667,
+        "FPR": 0.2,
+        "Brier": 0.18625629784819367
+      },
+      "best_ROC_AUC": {
+        "model_id": "ALL_catboost",
+        "ROC_AUC": 0.9822222222222222
+      },
+      "best_PR_AUC": {
+        "model_id": "ALL_catboost",
+        "PR_AUC": 0.9814987789987789
+      },
+      "best_Brier": {
+        "model_id": "ALL_catboost",
+        "Brier": 0.12272302703389809
+      }
+    },
+    "reverse90": {
+      "best_F1": {
+        "model_id": "NO_LOAD_catboost",
+        "F1": 0.5161290322580645,
+        "TPR": 0.35555555555555557,
+        "FPR": 0.022222222222222223,
+        "Brier": 0.21915791031984394
+      },
+      "best_ROC_AUC": {
+        "model_id": "RETENTION_LIF_MAIN_catboost",
+        "ROC_AUC": 0.9037037037037037
+      },
+      "best_PR_AUC": {
+        "model_id": "RETENTION_LIF_MAIN_random_forest",
+        "PR_AUC": 0.9132654313616881
+      },
+      "best_Brier": {
+        "model_id": "RETENTION_STRICT_catboost",
+        "Brier": 0.21730150123273523
+      }
+    }
+  }
+}

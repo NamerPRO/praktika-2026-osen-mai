@@ -1,0 +1,25 @@
+scenario_id: LEAK_037
+scenario_type: leak
+scenario_class: heap_retention
+entrypoint: apps.leak.Leak037
+leak_types:
+  - Timer / SSE Leak
+description: "Timer / SSE Leak с крупными emitter"
+expected_behavior: "быстрый рост задолженности планировщика"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G1 + container: RAM растёт вместе с heap"
+retention_mechanism: "задача scheduleAtFixedRate никогда не отменяется"
+classification_rationale: "зомби-задача удерживает emitter и связанные объекты"
+combination: "single:TimerSseLeak"
+parameters:
+  payloadKiB: 512
+  periodMs: 500
+load:
+  base_rps: 50.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - TimerSseLeak
+seed: 629

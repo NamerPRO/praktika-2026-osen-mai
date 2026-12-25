@@ -1,0 +1,24 @@
+scenario_id: BENIGN_070
+scenario_type: benign
+scenario_class: benign_pool_normal
+entrypoint: apps.benign.Benign070
+leak_types:
+  []
+description: "Чтение/запись файла с корректным закрытием"
+expected_behavior: "дескрипторы не накапливаются"
+expected_memory_domain:
+  - native
+expected_growth_pattern: constant
+expected_detection_characteristics: "container: стабильно"
+retention_mechanism: "файловые каналы закрываются через try-with-resources"
+classification_rationale: "дескрипторы не накапливаются"
+combination: "single:FileRoundTrip"
+parameters:
+  chunkKiB: 16
+load:
+  base_rps: 60.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - FileRoundTrip
+seed: 2190

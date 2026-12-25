@@ -1,0 +1,25 @@
+scenario_id: LEAK_082
+scenario_type: leak
+scenario_class: heap_retention
+entrypoint: apps.leak.Leak082
+leak_types:
+  - Array Resize
+description: "Array Resize с крупным шагом роста"
+expected_behavior: "быстрый рост при высокой доле удерживаемых копий"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G1: крутой рост"
+retention_mechanism: "старые массивы при перевыделении удерживаются"
+classification_rationale: "исторические копии массива остаются достижимыми"
+combination: "single:ArrayResizeLeak"
+parameters:
+  growBytes: 262144
+  oldLimit: 50000
+load:
+  base_rps: 60.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - ArrayResizeLeak
+seed: 1394

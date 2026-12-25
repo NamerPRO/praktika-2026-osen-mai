@@ -1,0 +1,25 @@
+scenario_id: LEAK_032
+scenario_type: leak
+scenario_class: unbounded_growth
+entrypoint: apps.leak.Leak032
+leak_types:
+  - Cache Key Problems
+description: "Cache Key Problems: мутирующий ключ ломает равенство"
+expected_behavior: "кэш наполняется дубликатами, нужное значение не находится"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G2: рост числа объектов-ключей без роста попаданий"
+retention_mechanism: "мутирующий ключ ломает равенство, кэш наполняется дубликатами"
+classification_rationale: "нужное значение не находится, кэш бесконтрольно растёт"
+combination: "single:CacheKeyProblems"
+parameters:
+  bucket: 10000
+  valueKiB: 256
+load:
+  base_rps: 50.0
+  base_concurrency: 6.0
+profile: constant
+mechanisms:
+  - CacheKeyProblems
+seed: 544

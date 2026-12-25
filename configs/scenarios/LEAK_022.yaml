@@ -1,0 +1,24 @@
+scenario_id: LEAK_022
+scenario_type: leak
+scenario_class: thread_leak
+entrypoint: apps.leak.Leak022
+leak_types:
+  - Thread Leak
+description: "Thread Leak с большим числом потоков на запрос"
+expected_behavior: "быстрый рост числа потоков, риск исчерпания потоков хоста"
+expected_memory_domain:
+  - threads
+expected_growth_pattern: linear
+expected_detection_characteristics: "container telemetry: резкий рост threads и native memory"
+retention_mechanism: "пул потоков создаётся на запрос и не закрывается"
+classification_rationale: "рабочие потоки — GC roots, накапливаются без shutdown()"
+combination: "single:ThreadLeak"
+parameters:
+  threadsPerRequest: 8
+load:
+  base_rps: 10.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - ThreadLeak
+seed: 374

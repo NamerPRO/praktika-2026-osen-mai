@@ -1,0 +1,258 @@
+{
+  "old_source": "col_20261220_full_w01..w18 / dataset_228",
+  "old_split_method": "StratifiedGroupKFold(n_splits=3, shuffle=True, random_state=42) by mechanism_id, fold 0; BENIGN_100 (singleton mechanism) moved test->train",
+  "old_total": 228,
+  "old_train": {
+    "n": 153,
+    "leak": 68,
+    "benign": 85,
+    "sources": {
+      "old_catalog": 135,
+      "newtests_pkg": 7,
+      "nativemem_pkg": 6,
+      "metaspace_pkg": 5
+    },
+    "scenario_types": {
+      "benign": 74,
+      "leak": 68,
+      "non_leak_bounded": 5,
+      "resource_exhaustion": 4,
+      "non_leak_transient": 2
+    },
+    "n_mechanisms": 90,
+    "n_families": 24
+  },
+  "old_test": {
+    "n": 75,
+    "leak": 33,
+    "benign": 42,
+    "sources": {
+      "old_catalog": 65,
+      "metaspace_pkg": 4,
+      "nativemem_pkg": 3,
+      "newtests_pkg": 3
+    },
+    "scenario_types": {
+      "benign": 37,
+      "leak": 33,
+      "non_leak_transient": 5
+    },
+    "n_mechanisms": 44,
+    "n_families": 19
+  },
+  "old_train_test_mechanism_overlap": 0,
+  "moved_to_train": "BENIGN_100",
+  "absth_test_selection": {
+    "source": "col_absth_20261221_w01..w07 / ABSTH 90",
+    "seed": 20261222,
+    "method": "metadata-only greedy diversity (distinct scenario_class > growth_pattern > wave) 5 benign+5 leak per domain",
+    "n": 30,
+    "leak": 15,
+    "benign": 15,
+    "domains": {
+      "heap": 10,
+      "metaspace": 10,
+      "native": 10
+    },
+    "waves": {
+      "col_absth_20261221_w03": 6,
+      "col_absth_20261221_w01": 5,
+      "col_absth_20261221_w02": 4,
+      "col_absth_20261221_w04": 4,
+      "col_absth_20261221_w05": 4,
+      "col_absth_20261221_w07": 4,
+      "col_absth_20261221_w06": 3
+    },
+    "n_scenario_classes": 30,
+    "n_mechanisms": 25,
+    "strata": {
+      "heap_benign": {
+        "n": 5,
+        "sample_ids": [
+          "ABSTH_HEAP_BENIGN_11",
+          "ABSTH_HEAP_BENIGN_02",
+          "ABSTH_HEAP_BENIGN_05",
+          "ABSTH_HEAP_BENIGN_10",
+          "ABSTH_HEAP_BENIGN_04"
+        ],
+        "scenario_classes": [
+          "bounded_cyclic_key_map",
+          "bounded_lru_cache",
+          "soft_reference_cache",
+          "fixed_array_pool_reuse",
+          "bounded_fill_plateau"
+        ],
+        "growth_patterns": [
+          "ramp_then_plateau",
+          "plateau",
+          "sawtooth",
+          "constant",
+          "ramp_then_plateau"
+        ],
+        "waves": [
+          "col_absth_20261221_w02",
+          "col_absth_20261221_w01",
+          "col_absth_20261221_w02",
+          "col_absth_20261221_w02",
+          "col_absth_20261221_w02"
+        ]
+      },
+      "heap_leak": {
+        "n": 5,
+        "sample_ids": [
+          "ABSTH_HEAP_LEAK_12",
+          "ABSTH_HEAP_LEAK_11",
+          "ABSTH_HEAP_LEAK_09",
+          "ABSTH_HEAP_LEAK_15",
+          "ABSTH_HEAP_LEAK_08"
+        ],
+        "scenario_classes": [
+          "large_array_step_retention",
+          "accelerating_heap_retention",
+          "bursty_heap_retention",
+          "periodic_snapshot_step_retention",
+          "sawtooth_partial_release_net_positive"
+        ],
+        "growth_patterns": [
+          "linear",
+          "accelerating",
+          "bursty",
+          "stepwise",
+          "sawtooth"
+        ],
+        "waves": [
+          "col_absth_20261221_w03",
+          "col_absth_20261221_w03",
+          "col_absth_20261221_w03",
+          "col_absth_20261221_w03",
+          "col_absth_20261221_w03"
+        ]
+      },
+      "metaspace_benign": {
+        "n": 5,
+        "sample_ids": [
+          "ABSTH_META_BENIGN_05",
+          "ABSTH_META_BENIGN_09",
+          "ABSTH_META_BENIGN_10",
+          "ABSTH_META_BENIGN_03",
+          "ABSTH_META_BENIGN_02"
+        ],
+        "scenario_classes": [
+          "bounded_loader_warmup_large",
+          "stable_classes_high_churn",
+          "bounded_hidden_pool_rotation",
+          "bounded_hidden_warmup_large",
+          "bounded_hidden_warmup"
+        ],
+        "growth_patterns": [
+          "ramp_then_plateau",
+          "constant",
+          "sawtooth",
+          "ramp_then_plateau",
+          "ramp_then_plateau"
+        ],
+        "waves": [
+          "col_absth_20261221_w04",
+          "col_absth_20261221_w04",
+          "col_absth_20261221_w04",
+          "col_absth_20261221_w03",
+          "col_absth_20261221_w01"
+        ]
+      },
+      "metaspace_leak": {
+        "n": 5,
+        "sample_ids": [
+          "ABSTH_META_LEAK_14",
+          "ABSTH_META_LEAK_03",
+          "ABSTH_META_LEAK_15",
+          "ABSTH_META_LEAK_13",
+          "ABSTH_META_LEAK_01"
+        ],
+        "scenario_classes": [
+          "mixed_hidden_loader_metaspace_leak",
+          "delayed_metaspace_classloader_leak",
+          "bursty_metaspace_classloader_leak",
+          "accelerating_metaspace_hidden_leak",
+          "slow_metaspace_classloader_leak"
+        ],
+        "growth_patterns": [
+          "linear",
+          "delayed",
+          "bursty",
+          "accelerating",
+          "linear"
+        ],
+        "waves": [
+          "col_absth_20261221_w05",
+          "col_absth_20261221_w04",
+          "col_absth_20261221_w05",
+          "col_absth_20261221_w05",
+          "col_absth_20261221_w01"
+        ]
+      },
+      "native_benign": {
+        "n": 5,
+        "sample_ids": [
+          "ABSTH_NATIVE_BENIGN_11",
+          "ABSTH_NATIVE_BENIGN_03",
+          "ABSTH_NATIVE_BENIGN_02",
+          "ABSTH_NATIVE_BENIGN_06",
+          "ABSTH_NATIVE_BENIGN_08"
+        ],
+        "scenario_classes": [
+          "bounded_direct_refresh_48m",
+          "direct_pool_ramp_64m",
+          "fixed_direct_pool_96m",
+          "mapped_single_region_replace",
+          "direct_pool_ramp_72m"
+        ],
+        "growth_patterns": [
+          "plateau",
+          "ramp_then_plateau",
+          "constant",
+          "sawtooth",
+          "ramp_then_plateau"
+        ],
+        "waves": [
+          "col_absth_20261221_w06",
+          "col_absth_20261221_w05",
+          "col_absth_20261221_w01",
+          "col_absth_20261221_w06",
+          "col_absth_20261221_w06"
+        ]
+      },
+      "native_leak": {
+        "n": 5,
+        "sample_ids": [
+          "ABSTH_NATIVE_LEAK_06",
+          "ABSTH_NATIVE_LEAK_02",
+          "ABSTH_NATIVE_LEAK_13",
+          "ABSTH_NATIVE_LEAK_11",
+          "ABSTH_NATIVE_LEAK_07"
+        ],
+        "scenario_classes": [
+          "delayed_native_direct_leak",
+          "slow_native_direct_leak",
+          "slow_native_mapped_leak",
+          "bursty_native_direct_leak",
+          "growing_chunk_direct_leak"
+        ],
+        "growth_patterns": [
+          "delayed",
+          "linear",
+          "stepwise",
+          "bursty",
+          "accelerating"
+        ],
+        "waves": [
+          "col_absth_20261221_w07",
+          "col_absth_20261221_w01",
+          "col_absth_20261221_w07",
+          "col_absth_20261221_w07",
+          "col_absth_20261221_w07"
+        ]
+      }
+    }
+  },
+  "absth_in_training": false
+}

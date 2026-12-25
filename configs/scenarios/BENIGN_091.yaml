@@ -1,0 +1,27 @@
+scenario_id: BENIGN_091
+scenario_type: benign
+scenario_class: benign_stable
+entrypoint: apps.benign.Benign091
+leak_types:
+  []
+description: "Комбинация: снятие наблюдателей + отмена задач"
+expected_behavior: "захваченные объекты освобождаются"
+expected_memory_domain:
+  - heap
+  - threads
+expected_growth_pattern: constant
+expected_detection_characteristics: "стабильно"
+retention_mechanism: "наблюдатель подключается и снимается в том же запросе + периодические задачи корректно отменяются"
+classification_rationale: "захваченное состояние освобождается | число активных задач ограничено"
+combination: "ObserverListenerRemoved, TimerTaskCancelled"
+parameters:
+  stateKiB: 32
+  payloadKiB: 32
+load:
+  base_rps: 60.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - ObserverListenerRemoved
+  - TimerTaskCancelled
+seed: 2547

@@ -1,0 +1,25 @@
+scenario_id: BENIGN_061
+scenario_type: benign
+scenario_class: benign_streaming
+entrypoint: apps.benign.Benign061
+leak_types:
+  []
+description: "Скользящее окно фиксированного размера"
+expected_behavior: "окно ограничено, старое вытесняется"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: constant
+expected_detection_characteristics: "G1: стабильно"
+retention_mechanism: "скользящее окно на ArrayDeque фиксированного размера"
+classification_rationale: "окно ограничено, старое вытесняется"
+combination: "single:SlidingWindowDeque"
+parameters:
+  eventKiB: 4
+  maxWindow: 64
+load:
+  base_rps: 80.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - SlidingWindowDeque
+seed: 2037

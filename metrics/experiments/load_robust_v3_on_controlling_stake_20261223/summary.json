@@ -1,0 +1,299 @@
+{
+  "experiment": "loadproof_v3_on_controlling_stake_20261223",
+  "package": "CANDIDATE_FINAL_MODEL_1",
+  "models": [
+    "LOADPROOF_V3__catboost",
+    "LOADPROOF_V3__random_forest"
+  ],
+  "selected_features": 336,
+  "threshold": 0.5,
+  "batches": {
+    "new_schema2_20261221": {
+      "batch": "col_controlling_stake_20261221",
+      "n": 50,
+      "n_leak": 25,
+      "n_benign": 25,
+      "schemaVersion_counts": {
+        "2": 50
+      },
+      "bundle_valid_counts": {
+        "True": 50
+      },
+      "invalid_reasons": [],
+      "globalStatus_counts": {
+        "OK": 50
+      },
+      "g1_status_counts": {
+        "INSUFFICIENT": 50
+      },
+      "fitted_counts": {
+        "True": 41,
+        "False": 9
+      },
+      "feature_nan_fraction_overall": 0.017857142857142856,
+      "rows_with_any_nan_selected": 50,
+      "nan_features_n": 6,
+      "nan_features_top": {
+        "native_b_heap": 50,
+        "lif_live_yield_late_per_alloc": 50,
+        "lif_live_yield_persistence": 50,
+        "lif_late_slope": 50,
+        "lif_late_live_start_mib": 50,
+        "lif_late_live_end_mib": 50
+      }
+    },
+    "legacy_20261216": {
+      "batch": "controlling-stake",
+      "n": 50,
+      "n_leak": 25,
+      "n_benign": 25,
+      "schemaVersion_counts": {},
+      "bundle_valid_counts": {
+        "False": 50
+      },
+      "invalid_reasons": [
+        {
+          "sample_id": "CS_BENIGN_01",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_BENIGN_02",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_BENIGN_03",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_BENIGN_04",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_BENIGN_05",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_BENIGN_06",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_BENIGN_07",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_BENIGN_08",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_BENIGN_09",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_BENIGN_10",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_BENIGN_11",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_BENIGN_12",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_BENIGN_13",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_BENIGN_14",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_BENIGN_15",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_BENIGN_16",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_BENIGN_17",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_BENIGN_18",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_BENIGN_19",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_BENIGN_20",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_BENIGN_21",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_BENIGN_22",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_BENIGN_23",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_BENIGN_24",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_BENIGN_25",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_LEAK_01",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_LEAK_02",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_LEAK_03",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_LEAK_04",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_LEAK_05",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_LEAK_06",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_LEAK_07",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_LEAK_08",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_LEAK_09",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_LEAK_10",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_LEAK_11",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_LEAK_12",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_LEAK_13",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_LEAK_14",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_LEAK_15",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_LEAK_16",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_LEAK_17",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_LEAK_18",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_LEAK_19",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_LEAK_20",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_LEAK_21",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_LEAK_22",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_LEAK_23",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_LEAK_24",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        },
+        {
+          "sample_id": "CS_LEAK_25",
+          "invalid_reasons": "schemaVersion=None;empty_gcCollections"
+        }
+      ],
+      "globalStatus_counts": {
+        "OK": 50
+      },
+      "g1_status_counts": {
+        "VALID": 50
+      },
+      "fitted_counts": {
+        "True": 41,
+        "False": 9
+      },
+      "feature_nan_fraction_overall": 0.5446428571428571,
+      "rows_with_any_nan_selected": 50,
+      "nan_features_n": 183,
+      "nan_features_top": {
+        "cls_loaded_delta": 50,
+        "cls_loaded_early_med": 50,
+        "cls_loaded_end": 50,
+        "cls_loaded_late_delta": 50,
+        "cls_loaded_late_med": 50,
+        "cls_loaded_late_rel": 50,
+        "cls_loaded_max": 50,
+        "cls_loaded_min": 50,
+        "cls_loaded_n": 50,
+        "cls_loaded_range": 50,
+        "cls_loaded_slope_over_window": 50,
+        "cls_loaded_slope_per_min": 50,
+        "cls_loaded_slope_rel": 50,
+        "cls_loaded_start": 50,
+        "cls_loaded_std": 50,
+        "cls_total_delta": 50,
+        "cls_total_early_med": 50,
+        "cls_total_end": 50,
+        "cls_total_late_delta": 50,
+        "cls_total_late_med": 50,
+        "cls_total_late_rel": 50,
+        "cls_total_max": 50,
+        "cls_total_min": 50,
+        "cls_total_n": 50,
+        "cls_total_range": 50
+      }
+    }
+  },
+  "elapsed_sec": 44.4
+}

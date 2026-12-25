@@ -1,0 +1,25 @@
+scenario_id: LEAK_073
+scenario_type: leak
+scenario_class: unbounded_growth
+entrypoint: apps.leak.Leak073
+leak_types:
+  - Static Collection
+description: "Static Collection Growth: статический список с постоянным ростом"
+expected_behavior: "простой устойчивый рост структуры"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G1: рост; G2: кандидат — Object[] массива списка"
+retention_mechanism: "статическая коллекция с постоянным ростом"
+classification_rationale: "структура не имеет предела роста"
+combination: "single:StaticCollectionGrowth"
+parameters:
+  bytes: 4096
+  perRequest: 64
+load:
+  base_rps: 60.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - StaticCollectionGrowth
+seed: 1241

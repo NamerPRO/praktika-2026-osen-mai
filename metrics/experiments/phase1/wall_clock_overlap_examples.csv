@@ -1,0 +1,11 @@
+run_a,batch_a,run_b,batch_b
+BENIGN_001,benign_v10a_c01,BENIGN_002,benign_v10a_c01
+BENIGN_001,benign_v10a_c01,BENIGN_004,benign_v10a_c01
+BENIGN_001,benign_v10a_c01,BENIGN_003,benign_v10a_c01
+BENIGN_001,benign_v10a_c01,BENIGN_005,benign_v10a_c01
+BENIGN_001,benign_v10a_c01,BENIGN_006,benign_v10a_c01
+BENIGN_001,benign_v10a_c01,BENIGN_007,benign_v10a_c01
+BENIGN_001,benign_v10a_c01,BENIGN_008,benign_v10a_c01
+BENIGN_001,benign_v10a_c01,BENIGN_012,benign_v10a_c01
+BENIGN_001,benign_v10a_c01,BENIGN_009,benign_v10a_c01
+BENIGN_001,benign_v10a_c01,BENIGN_010,benign_v10a_c01

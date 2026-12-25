@@ -1,0 +1,26 @@
+scenario_id: LEAK_023
+scenario_type: leak
+scenario_class: unbounded_growth
+entrypoint: apps.leak.Leak023
+leak_types:
+  - Unbounded Async Queue
+description: "Unbounded Async Queue: производитель быстрее потребителя"
+expected_behavior: "крупные payload накапливаются в очереди"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G1: рост; G2: кандидат — byte[] payload"
+retention_mechanism: "неограниченная очередь задач удерживает крупные payload"
+classification_rationale: "производитель быстрее потребителя — очередь растёт"
+combination: "single:UnboundedAsyncQueue"
+parameters:
+  consumerFrac: 1.0
+  consumerMs: 75
+  payloadKiB: 32
+load:
+  base_rps: 30.0
+  base_concurrency: 2.0
+profile: constant
+mechanisms:
+  - UnboundedAsyncQueue
+seed: 391

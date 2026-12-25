@@ -1,0 +1,13 @@
+source_group,source_batch,label_name,n_windows
+benign_v10a,benign_v10a_c01,benign,13
+benign_v10a,benign_v10a_c02,benign,13
+benign_v10a,benign_v10a_c03,benign,13
+benign_v10a,benign_v10a_c04,benign,13
+benign_v10a,benign_v10a_c05,benign,13
+benign_v10a,benign_v10a_c06,benign,13
+benign_v10a,benign_v10a_c07,benign,13
+benign_v10a,benign_v10a_c08,benign,9
+controlling-stake,controlling-stake,benign,25
+controlling-stake,controlling-stake,leak,25
+newtests_full,newtests_full,benign,5
+newtests_full,newtests_full,leak,5

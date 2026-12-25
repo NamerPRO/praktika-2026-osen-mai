@@ -1,0 +1,24 @@
+scenario_id: LEAK_018
+scenario_type: non_leak_bounded
+scenario_class: bounded_context
+entrypoint: apps.leak.Leak018
+leak_types:
+  - ThreadLocal
+description: "ThreadLocal с отложенным проявлением"
+expected_behavior: "удержание контекста ограничено числом потоков пула — не неограниченная утечка"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G1: стабильный уровень; роста с запросами нет"
+retention_mechanism: "ThreadLocal не очищается на переиспользуемых потоках"
+classification_rationale: "контекст предыдущего запроса остаётся на потоке пула"
+combination: "single:ThreadLocalReused"
+parameters:
+  contextKiB: 64
+load:
+  base_rps: 100.0
+  base_concurrency: 8.0
+profile: delayed
+mechanisms:
+  - ThreadLocalReused
+seed: 306

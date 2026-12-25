@@ -1,0 +1,708 @@
+{
+  "n_expected": 150,
+  "n_found": 13,
+  "n_valid": 13,
+  "n_invalid": 137,
+  "missing_ids": [
+    "ABSTH_TRAIN_HEAP_BENIGN_01",
+    "ABSTH_TRAIN_HEAP_BENIGN_02",
+    "ABSTH_TRAIN_HEAP_BENIGN_03",
+    "ABSTH_TRAIN_HEAP_BENIGN_04",
+    "ABSTH_TRAIN_HEAP_BENIGN_05",
+    "ABSTH_TRAIN_HEAP_BENIGN_07",
+    "ABSTH_TRAIN_HEAP_BENIGN_08",
+    "ABSTH_TRAIN_HEAP_BENIGN_09",
+    "ABSTH_TRAIN_HEAP_BENIGN_10",
+    "ABSTH_TRAIN_HEAP_BENIGN_11",
+    "ABSTH_TRAIN_HEAP_BENIGN_12",
+    "ABSTH_TRAIN_HEAP_BENIGN_13",
+    "ABSTH_TRAIN_HEAP_BENIGN_14",
+    "ABSTH_TRAIN_HEAP_BENIGN_15",
+    "ABSTH_TRAIN_HEAP_BENIGN_16",
+    "ABSTH_TRAIN_HEAP_BENIGN_17",
+    "ABSTH_TRAIN_HEAP_BENIGN_18",
+    "ABSTH_TRAIN_HEAP_BENIGN_19",
+    "ABSTH_TRAIN_HEAP_BENIGN_20",
+    "ABSTH_TRAIN_HEAP_BENIGN_21",
+    "ABSTH_TRAIN_HEAP_BENIGN_23",
+    "ABSTH_TRAIN_HEAP_BENIGN_24",
+    "ABSTH_TRAIN_HEAP_BENIGN_25",
+    "ABSTH_TRAIN_HEAP_LEAK_01",
+    "ABSTH_TRAIN_HEAP_LEAK_02",
+    "ABSTH_TRAIN_HEAP_LEAK_03",
+    "ABSTH_TRAIN_HEAP_LEAK_04",
+    "ABSTH_TRAIN_HEAP_LEAK_05",
+    "ABSTH_TRAIN_HEAP_LEAK_06",
+    "ABSTH_TRAIN_HEAP_LEAK_07",
+    "ABSTH_TRAIN_HEAP_LEAK_08",
+    "ABSTH_TRAIN_HEAP_LEAK_10",
+    "ABSTH_TRAIN_HEAP_LEAK_11",
+    "ABSTH_TRAIN_HEAP_LEAK_12",
+    "ABSTH_TRAIN_HEAP_LEAK_13",
+    "ABSTH_TRAIN_HEAP_LEAK_14",
+    "ABSTH_TRAIN_HEAP_LEAK_15",
+    "ABSTH_TRAIN_HEAP_LEAK_16",
+    "ABSTH_TRAIN_HEAP_LEAK_17",
+    "ABSTH_TRAIN_HEAP_LEAK_18",
+    "ABSTH_TRAIN_HEAP_LEAK_20",
+    "ABSTH_TRAIN_HEAP_LEAK_21",
+    "ABSTH_TRAIN_HEAP_LEAK_22",
+    "ABSTH_TRAIN_HEAP_LEAK_23",
+    "ABSTH_TRAIN_HEAP_LEAK_24",
+    "ABSTH_TRAIN_HEAP_LEAK_25",
+    "ABSTH_TRAIN_METASPACE_BENIGN_01",
+    "ABSTH_TRAIN_METASPACE_BENIGN_02",
+    "ABSTH_TRAIN_METASPACE_BENIGN_03",
+    "ABSTH_TRAIN_METASPACE_BENIGN_04",
+    "ABSTH_TRAIN_METASPACE_BENIGN_05",
+    "ABSTH_TRAIN_METASPACE_BENIGN_07",
+    "ABSTH_TRAIN_METASPACE_BENIGN_08",
+    "ABSTH_TRAIN_METASPACE_BENIGN_09",
+    "ABSTH_TRAIN_METASPACE_BENIGN_10",
+    "ABSTH_TRAIN_METASPACE_BENIGN_11",
+    "ABSTH_TRAIN_METASPACE_BENIGN_12",
+    "ABSTH_TRAIN_METASPACE_BENIGN_13",
+    "ABSTH_TRAIN_METASPACE_BENIGN_14",
+    "ABSTH_TRAIN_METASPACE_BENIGN_16",
+    "ABSTH_TRAIN_METASPACE_BENIGN_17",
+    "ABSTH_TRAIN_METASPACE_BENIGN_18",
+    "ABSTH_TRAIN_METASPACE_BENIGN_19",
+    "ABSTH_TRAIN_METASPACE_BENIGN_20",
+    "ABSTH_TRAIN_METASPACE_BENIGN_21",
+    "ABSTH_TRAIN_METASPACE_BENIGN_23",
+    "ABSTH_TRAIN_METASPACE_BENIGN_24",
+    "ABSTH_TRAIN_METASPACE_BENIGN_25",
+    "ABSTH_TRAIN_METASPACE_LEAK_01",
+    "ABSTH_TRAIN_METASPACE_LEAK_02",
+    "ABSTH_TRAIN_METASPACE_LEAK_03",
+    "ABSTH_TRAIN_METASPACE_LEAK_04",
+    "ABSTH_TRAIN_METASPACE_LEAK_05",
+    "ABSTH_TRAIN_METASPACE_LEAK_06",
+    "ABSTH_TRAIN_METASPACE_LEAK_07",
+    "ABSTH_TRAIN_METASPACE_LEAK_08",
+    "ABSTH_TRAIN_METASPACE_LEAK_09",
+    "ABSTH_TRAIN_METASPACE_LEAK_10",
+    "ABSTH_TRAIN_METASPACE_LEAK_11",
+    "ABSTH_TRAIN_METASPACE_LEAK_12",
+    "ABSTH_TRAIN_METASPACE_LEAK_13",
+    "ABSTH_TRAIN_METASPACE_LEAK_15",
+    "ABSTH_TRAIN_METASPACE_LEAK_16",
+    "ABSTH_TRAIN_METASPACE_LEAK_17",
+    "ABSTH_TRAIN_METASPACE_LEAK_18",
+    "ABSTH_TRAIN_METASPACE_LEAK_19",
+    "ABSTH_TRAIN_METASPACE_LEAK_20",
+    "ABSTH_TRAIN_METASPACE_LEAK_21",
+    "ABSTH_TRAIN_METASPACE_LEAK_22",
+    "ABSTH_TRAIN_METASPACE_LEAK_23",
+    "ABSTH_TRAIN_METASPACE_LEAK_24",
+    "ABSTH_TRAIN_NATIVE_BENIGN_01",
+    "ABSTH_TRAIN_NATIVE_BENIGN_02",
+    "ABSTH_TRAIN_NATIVE_BENIGN_03",
+    "ABSTH_TRAIN_NATIVE_BENIGN_04",
+    "ABSTH_TRAIN_NATIVE_BENIGN_05",
+    "ABSTH_TRAIN_NATIVE_BENIGN_06",
+    "ABSTH_TRAIN_NATIVE_BENIGN_07",
+    "ABSTH_TRAIN_NATIVE_BENIGN_08",
+    "ABSTH_TRAIN_NATIVE_BENIGN_09",
+    "ABSTH_TRAIN_NATIVE_BENIGN_10",
+    "ABSTH_TRAIN_NATIVE_BENIGN_11",
+    "ABSTH_TRAIN_NATIVE_BENIGN_12",
+    "ABSTH_TRAIN_NATIVE_BENIGN_14",
+    "ABSTH_TRAIN_NATIVE_BENIGN_15",
+    "ABSTH_TRAIN_NATIVE_BENIGN_16",
+    "ABSTH_TRAIN_NATIVE_BENIGN_17",
+    "ABSTH_TRAIN_NATIVE_BENIGN_18",
+    "ABSTH_TRAIN_NATIVE_BENIGN_19",
+    "ABSTH_TRAIN_NATIVE_BENIGN_20",
+    "ABSTH_TRAIN_NATIVE_BENIGN_22",
+    "ABSTH_TRAIN_NATIVE_BENIGN_23",
+    "ABSTH_TRAIN_NATIVE_BENIGN_24",
+    "ABSTH_TRAIN_NATIVE_BENIGN_25",
+    "ABSTH_TRAIN_NATIVE_LEAK_01",
+    "ABSTH_TRAIN_NATIVE_LEAK_02",
+    "ABSTH_TRAIN_NATIVE_LEAK_04",
+    "ABSTH_TRAIN_NATIVE_LEAK_05",
+    "ABSTH_TRAIN_NATIVE_LEAK_07",
+    "ABSTH_TRAIN_NATIVE_LEAK_08",
+    "ABSTH_TRAIN_NATIVE_LEAK_09",
+    "ABSTH_TRAIN_NATIVE_LEAK_10",
+    "ABSTH_TRAIN_NATIVE_LEAK_11",
+    "ABSTH_TRAIN_NATIVE_LEAK_12",
+    "ABSTH_TRAIN_NATIVE_LEAK_13",
+    "ABSTH_TRAIN_NATIVE_LEAK_14",
+    "ABSTH_TRAIN_NATIVE_LEAK_15",
+    "ABSTH_TRAIN_NATIVE_LEAK_16",
+    "ABSTH_TRAIN_NATIVE_LEAK_17",
+    "ABSTH_TRAIN_NATIVE_LEAK_18",
+    "ABSTH_TRAIN_NATIVE_LEAK_19",
+    "ABSTH_TRAIN_NATIVE_LEAK_20",
+    "ABSTH_TRAIN_NATIVE_LEAK_21",
+    "ABSTH_TRAIN_NATIVE_LEAK_22",
+    "ABSTH_TRAIN_NATIVE_LEAK_23",
+    "ABSTH_TRAIN_NATIVE_LEAK_24",
+    "ABSTH_TRAIN_NATIVE_LEAK_25"
+  ],
+  "invalid": [
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_BENIGN_01",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_BENIGN_02",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_BENIGN_03",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_BENIGN_04",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_BENIGN_05",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_BENIGN_07",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_BENIGN_08",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_BENIGN_09",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_BENIGN_10",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_BENIGN_11",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_BENIGN_12",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_BENIGN_13",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_BENIGN_14",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_BENIGN_15",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_BENIGN_16",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_BENIGN_17",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_BENIGN_18",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_BENIGN_19",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_BENIGN_20",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_BENIGN_21",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_BENIGN_23",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_BENIGN_24",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_BENIGN_25",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_LEAK_01",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_LEAK_02",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_LEAK_03",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_LEAK_04",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_LEAK_05",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_LEAK_06",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_LEAK_07",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_LEAK_08",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_LEAK_10",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_LEAK_11",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_LEAK_12",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_LEAK_13",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_LEAK_14",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_LEAK_15",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_LEAK_16",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_LEAK_17",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_LEAK_18",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_LEAK_20",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_LEAK_21",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_LEAK_22",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_LEAK_23",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_LEAK_24",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_HEAP_LEAK_25",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_BENIGN_01",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_BENIGN_02",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_BENIGN_03",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_BENIGN_04",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_BENIGN_05",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_BENIGN_07",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_BENIGN_08",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_BENIGN_09",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_BENIGN_10",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_BENIGN_11",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_BENIGN_12",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_BENIGN_13",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_BENIGN_14",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_BENIGN_16",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_BENIGN_17",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_BENIGN_18",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_BENIGN_19",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_BENIGN_20",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_BENIGN_21",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_BENIGN_23",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_BENIGN_24",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_BENIGN_25",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_LEAK_01",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_LEAK_02",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_LEAK_03",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_LEAK_04",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_LEAK_05",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_LEAK_06",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_LEAK_07",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_LEAK_08",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_LEAK_09",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_LEAK_10",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_LEAK_11",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_LEAK_12",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_LEAK_13",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_LEAK_15",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_LEAK_16",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_LEAK_17",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_LEAK_18",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_LEAK_19",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_LEAK_20",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_LEAK_21",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_LEAK_22",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_LEAK_23",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_METASPACE_LEAK_24",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_BENIGN_01",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_BENIGN_02",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_BENIGN_03",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_BENIGN_04",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_BENIGN_05",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_BENIGN_06",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_BENIGN_07",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_BENIGN_08",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_BENIGN_09",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_BENIGN_10",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_BENIGN_11",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_BENIGN_12",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_BENIGN_14",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_BENIGN_15",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_BENIGN_16",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_BENIGN_17",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_BENIGN_18",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_BENIGN_19",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_BENIGN_20",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_BENIGN_22",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_BENIGN_23",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_BENIGN_24",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_BENIGN_25",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_LEAK_01",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_LEAK_02",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_LEAK_04",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_LEAK_05",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_LEAK_07",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_LEAK_08",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_LEAK_09",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_LEAK_10",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_LEAK_11",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_LEAK_12",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_LEAK_13",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_LEAK_14",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_LEAK_15",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_LEAK_16",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_LEAK_17",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_LEAK_18",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_LEAK_19",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_LEAK_20",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_LEAK_21",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_LEAK_22",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_LEAK_23",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_LEAK_24",
+      "invalid_reasons": "missing_bundle"
+    },
+    {
+      "sample_id": "ABSTH_TRAIN_NATIVE_LEAK_25",
+      "invalid_reasons": "missing_bundle"
+    }
+  ],
+  "schemaVersion_counts": {
+    "NaN": 137,
+    "2.0": 13
+  },
+  "duration_min": 1798.4089999198914,
+  "duration_max": 1799.6770000457764,
+  "request_errors_nonzero": 0,
+  "oom_count": 0,
+  "safety_stop_count": 0,
+  "peak_heap_mib_max": 334.4995422363281,
+  "ngc_new_min": 9.0,
+  "duplicate_ids": [],
+  "validity_note": "G1 status INSUFFICIENT/OLD_GEN/DEGENERATE is valid and never invalidates a run."
+}

@@ -1,0 +1,26 @@
+scenario_id: BENIGN_006
+scenario_type: benign
+scenario_class: benign_bounded_cache
+entrypoint: apps.benign.Benign006
+leak_types:
+  []
+description: "Ограниченный LRU-кэш: заполнение до ёмкости и стабилизация"
+expected_behavior: "рост до плато проектной ёмкости, затем без роста"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: fill_then_flat
+expected_detection_characteristics: "G1: рост в начале, затем плато; не утечка"
+retention_mechanism: "LRU-кэш с вытеснением по maximumSize"
+classification_rationale: "размер ограничен, память стабилизируется"
+combination: "single:BoundedLruCache"
+parameters:
+  keySpace: 20000
+  maxEntries: 4096
+  valueKiB: 32
+load:
+  base_rps: 60.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - BoundedLruCache
+seed: 1102

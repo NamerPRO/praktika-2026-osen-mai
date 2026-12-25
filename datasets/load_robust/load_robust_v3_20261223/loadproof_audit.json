@@ -1,0 +1,22 @@
+{
+  "selection_threshold_max_abs_spearman_W9": 0.25,
+  "n_features_total": 943,
+  "n_excluded_direct_load_block": 64,
+  "n_excluded_gc_density_block": 152,
+  "n_base_candidates": 727,
+  "n_selected": 336,
+  "selected_rho_91_median_max": 0.18484026481974747,
+  "selected_rho_91_max": 0.24983236974349027,
+  "selected_rho_syn_median_max": 0.15196706429307208,
+  "selected_rho_syn_max": 0.24774604781574447,
+  "selected_rho_combined_median_max": 0.2171895673320822,
+  "selected_rho_combined_max": 0.4838985330017829,
+  "adversarial_load_AUC_CV_within_91": 0.46135265700483097,
+  "adversarial_load_AUC_CV_within_synthetic_old153": 0.39993238674780257,
+  "adversarial_load_AUC_CV_pooled_within_corpus_balanced": 0.4884314903846154,
+  "direct_load_columns_in_selected": 0,
+  "gc_density_columns_in_selected": 0,
+  "inference_uses_W9": false,
+  "inference_uses_residualizer": false,
+  "inference_inputs": "only selected raw task features"
+}

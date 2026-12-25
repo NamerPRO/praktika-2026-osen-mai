@@ -1,0 +1,26 @@
+scenario_id: LEAK_024
+scenario_type: leak
+scenario_class: unbounded_growth
+entrypoint: apps.leak.Leak024
+leak_types:
+  - Unbounded Async Queue
+description: "Unbounded Async Queue с медленным потребителем"
+expected_behavior: "очередь растёт очень быстро"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G1: крутой наклон; queue depth растёт в телеметрии нагрузки"
+retention_mechanism: "неограниченная очередь задач удерживает крупные payload"
+classification_rationale: "производитель быстрее потребителя — очередь растёт"
+combination: "single:UnboundedAsyncQueue"
+parameters:
+  consumerFrac: 0.1667
+  consumerMs: 10
+  payloadBytes: 512
+load:
+  base_rps: 80.0
+  base_concurrency: 2.0
+profile: constant
+mechanisms:
+  - UnboundedAsyncQueue
+seed: 408

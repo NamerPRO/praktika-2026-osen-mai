@@ -1,0 +1,94 @@
+{
+  "dataset_summary": {
+    "release": "new_collection_20261220_no_m1b",
+    "n_rows": 228,
+    "n_features_all": 862,
+    "n_features_active": 845,
+    "excluded_features": [
+      "b_1",
+      "b_2",
+      "b_3",
+      "b_4",
+      "b_5",
+      "b_6",
+      "b_7",
+      "b_8"
+    ],
+    "n_features_excluded": 8,
+    "dropped_all_nan": [
+      "meta_metaLimit",
+      "meta_risk_b_global",
+      "meta_risk_b_recent",
+      "meta_risk_T_OOM_sec",
+      "meta_risk_V_diff",
+      "ms_max_mib",
+      "ms_headroom_frac_end",
+      "nmt_committed_last",
+      "nmt_reserved_last"
+    ],
+    "source_group_counts": {
+      "benign_pkg": 100,
+      "leak_pkg": 100,
+      "newtests_pkg": 10,
+      "metaspace_pkg": 9,
+      "nativemem_pkg": 9
+    },
+    "analysis_source_counts": {
+      "old_catalog": 200,
+      "newtests_pkg": 10,
+      "metaspace_pkg": 9,
+      "nativemem_pkg": 9
+    },
+    "scenario_type_counts": {
+      "benign": 111,
+      "leak": 101,
+      "non_leak_transient": 7,
+      "non_leak_bounded": 5,
+      "resource_exhaustion": 4
+    },
+    "label_counts": {
+      "0": 127,
+      "1": 101
+    },
+    "family_count": 26,
+    "mechanism_count": 134,
+    "nan_fraction_active": 0.008284023668639054
+  },
+  "threshold_info": {
+    "family": {
+      "catboost_fold0_best_iter": 20,
+      "catboost_fold1_best_iter": 20,
+      "catboost_fold2_best_iter": 32,
+      "catboost_fold3_best_iter": 109,
+      "catboost_fold4_best_iter": 52,
+      "random_forest_fold0_rf_estimators": 400,
+      "random_forest_fold1_rf_estimators": 400,
+      "random_forest_fold2_rf_estimators": 400,
+      "random_forest_fold3_rf_estimators": 400,
+      "random_forest_fold4_rf_estimators": 400
+    },
+    "mechanism": {
+      "catboost_fold0_best_iter": 20,
+      "catboost_fold1_best_iter": 20,
+      "catboost_fold2_best_iter": 75,
+      "catboost_fold3_best_iter": 130,
+      "catboost_fold4_best_iter": 20,
+      "random_forest_fold0_rf_estimators": 400,
+      "random_forest_fold1_rf_estimators": 400,
+      "random_forest_fold2_rf_estimators": 400,
+      "random_forest_fold3_rf_estimators": 400,
+      "random_forest_fold4_rf_estimators": 400
+    },
+    "loso": {
+      "catboost_fold0_best_iter": 20,
+      "catboost_fold1_best_iter": 20,
+      "catboost_fold2_best_iter": 66,
+      "catboost_fold3_best_iter": 121,
+      "random_forest_fold0_rf_estimators": 400,
+      "random_forest_fold1_rf_estimators": 400,
+      "random_forest_fold2_rf_estimators": 400,
+      "random_forest_fold3_rf_estimators": 400
+    }
+  },
+  "elapsed_sec": 50.6
+}

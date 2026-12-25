@@ -1,0 +1,110 @@
+{
+  "experiment": "precog_20261222",
+  "method": "population-trained Precog (paper: CPD + linear regression + historical trend thresholds)",
+  "views": [
+    "heap_pct",
+    "container_pct",
+    "oldgen_pct"
+  ],
+  "configs": {
+    "scaled_2520": {
+      "resample_s": 2.0,
+      "smooth_s": 15.0,
+      "min_trend_s": 120.0,
+      "critical_s": 2520.0,
+      "r2_min": 0.75,
+      "min_value": 0.0,
+      "min_sep_s": 60.0,
+      "cpd_z": 3.0,
+      "limit": 100.0
+    },
+    "paperC_7d": {
+      "resample_s": 5.0,
+      "smooth_s": 30.0,
+      "min_trend_s": 180.0,
+      "critical_s": 604800.0,
+      "r2_min": 0.75,
+      "min_value": 0.0,
+      "min_sep_s": 60.0,
+      "cpd_z": 3.0,
+      "limit": 100.0
+    }
+  },
+  "fit_sets": [
+    "benign153",
+    "all153"
+  ],
+  "train_sizes": {
+    "benign153": 85,
+    "all153": 153
+  },
+  "tests": {
+    "old75": 75,
+    "absth90": 90,
+    "absth30": 30,
+    "reverse90": 90
+  },
+  "threshold": "native Precog rule (anomalous window -> leak); score = max(slope_per_min*(duration/60)*r2) on candidates",
+  "n_boot": 2000,
+  "seed": 42,
+  "n_models": 24,
+  "best_by_test_set": {
+    "old75": {
+      "best_F1": {
+        "model_id": "PrecogTrainedF1__container_pct__paperC_7d",
+        "F1": 0.7246376811594203,
+        "TPR": 0.7575757575757576,
+        "FPR": 0.2619047619047619,
+        "ROC_AUC_score": 0.7251082251082251
+      },
+      "best_ROC": {
+        "model_id": "PrecogTrainedF1__oldgen_pct__paperC_7d",
+        "ROC_AUC_score": 0.7316017316017316,
+        "F1": 0.6785714285714286
+      }
+    },
+    "reverse90": {
+      "best_F1": {
+        "model_id": "PrecogTrainedF1__oldgen_pct__paperC_7d",
+        "F1": 0.5483870967741935,
+        "TPR": 0.37777777777777777,
+        "FPR": 0.0,
+        "ROC_AUC_score": 0.7
+      },
+      "best_ROC": {
+        "model_id": "PrecogTrainedF1__oldgen_pct__paperC_7d",
+        "ROC_AUC_score": 0.7,
+        "F1": 0.5483870967741935
+      }
+    },
+    "absth90": {
+      "best_F1": {
+        "model_id": "PrecogTrainedF1__container_pct__scaled_2520",
+        "F1": 0.676470588235294,
+        "TPR": 0.5111111111111111,
+        "FPR": 0.0,
+        "ROC_AUC_score": 0.7555555555555555
+      },
+      "best_ROC": {
+        "model_id": "Precog__heap_pct__scaled_2520__benign153",
+        "ROC_AUC_score": 0.7555555555555555,
+        "F1": 0.0
+      }
+    },
+    "absth30": {
+      "best_F1": {
+        "model_id": "PrecogTrainedF1__container_pct__scaled_2520",
+        "F1": 0.6956521739130436,
+        "TPR": 0.5333333333333333,
+        "FPR": 0.0,
+        "ROC_AUC_score": 0.7666666666666666
+      },
+      "best_ROC": {
+        "model_id": "Precog__heap_pct__scaled_2520__benign153",
+        "ROC_AUC_score": 0.7666666666666666,
+        "F1": 0.0
+      }
+    }
+  },
+  "elapsed_sec": 21.2
+}

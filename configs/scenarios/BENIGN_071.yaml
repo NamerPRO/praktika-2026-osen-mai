@@ -1,0 +1,24 @@
+scenario_id: BENIGN_071
+scenario_type: benign
+scenario_class: benign_pool_normal
+entrypoint: apps.benign.Benign071
+leak_types:
+  []
+description: "Файловые операции с крупными чанками"
+expected_behavior: "стабильный объём буферов"
+expected_memory_domain:
+  - native
+expected_growth_pattern: constant
+expected_detection_characteristics: "стабильно"
+retention_mechanism: "файловые каналы закрываются через try-with-resources"
+classification_rationale: "дескрипторы не накапливаются"
+combination: "single:FileRoundTrip"
+parameters:
+  chunkKiB: 256
+load:
+  base_rps: 40.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - FileRoundTrip
+seed: 2207

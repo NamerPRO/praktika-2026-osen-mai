@@ -1,0 +1,28 @@
+scenario_id: BENIGN_090
+scenario_type: benign
+scenario_class: benign_streaming
+entrypoint: apps.benign.Benign090
+leak_types:
+  []
+description: "Комбинация: батчи + churn"
+expected_behavior: "высокий темп аллокаций при ограниченном live set"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: fill_then_flat
+expected_detection_characteristics: "стабильно"
+retention_mechanism: "пакетная обработка с периодической очисткой + циклы интенсивных аллокаций с молодыми объектами"
+classification_rationale: "объём ограничен размером пакета | высокий темп аллокаций, но не рост live set"
+combination: "BatchProcessingClear, AllocationChurn"
+parameters:
+  batchSize: 48000
+  itemKiB: 1
+  objectBytes: 1024
+  objects: 500
+load:
+  base_rps: 60.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - BatchProcessingClear
+  - AllocationChurn
+seed: 2530

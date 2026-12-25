@@ -1,0 +1,39 @@
+{
+  "n_rows": 91,
+  "n_feature_columns": 943,
+  "label_counts": {
+    "1": 47,
+    "0": 44
+  },
+  "domain_label_counts": {
+    "heap_benign": 14,
+    "heap_leak": 16,
+    "metaspace_benign": 16,
+    "metaspace_leak": 15,
+    "native_benign": 14,
+    "native_leak": 16
+  },
+  "load_band_label_counts": {
+    "high_benign": 17,
+    "high_leak": 18,
+    "low_benign": 15,
+    "low_leak": 13,
+    "medium_benign": 12,
+    "medium_leak": 16
+  },
+  "manifest_split_counts": {
+    "train": 66,
+    "test": 25
+  },
+  "waves": {
+    "col_absth_loadmatched_20261222_w04": 13,
+    "col_absth_loadmatched_20261222_w01": 13,
+    "col_absth_loadmatched_20261222_w05": 13,
+    "col_absth_loadmatched_20261222_w07": 13,
+    "col_absth_loadmatched_20261222_w06": 13,
+    "col_absth_loadmatched_20261222_w02": 13,
+    "col_absth_loadmatched_20261222_w03": 13
+  },
+  "nan_fraction": 0.034050784846118884,
+  "elapsed_sec": 22.9
+}

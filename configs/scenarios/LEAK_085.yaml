@@ -1,0 +1,25 @@
+scenario_id: LEAK_085
+scenario_type: leak
+scenario_class: unbounded_growth
+entrypoint: apps.leak.Leak085
+leak_types:
+  - Properties Growth
+description: "Properties Growth: долгоживущий Properties растёт"
+expected_behavior: "структура растёт неограниченно"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G2: кандидат — Hashtable$Node"
+retention_mechanism: "долгоживущий Properties с постоянным добавлением ключей"
+classification_rationale: "структура растёт неограниченно"
+combination: "single:PropertiesGrowth"
+parameters:
+  perRequest: 200
+  valueChars: 512
+load:
+  base_rps: 50.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - PropertiesGrowth
+seed: 1445

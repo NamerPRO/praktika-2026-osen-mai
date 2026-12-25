@@ -1,0 +1,29 @@
+scenario_id: BENIGN_100
+scenario_type: benign
+scenario_class: benign_streaming
+entrypoint: apps.benign.Benign100
+leak_types:
+  []
+description: "Комбинация: батчи + очередь + валидация входа"
+expected_behavior: "все структуры ограничены"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: fill_then_flat
+expected_detection_characteristics: "стабильно"
+retention_mechanism: "пакетная обработка с периодической очисткой + ограниченная очередь с back-pressure + слишком большой вход отклоняется до обработки"
+classification_rationale: "объём ограничен размером пакета | глубина очереди не превышает ёмкость | объём памяти ограничен валидацией"
+combination: "BatchProcessingClear, BoundedQueue, InputValidated"
+parameters:
+  batchSize: 48000
+  itemKiB: 2
+  payloadKiB: 16
+  maxInputKiB: 128
+load:
+  base_rps: 70.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - BatchProcessingClear
+  - BoundedQueue
+  - InputValidated
+seed: 2700

@@ -1,0 +1,255 @@
+{
+  "n_scenarios": 200,
+  "labels": {
+    "leak": 100,
+    "benign": 100
+  },
+  "families": {
+    "leak_linear": 15,
+    "benign_stable_jitter": 15,
+    "leak_accelerating_piecewise": 12,
+    "benign_bounded_cache_fill_plateau": 12,
+    "leak_stepwise_batches": 10,
+    "leak_delayed": 10,
+    "leak_multiphase": 10,
+    "leak_sawtooth_net": 10,
+    "leak_with_outliers": 10,
+    "benign_warmup_then_stable": 10,
+    "benign_periodic_working_set": 10,
+    "benign_sawtooth_batch_clear": 10,
+    "benign_bounded_cache_outliers": 10,
+    "benign_oscillation_plateau": 9,
+    "leak_decelerating_piecewise": 8,
+    "leak_bursty_steps": 8,
+    "benign_fill_plateau_release": 8,
+    "benign_temp_spike_release": 8,
+    "benign_load_step_plateaus": 8,
+    "leak_exponential_saturation": 7
+  },
+  "proof_programs_total": 200,
+  "proof_programs_verified": 200,
+  "all_proofs_verified": true,
+  "segmentation_config": {
+    "tukey_c_frac": 0.1,
+    "tukey_c_floor_mib": 0.5,
+    "penalty_frac_cap": 1.0,
+    "penalty_floor_mib2": 0.1,
+    "min_size": 3,
+    "min_duration_frac": 0.08,
+    "dense_median_dt_min": 0.5,
+    "dense_n_threshold": 60,
+    "oscillation_min_amplitude_mib": 5.0,
+    "oscillation_min_state_frac": 0.05,
+    "oscillation_min_transitions": 4,
+    "oscillation_center_penalty_frac": 0.4
+  },
+  "recovery_overall": {
+    "mean_ARI": 0.8913576124111683,
+    "mean_boundary_F1_pm1": 0.98,
+    "fraction_exact_boundaries": 0.96,
+    "mean_abs_slope_error": 0.05466472134707088
+  },
+  "recovery_by_family": [
+    {
+      "family": "benign_bounded_cache_fill_plateau",
+      "n": 12,
+      "mean_ARI": 0.799669506892228,
+      "mean_boundary_F1_pm1": 1.0,
+      "frac_exact_boundaries": 1.0,
+      "mean_true_K": 2.0,
+      "mean_pred_K": 2.0,
+      "mean_abs_slope_error": 0.009624165023989514
+    },
+    {
+      "family": "benign_bounded_cache_outliers",
+      "n": 10,
+      "mean_ARI": 0.8212172053335994,
+      "mean_boundary_F1_pm1": 0.9,
+      "frac_exact_boundaries": 0.9,
+      "mean_true_K": 2.0,
+      "mean_pred_K": 2.0,
+      "mean_abs_slope_error": 0.03744217524985373
+    },
+    {
+      "family": "benign_fill_plateau_release",
+      "n": 8,
+      "mean_ARI": 0.8494126404150578,
+      "mean_boundary_F1_pm1": 1.0,
+      "frac_exact_boundaries": 1.0,
+      "mean_true_K": 3.0,
+      "mean_pred_K": 3.0,
+      "mean_abs_slope_error": 0.014508107452961001
+    },
+    {
+      "family": "benign_load_step_plateaus",
+      "n": 8,
+      "mean_ARI": 1.0,
+      "mean_boundary_F1_pm1": 1.0,
+      "frac_exact_boundaries": 1.0,
+      "mean_true_K": 3.0,
+      "mean_pred_K": 3.0,
+      "mean_abs_slope_error": 0.00760932506770261
+    },
+    {
+      "family": "benign_oscillation_plateau",
+      "n": 9,
+      "mean_ARI": 1.0,
+      "mean_boundary_F1_pm1": 1.0,
+      "frac_exact_boundaries": 1.0,
+      "mean_true_K": 1.0,
+      "mean_pred_K": 1.0,
+      "mean_abs_slope_error": NaN
+    },
+    {
+      "family": "benign_periodic_working_set",
+      "n": 10,
+      "mean_ARI": 0.951388888888889,
+      "mean_boundary_F1_pm1": 1.0,
+      "frac_exact_boundaries": 1.0,
+      "mean_true_K": 4.0,
+      "mean_pred_K": 4.0,
+      "mean_abs_slope_error": 0.008520706560175551
+    },
+    {
+      "family": "benign_sawtooth_batch_clear",
+      "n": 10,
+      "mean_ARI": 1.0,
+      "mean_boundary_F1_pm1": 1.0,
+      "frac_exact_boundaries": 1.0,
+      "mean_true_K": 2.6,
+      "mean_pred_K": 2.6,
+      "mean_abs_slope_error": 0.004846703421006896
+    },
+    {
+      "family": "benign_stable_jitter",
+      "n": 15,
+      "mean_ARI": 1.0,
+      "mean_boundary_F1_pm1": 1.0,
+      "frac_exact_boundaries": 1.0,
+      "mean_true_K": 1.0,
+      "mean_pred_K": 1.0,
+      "mean_abs_slope_error": 0.017724924119945196
+    },
+    {
+      "family": "benign_temp_spike_release",
+      "n": 8,
+      "mean_ARI": 1.0,
+      "mean_boundary_F1_pm1": 1.0,
+      "frac_exact_boundaries": 1.0,
+      "mean_true_K": 3.0,
+      "mean_pred_K": 3.0,
+      "mean_abs_slope_error": 0.00906824197836578
+    },
+    {
+      "family": "benign_warmup_then_stable",
+      "n": 10,
+      "mean_ARI": 0.7375653323774645,
+      "mean_boundary_F1_pm1": 0.9,
+      "frac_exact_boundaries": 0.9,
+      "mean_true_K": 2.0,
+      "mean_pred_K": 1.9,
+      "mean_abs_slope_error": 0.14772094332880376
+    },
+    {
+      "family": "leak_accelerating_piecewise",
+      "n": 12,
+      "mean_ARI": 0.7284129380765515,
+      "mean_boundary_F1_pm1": 0.9166666666666666,
+      "frac_exact_boundaries": 0.75,
+      "mean_true_K": 3.0,
+      "mean_pred_K": 2.75,
+      "mean_abs_slope_error": 0.10326865699805754
+    },
+    {
+      "family": "leak_bursty_steps",
+      "n": 8,
+      "mean_ARI": 1.0,
+      "mean_boundary_F1_pm1": 1.0,
+      "frac_exact_boundaries": 1.0,
+      "mean_true_K": 3.875,
+      "mean_pred_K": 3.875,
+      "mean_abs_slope_error": 0.009324414011843685
+    },
+    {
+      "family": "leak_decelerating_piecewise",
+      "n": 8,
+      "mean_ARI": 0.7888344690045425,
+      "mean_boundary_F1_pm1": 1.0,
+      "frac_exact_boundaries": 1.0,
+      "mean_true_K": 3.0,
+      "mean_pred_K": 3.0,
+      "mean_abs_slope_error": 0.008793388949277834
+    },
+    {
+      "family": "leak_delayed",
+      "n": 10,
+      "mean_ARI": 0.9219036697247706,
+      "mean_boundary_F1_pm1": 1.0,
+      "frac_exact_boundaries": 1.0,
+      "mean_true_K": 2.0,
+      "mean_pred_K": 2.0,
+      "mean_abs_slope_error": 0.009266254457241918
+    },
+    {
+      "family": "leak_exponential_saturation",
+      "n": 7,
+      "mean_ARI": 0.8059659720939186,
+      "mean_boundary_F1_pm1": 1.0,
+      "frac_exact_boundaries": 1.0,
+      "mean_true_K": 3.0,
+      "mean_pred_K": 3.0,
+      "mean_abs_slope_error": 0.010380965714695323
+    },
+    {
+      "family": "leak_linear",
+      "n": 15,
+      "mean_ARI": 1.0,
+      "mean_boundary_F1_pm1": 1.0,
+      "frac_exact_boundaries": 1.0,
+      "mean_true_K": 1.0,
+      "mean_pred_K": 1.0,
+      "mean_abs_slope_error": 0.0015748277658817144
+    },
+    {
+      "family": "leak_multiphase",
+      "n": 10,
+      "mean_ARI": 0.8264470952107361,
+      "mean_boundary_F1_pm1": 0.9666666666666666,
+      "frac_exact_boundaries": 0.9,
+      "mean_true_K": 3.0,
+      "mean_pred_K": 2.9,
+      "mean_abs_slope_error": 0.02988083722988997
+    },
+    {
+      "family": "leak_sawtooth_net",
+      "n": 10,
+      "mean_ARI": 0.7759840129103951,
+      "mean_boundary_F1_pm1": 1.0,
+      "frac_exact_boundaries": 1.0,
+      "mean_true_K": 3.4,
+      "mean_pred_K": 3.4,
+      "mean_abs_slope_error": 0.582335418417265
+    },
+    {
+      "family": "leak_stepwise_batches",
+      "n": 10,
+      "mean_ARI": 1.0,
+      "mean_boundary_F1_pm1": 1.0,
+      "frac_exact_boundaries": 1.0,
+      "mean_true_K": 3.0,
+      "mean_pred_K": 3.0,
+      "mean_abs_slope_error": 0.007344443981048221
+    },
+    {
+      "family": "leak_with_outliers",
+      "n": 10,
+      "mean_ARI": 0.7841732418135494,
+      "mean_boundary_F1_pm1": 0.9333333333333333,
+      "frac_exact_boundaries": 0.8,
+      "mean_true_K": 2.0,
+      "mean_pred_K": 2.2,
+      "mean_abs_slope_error": 0.005608222860164413
+    }
+  ],
+  "runtime_s": 279.40872526168823
+}

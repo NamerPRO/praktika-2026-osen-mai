@@ -1,0 +1,149 @@
+{
+  "release": "CANDIDATE_FINAL_MODEL_3",
+  "author": "Авдиянц Петр Станиславович, группа М8О-206СВ-25",
+  "date": "2026-12-25",
+  "feature_set": "HH12",
+  "n_features": 12,
+  "composition": "10 signals from the HeapHero article + 2 non-heap analogies (metaspace, offheap residual)",
+  "core10": [
+    "hh_heap_velocity_norm_per_min",
+    "hh_heap_stochastic_dev_frac",
+    "hh_alloc_rate_mean_norm_per_min",
+    "hh_alloc_spike_ratio_q99_q50",
+    "hh_gc_pause_max_ms",
+    "hh_gc_pause_share",
+    "hh_gc_recovery_efficiency_mean",
+    "hh_postgc_old_baseline_slope_mib_per_cycle",
+    "hh_oldgen_promotion_velocity_mean_mib_per_min",
+    "hh_thread_count_slope_per_min"
+  ],
+  "analogy2": [
+    "hh_metaspace_velocity_mib_per_min",
+    "hh_offheap_residual_slope_mib_per_min"
+  ],
+  "notation": {
+    "H": "heap.heapUsedMiB",
+    "Hmax": "median of heap.heapMaxMiB (512 MiB in the corpora)",
+    "A": "allocRate.mibps",
+    "T": "recording.durationSec (about 1800 s)",
+    "R": "container.rssMiB",
+    "NH": "heap.nonHeapUsedMiB",
+    "MS": "metaspace.usedMiB",
+    "TT": "thread count from heap.threadCount (or threads.threadCount)",
+    "eta": "(H_before - H_after) / (H_before + eps) for a Before/After GC pair",
+    "P": "(O_before_i - O_after_{i-1}) / ((t_before_i - t_after_{i-1}) / 60) between consecutive GC pairs",
+    "beta_t": "OLS slope over time in minutes",
+    "beta_i": "OLS slope over GC cycle index",
+    "sigma": "standard deviation with ddof=0",
+    "Qp": "p-th percentile with linear interpolation",
+    "eps": "1e-9 guard"
+  },
+  "features": [
+    {
+      "name": "hh_heap_velocity_norm_per_min",
+      "block": "CORE10",
+      "source_signal": "Heap usage trend / Heap Velocity Vector",
+      "formula": "beta_t(H / Hmax)",
+      "units": "Xmx fraction per minute",
+      "description": "OLS slope of the heap utilization fraction over the 30-minute window."
+    },
+    {
+      "name": "hh_heap_stochastic_dev_frac",
+      "block": "CORE10",
+      "source_signal": "Stochastic Deviation",
+      "formula": "sigma(H / Hmax)",
+      "units": "dimensionless",
+      "description": "Standard deviation of the heap utilization fraction."
+    },
+    {
+      "name": "hh_alloc_rate_mean_norm_per_min",
+      "block": "CORE10",
+      "source_signal": "Allocation rate",
+      "formula": "mean(A) * 60 / (Hmax + eps)",
+      "units": "Xmx fraction per minute",
+      "description": "Mean allocation rate normalized by heap capacity."
+    },
+    {
+      "name": "hh_alloc_spike_ratio_q99_q50",
+      "block": "CORE10",
+      "source_signal": "Allocation Spikes",
+      "formula": "Q0.99(A) / (median(A) + eps)",
+      "units": "dimensionless",
+      "description": "Robust burst ratio; the literal count above the own-window p95 is about 5 percent of points by construction and is not discriminative."
+    },
+    {
+      "name": "hh_gc_pause_max_ms",
+      "block": "CORE10",
+      "source_signal": "GC pause time / Peak Latency ms",
+      "formula": "1000 * max(longestPauseSec over gcCollections); fallback pauses[*].durationSec",
+      "units": "ms",
+      "description": "Maximum GC pause duration in the window."
+    },
+    {
+      "name": "hh_gc_pause_share",
+      "block": "CORE10",
+      "source_signal": "GC pause time / throughput",
+      "formula": "sum(pauseSec) / T",
+      "units": "fraction of window time",
+      "description": "Share of observation time spent in GC pauses; complement is GC throughput."
+    },
+    {
+      "name": "hh_gc_recovery_efficiency_mean",
+      "block": "CORE10",
+      "source_signal": "GC recovery efficiency",
+      "formula": "mean_i((H_before_i - H_after_i) / (H_before_i + eps))",
+      "units": "dimensionless",
+      "description": "Mean fraction of heap reclaimed per Before/After GC pair."
+    },
+    {
+      "name": "hh_postgc_old_baseline_slope_mib_per_cycle",
+      "block": "CORE10",
+      "source_signal": "Old Gen occupancy / post-GC baseline",
+      "formula": "beta_i(O_after_i)",
+      "units": "MiB per GC cycle",
+      "description": "OLS slope of the old generation used memory immediately after GC."
+    },
+    {
+      "name": "hh_oldgen_promotion_velocity_mean_mib_per_min",
+      "block": "CORE10",
+      "source_signal": "Old Gen Promotion Velocity",
+      "formula": "mean(P_i), P_i = (O_before_i - O_after_{i-1}) / ((t_before_i - t_after_{i-1}) / 60)",
+      "units": "MiB per minute",
+      "description": "Mean old generation accumulation rate between consecutive GC cycles."
+    },
+    {
+      "name": "hh_thread_count_slope_per_min",
+      "block": "CORE10",
+      "source_signal": "Thread count",
+      "formula": "beta_t(TT)",
+      "units": "threads per minute",
+      "description": "OLS slope of the thread count series."
+    },
+    {
+      "name": "hh_metaspace_velocity_mib_per_min",
+      "block": "ANALOGY2",
+      "source_signal": "Non-heap analogy: Metaspace",
+      "formula": "beta_t(MS)",
+      "units": "MiB per minute",
+      "description": "OLS slope of metaspace used memory."
+    },
+    {
+      "name": "hh_offheap_residual_slope_mib_per_min",
+      "block": "ANALOGY2",
+      "source_signal": "Non-heap analogy: native/direct/thread stacks",
+      "formula": "beta_t(Off), Off(t) = R(t) - H(t) - NH(t) interpolated to timestamps of R",
+      "units": "MiB per minute",
+      "description": "OLS slope of the process/container RSS residual outside heap and non-heap."
+    }
+  ],
+  "sources": [
+    "https://blog.heaphero.io/ai-driven-oom-prediction",
+    "https://blog.heaphero.io/predicting-outofmemoryerrors-gc-trends",
+    "https://blog.heaphero.io/types-of-outofmemoryerror",
+    "https://blog.heaphero.io/java-off-heap-memory-leak",
+    "https://blog.heaphero.io/java-native-memory-leak-troubleshooting",
+    "https://blog.heaphero.io/java-outofmemoryerror-metaspace",
+    "https://blog.heaphero.io/java-outofmemoryerror-direct-buffer-memory",
+    "https://blog.heaphero.io/stackoverflowerror-vs-oom-native-threads"
+  ]
+}

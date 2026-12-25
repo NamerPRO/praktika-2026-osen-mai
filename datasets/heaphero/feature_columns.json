@@ -1,0 +1,36 @@
+{
+  "release": "HEAPHERO_COMPACT_20261225",
+  "n_features_core10": 10,
+  "n_features_total12": 12,
+  "core10": [
+    "hh_heap_velocity_norm_per_min",
+    "hh_heap_stochastic_dev_frac",
+    "hh_alloc_rate_mean_norm_per_min",
+    "hh_alloc_spike_ratio_q99_q50",
+    "hh_gc_pause_max_ms",
+    "hh_gc_pause_share",
+    "hh_gc_recovery_efficiency_mean",
+    "hh_postgc_old_baseline_slope_mib_per_cycle",
+    "hh_oldgen_promotion_velocity_mean_mib_per_min",
+    "hh_thread_count_slope_per_min"
+  ],
+  "analogy2": [
+    "hh_metaspace_velocity_mib_per_min",
+    "hh_offheap_residual_slope_mib_per_min"
+  ],
+  "columns": [
+    "hh_heap_velocity_norm_per_min",
+    "hh_heap_stochastic_dev_frac",
+    "hh_alloc_rate_mean_norm_per_min",
+    "hh_alloc_spike_ratio_q99_q50",
+    "hh_gc_pause_max_ms",
+    "hh_gc_pause_share",
+    "hh_gc_recovery_efficiency_mean",
+    "hh_postgc_old_baseline_slope_mib_per_cycle",
+    "hh_oldgen_promotion_velocity_mean_mib_per_min",
+    "hh_thread_count_slope_per_min",
+    "hh_metaspace_velocity_mib_per_min",
+    "hh_offheap_residual_slope_mib_per_min"
+  ],
+  "note": "10 article-derived signals + 2 non-heap analogies (metaspace, native/offheap residual)."
+}

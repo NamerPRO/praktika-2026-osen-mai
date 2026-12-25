@@ -1,0 +1,24 @@
+scenario_id: LEAK_013
+scenario_type: leak
+scenario_class: heap_retention
+entrypoint: apps.leak.Leak013
+leak_types:
+  - XML DOM Nodes
+description: "XML DOM Nodes с периодической нагрузкой"
+expected_behavior: "пилообразный рост с общим положительным трендом"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: periodic
+expected_detection_characteristics: "G1: тренд на фоне периодичности"
+retention_mechanism: "узел DOM держит родительский Document целиком"
+classification_rationale: "сохранение Node удерживает всё дерево"
+combination: "single:XmlDomNodes"
+parameters:
+  nodesPerRequest: 20
+load:
+  base_rps: 60.0
+  base_concurrency: 4.0
+profile: periodic
+mechanisms:
+  - XmlDomNodes
+seed: 221

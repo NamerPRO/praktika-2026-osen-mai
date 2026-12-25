@@ -1,0 +1,25 @@
+scenario_id: LEAK_055
+scenario_type: leak
+scenario_class: offheap_accumulation
+entrypoint: apps.leak.Leak055
+leak_types:
+  - Mapped ByteBuffer
+description: "Mapped Byte Buffer: отображаемый регион удерживается ссылкой"
+expected_behavior: "mapped memory растёт, heap стабилен"
+expected_memory_domain:
+  - offheap
+  - native
+expected_growth_pattern: linear
+expected_detection_characteristics: "container + BufferPool mapped: рост вне кучи"
+retention_mechanism: "MappedByteBuffer удерживается ссылкой"
+classification_rationale: "отображаемая память остаётся занятой"
+combination: "single:MappedBufferLeak"
+parameters:
+  mapMiB: 8
+load:
+  base_rps: 30.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - MappedBufferLeak
+seed: 935

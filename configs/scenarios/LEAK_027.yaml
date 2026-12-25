@@ -1,0 +1,25 @@
+scenario_id: LEAK_027
+scenario_type: resource_exhaustion
+scenario_class: resource_exhaustion
+entrypoint: apps.leak.Leak027
+leak_types:
+  - Thread Starvation
+description: "Thread Starvation: долгие синхронные операции исчерпывают пул"
+expected_behavior: "растёт глубина очереди, память стабильна"
+expected_memory_domain:
+  - threads
+expected_growth_pattern: constant
+expected_detection_characteristics: "resource_exhaustion; ожидаемый суточный вердикт — не leak"
+retention_mechanism: "долгие синхронные операции исчерпывают пул"
+classification_rationale: "не утечка памяти, а истощение ограниченного ресурса — потоков"
+combination: "single:ThreadStarvation"
+parameters:
+  longOps: 4
+  slowMs: 3000
+load:
+  base_rps: 40.0
+  base_concurrency: 8.0
+profile: constant
+mechanisms:
+  - ThreadStarvation
+seed: 459

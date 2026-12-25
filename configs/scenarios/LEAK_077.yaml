@@ -1,0 +1,24 @@
+scenario_id: LEAK_077
+scenario_type: leak
+scenario_class: unbounded_growth
+entrypoint: apps.leak.Leak077
+leak_types:
+  - Stream Growth
+description: "ByteArrayOutputStream Growth: поток только дописывается"
+expected_behavior: "буфер внутри потока растёт без reset()"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G2: кандидат — byte[] внутреннего буфера"
+retention_mechanism: "ByteArrayOutputStream только дописывается"
+classification_rationale: "буфер потока растёт без reset()"
+combination: "single:ByteArrayOutputStreamGrowth"
+parameters:
+  chunkKiB: 32
+load:
+  base_rps: 60.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - ByteArrayOutputStreamGrowth
+seed: 1309

@@ -1,0 +1,24 @@
+scenario_id: BENIGN_015
+scenario_type: benign
+scenario_class: benign_load_change
+entrypoint: apps.benign.Benign015
+leak_types:
+  []
+description: "Изменение нагрузки без утечки"
+expected_behavior: "память не зависит от RPS"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: constant
+expected_detection_characteristics: "G1: наклон ~0 при изменении нагрузки"
+retention_mechanism: "память не зависит от интенсивности запросов"
+classification_rationale: "аллокация и освобождение, память стабильна"
+combination: "single:LoadChangeNoLeak"
+parameters:
+  perRequestKiB: 8
+load:
+  base_rps: 60.0
+  base_concurrency: 4.0
+profile: step
+mechanisms:
+  - LoadChangeNoLeak
+seed: 1255

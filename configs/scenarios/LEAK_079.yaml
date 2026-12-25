@@ -1,0 +1,26 @@
+scenario_id: LEAK_079
+scenario_type: leak
+scenario_class: resource_leak
+entrypoint: apps.leak.Leak079
+leak_types:
+  - Executor Queue Growth
+description: "Executor Queue Growth: пул на запрос, задачи удерживаются в очереди"
+expected_behavior: "незакрытые executors и очереди накапливаются"
+expected_memory_domain:
+  - heap
+  - threads
+expected_growth_pattern: linear
+expected_detection_characteristics: "G1: рост; container: threads"
+retention_mechanism: "пул создаётся на запрос, задачи удерживаются в очереди"
+classification_rationale: "незакрытые executors и их очереди накапливаются"
+combination: "single:ExecutorQueueGrowth"
+parameters:
+  payloadKiB: 64
+  tasksPerRequest: 100
+load:
+  base_rps: 30.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - ExecutorQueueGrowth
+seed: 1343

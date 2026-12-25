@@ -1,0 +1,24 @@
+scenario_id: LEAK_062
+scenario_type: leak
+scenario_class: input_driven
+entrypoint: apps.leak.Leak062
+leak_types:
+  - Input Retention
+description: "Input Retention с крупными входами"
+expected_behavior: "быстрый рост"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G1: крутой наклон"
+retention_mechanism: "сырые входные данные накапливаются без ограничения"
+classification_rationale: "объём памяти пропорционален накопленному входу"
+combination: "single:InputRetention"
+parameters:
+  inputKiB: 256
+load:
+  base_rps: 30.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - InputRetention
+seed: 1054

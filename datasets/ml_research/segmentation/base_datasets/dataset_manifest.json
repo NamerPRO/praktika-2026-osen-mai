@@ -1,0 +1,168 @@
+{
+  "K": 8,
+  "n_windows_in_manifest": 160,
+  "n_samples_in_dataset": 160,
+  "excluded_windows": [],
+  "variants": {
+    "A": {
+      "csv": "dataset_A_b.csv",
+      "parquet": "dataset_A_b.parquet",
+      "sha256_csv": "45154a8a2d82dc6caea662c8844bb0c219a3642f4d56495142751be77656ab10",
+      "sha256_parquet": "0200956caf6682ba74610f1dd26c107733539c12698f1085f0f2c84c62d09bf0",
+      "rows": 160,
+      "cols": 29,
+      "feature_columns": [
+        "b_1",
+        "b_2",
+        "b_3",
+        "b_4",
+        "b_5",
+        "b_6",
+        "b_7",
+        "b_8"
+      ]
+    },
+    "B": {
+      "csv": "dataset_B_bd.csv",
+      "parquet": "dataset_B_bd.parquet",
+      "sha256_csv": "9e868a7667001b80f1c2824e2a11e35b011d50d5f19dc34eae841a4ddee6c6a4",
+      "sha256_parquet": "7259b4c135d88c790e90f8f397f5dff37b6f6a5ccd60496817a6296085182f05",
+      "rows": 160,
+      "cols": 37,
+      "feature_columns": [
+        "b_1",
+        "b_2",
+        "b_3",
+        "b_4",
+        "b_5",
+        "b_6",
+        "b_7",
+        "b_8",
+        "d_1",
+        "d_2",
+        "d_3",
+        "d_4",
+        "d_5",
+        "d_6",
+        "d_7",
+        "d_8"
+      ]
+    },
+    "C": {
+      "csv": "dataset_C_bdmask.csv",
+      "parquet": "dataset_C_bdmask.parquet",
+      "sha256_csv": "56f468f6b37e59345123cf1d6800d506bfffee0ce9a89ab6ce1c9e551d6e0d91",
+      "sha256_parquet": "b727d4bc19b241000466857afe577652ded3c61d17f7c0a66a86c71e77195e99",
+      "rows": 160,
+      "cols": 45,
+      "feature_columns": [
+        "b_1",
+        "b_2",
+        "b_3",
+        "b_4",
+        "b_5",
+        "b_6",
+        "b_7",
+        "b_8",
+        "d_1",
+        "d_2",
+        "d_3",
+        "d_4",
+        "d_5",
+        "d_6",
+        "d_7",
+        "d_8",
+        "m_1",
+        "m_2",
+        "m_3",
+        "m_4",
+        "m_5",
+        "m_6",
+        "m_7",
+        "m_8"
+      ]
+    }
+  },
+  "service_fields": [
+    "sample_id",
+    "scenario_id",
+    "run_id",
+    "family",
+    "label",
+    "K",
+    "original_segment_count",
+    "merge_count",
+    "data_quality",
+    "group_key",
+    "scenario_class",
+    "source_batch",
+    "source_group",
+    "label_name",
+    "n_points",
+    "window_duration_s",
+    "ambiguity_flags",
+    "quality_flags",
+    "merge_quality_status",
+    "merge_quality_flags",
+    "sum_d_norm"
+  ],
+  "required_service_fields": [
+    "sample_id",
+    "scenario_id",
+    "run_id",
+    "family",
+    "label",
+    "K",
+    "original_segment_count",
+    "merge_count",
+    "data_quality"
+  ],
+  "label_counts": {
+    "0": 130,
+    "1": 30
+  },
+  "data_quality_counts": {
+    "OK": 156,
+    "EXCESSIVE_SEGMENTS": 3,
+    "MERGED_DEGRADED": 1
+  },
+  "checks": {
+    "n_samples": 160,
+    "same_sample_order_all_variants": true,
+    "unique_sample_ids": true,
+    "required_service_fields_present": true,
+    "no_nan_in_frames": {
+      "A": true,
+      "B": true,
+      "C": true
+    },
+    "n_features": {
+      "A": 8,
+      "B": 16,
+      "C": 24
+    },
+    "expected_feature_counts": {
+      "A": 8,
+      "B": 16,
+      "C": 24
+    },
+    "feature_names_match": true,
+    "no_service_fields_used_as_features": true,
+    "label_counts": {
+      "0": 130,
+      "1": 30
+    },
+    "data_quality_counts": {
+      "OK": 156,
+      "EXCESSIVE_SEGMENTS": 3,
+      "MERGED_DEGRADED": 1
+    },
+    "mask_matches_real_segments": true,
+    "padding_zero_tails": true,
+    "sum_normalized_durations_equals_1": true,
+    "sum_d_norm_max_abs_error": 0.0,
+    "original_segment_count_ge_merged": true,
+    "merged_count_equals_K_when_merged": true,
+    "all_checks_passed": true
+  }
+}

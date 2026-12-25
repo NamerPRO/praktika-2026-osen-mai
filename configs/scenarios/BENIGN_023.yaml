@@ -1,0 +1,25 @@
+scenario_id: BENIGN_023
+scenario_type: benign
+scenario_class: benign_churn
+entrypoint: apps.benign.Benign023
+leak_types:
+  []
+description: "Циклы интенсивных аллокаций"
+expected_behavior: "высокий темп аллокаций, live set стабилен"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: constant
+expected_detection_characteristics: "G1: наклон ~0 при высоком alloc rate"
+retention_mechanism: "циклы интенсивных аллокаций с молодыми объектами"
+classification_rationale: "высокий темп аллокаций, но не рост live set"
+combination: "single:AllocationChurn"
+parameters:
+  objectBytes: 2048
+  objects: 200
+load:
+  base_rps: 80.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - AllocationChurn
+seed: 1391

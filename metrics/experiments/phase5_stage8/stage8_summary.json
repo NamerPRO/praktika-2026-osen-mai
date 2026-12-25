@@ -1,0 +1,82 @@
+{
+  "note": "Stage VIII preliminary first experiment; full Stage IX quality validation is separate and requires supervisor confirmation.",
+  "catboost_params": {
+    "iterations": 300,
+    "depth": 2,
+    "learning_rate": 0.05,
+    "l2_leaf_reg": 6.0,
+    "loss_function": "Logloss",
+    "eval_metric": "AUC",
+    "bootstrap_type": "Bayesian",
+    "bagging_temperature": 1.0,
+    "random_seed": 42,
+    "thread_count": 1,
+    "allow_writing_files": false,
+    "verbose": false,
+    "boosting_type": "Plain"
+  },
+  "outer_cv": "StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=42), groups=group_key(scenario_class)",
+  "threshold": 0.5,
+  "metrics": [
+    {
+      "model": "catboost_A",
+      "TP": 4,
+      "FP": 4,
+      "TN": 126,
+      "FN": 26,
+      "TPR": 0.13333333333333333,
+      "FPR": 0.03076923076923077,
+      "Precision": 0.5,
+      "F1": 0.2105263157894737,
+      "BalancedAccuracy": 0.5512820512820513,
+      "PR_AUC": 0.5670291173519781,
+      "ROC_AUC": 0.9014102564102564,
+      "Brier": 0.10887917857074444
+    },
+    {
+      "model": "catboost_B",
+      "TP": 0,
+      "FP": 0,
+      "TN": 130,
+      "FN": 30,
+      "TPR": 0.0,
+      "FPR": 0.0,
+      "Precision": 0.0,
+      "F1": 0.0,
+      "BalancedAccuracy": 0.5,
+      "PR_AUC": 0.5023783659057159,
+      "ROC_AUC": 0.8647435897435897,
+      "Brier": 0.13690207869389687
+    },
+    {
+      "model": "catboost_C",
+      "TP": 7,
+      "FP": 7,
+      "TN": 123,
+      "FN": 23,
+      "TPR": 0.23333333333333334,
+      "FPR": 0.05384615384615385,
+      "Precision": 0.5,
+      "F1": 0.3181818181818182,
+      "BalancedAccuracy": 0.5897435897435898,
+      "PR_AUC": 0.5932323860526907,
+      "ROC_AUC": 0.9005128205128204,
+      "Brier": 0.10392842006095337
+    },
+    {
+      "model": "random_forest_C",
+      "TP": 28,
+      "FP": 15,
+      "TN": 115,
+      "FN": 2,
+      "TPR": 0.9333333333333333,
+      "FPR": 0.11538461538461539,
+      "Precision": 0.6511627906976745,
+      "F1": 0.767123287671233,
+      "BalancedAccuracy": 0.908974358974359,
+      "PR_AUC": 0.6477577219664182,
+      "ROC_AUC": 0.9366666666666666,
+      "Brier": 0.08611288190560297
+    }
+  ]
+}

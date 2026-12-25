@@ -1,0 +1,25 @@
+scenario_id: BENIGN_055
+scenario_type: benign
+scenario_class: benign_streaming
+entrypoint: apps.benign.Benign055
+leak_types:
+  []
+description: "Потоковая обработка длинного входa"
+expected_behavior: "чанки обрабатываются и отбрасываются"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: constant
+expected_detection_characteristics: "стабильно"
+retention_mechanism: "потоковая обработка по чанкам без удержания входа"
+classification_rationale: "память пропорциональна одному чанку"
+combination: "single:StreamingParse"
+parameters:
+  chunkKiB: 16
+  chunks: 128
+load:
+  base_rps: 40.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - StreamingParse
+seed: 1935

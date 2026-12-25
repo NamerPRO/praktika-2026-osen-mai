@@ -1,0 +1,194 @@
+{
+  "release": "HEAPHERO_COMPACT_20261225",
+  "feature_count": 12,
+  "core10": [
+    "hh_heap_velocity_norm_per_min",
+    "hh_heap_stochastic_dev_frac",
+    "hh_alloc_rate_mean_norm_per_min",
+    "hh_alloc_spike_ratio_q99_q50",
+    "hh_gc_pause_max_ms",
+    "hh_gc_pause_share",
+    "hh_gc_recovery_efficiency_mean",
+    "hh_postgc_old_baseline_slope_mib_per_cycle",
+    "hh_oldgen_promotion_velocity_mean_mib_per_min",
+    "hh_thread_count_slope_per_min"
+  ],
+  "analogy2": [
+    "hh_metaspace_velocity_mib_per_min",
+    "hh_offheap_residual_slope_mib_per_min"
+  ],
+  "counts": {
+    "loadmatched150": 150,
+    "extended150": 150,
+    "old228": 228,
+    "reverse90": 90,
+    "absth90": 90,
+    "controlling_stake_new": 50,
+    "controlling_stake_legacy": 50
+  },
+  "label_counts": {
+    "loadmatched150": {
+      "0": 75,
+      "1": 75
+    },
+    "extended150": {
+      "0": 75,
+      "1": 75
+    },
+    "old228": {
+      "0": 127,
+      "1": 101
+    },
+    "reverse90": {
+      "0": 45,
+      "1": 45
+    },
+    "absth90": {
+      "0": 45,
+      "1": 45
+    },
+    "controlling_stake_new": {
+      "0": 25,
+      "1": 25
+    },
+    "controlling_stake_legacy": {
+      "0": 25,
+      "1": 25
+    }
+  },
+  "nan_summary": {
+    "loadmatched150": {
+      "n": 150,
+      "nan_total": 0,
+      "nan_fraction": 0.0,
+      "nan_by_feature": {},
+      "constant_features": [
+        "hh_thread_count_slope_per_min"
+      ]
+    },
+    "extended150": {
+      "n": 150,
+      "nan_total": 0,
+      "nan_fraction": 0.0,
+      "nan_by_feature": {},
+      "constant_features": []
+    },
+    "old228": {
+      "n": 228,
+      "nan_total": 12,
+      "nan_fraction": 0.0043859649122807015,
+      "nan_by_feature": {
+        "hh_postgc_old_baseline_slope_mib_per_cycle": 6,
+        "hh_oldgen_promotion_velocity_mean_mib_per_min": 6
+      },
+      "constant_features": []
+    },
+    "reverse90": {
+      "n": 90,
+      "nan_total": 0,
+      "nan_fraction": 0.0,
+      "nan_by_feature": {},
+      "constant_features": [
+        "hh_oldgen_promotion_velocity_mean_mib_per_min",
+        "hh_thread_count_slope_per_min"
+      ]
+    },
+    "absth90": {
+      "n": 90,
+      "nan_total": 0,
+      "nan_fraction": 0.0,
+      "nan_by_feature": {},
+      "constant_features": [
+        "hh_thread_count_slope_per_min"
+      ]
+    },
+    "controlling_stake_new": {
+      "n": 50,
+      "nan_total": 90,
+      "nan_fraction": 0.15,
+      "nan_by_feature": {
+        "hh_postgc_old_baseline_slope_mib_per_cycle": 45,
+        "hh_oldgen_promotion_velocity_mean_mib_per_min": 45
+      },
+      "constant_features": [
+        "hh_oldgen_promotion_velocity_mean_mib_per_min"
+      ]
+    },
+    "controlling_stake_legacy": {
+      "n": 50,
+      "nan_total": 100,
+      "nan_fraction": 0.16666666666666666,
+      "nan_by_feature": {
+        "hh_postgc_old_baseline_slope_mib_per_cycle": 50,
+        "hh_oldgen_promotion_velocity_mean_mib_per_min": 50
+      },
+      "constant_features": [
+        "hh_postgc_old_baseline_slope_mib_per_cycle",
+        "hh_oldgen_promotion_velocity_mean_mib_per_min"
+      ]
+    }
+  },
+  "gc_pause_sources": {
+    "loadmatched150": {
+      "gcCollections": 150
+    },
+    "extended150": {
+      "gcCollections": 150
+    },
+    "old228": {
+      "gcCollections": 228
+    },
+    "reverse90": {
+      "gcCollections": 90
+    },
+    "absth90": {
+      "gcCollections": 90
+    },
+    "controlling_stake_new": {
+      "gcCollections": 50
+    },
+    "controlling_stake_legacy": {
+      "pauses": 50
+    }
+  },
+  "gc_pairs_range": {
+    "loadmatched150": [
+      9,
+      386
+    ],
+    "extended150": [
+      2,
+      26
+    ],
+    "old228": [
+      1,
+      26295
+    ],
+    "reverse90": [
+      6,
+      193
+    ],
+    "absth90": [
+      4,
+      400
+    ],
+    "controlling_stake_new": [
+      1,
+      2
+    ],
+    "controlling_stake_legacy": [
+      38,
+      63
+    ]
+  },
+  "gc_old_samples_available": {
+    "loadmatched150": 150,
+    "extended150": 150,
+    "old228": 228,
+    "reverse90": 90,
+    "absth90": 90,
+    "controlling_stake_new": 50,
+    "controlling_stake_legacy": 0
+  },
+  "elapsed_sec": 40.1
+}

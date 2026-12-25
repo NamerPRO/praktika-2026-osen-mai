@@ -1,0 +1,99 @@
+{
+  "rule": "min(mean benign) >= max(mean leak) per domain for mean RPS, mean conc, mean allocRate",
+  "domains": {
+    "heap": {
+      "n_benign": 15,
+      "n_leak": 15,
+      "metrics": {
+        "rps": {
+          "min_benign": 61.20429875018074,
+          "max_leak": 36.01397993971918,
+          "margin": 25.190318810461562,
+          "benign_argmin": "ABSTH_HEAP_BENIGN_01",
+          "leak_argmax": "ABSTH_HEAP_LEAK_01",
+          "pass": true
+        },
+        "concurrency": {
+          "min_benign": 1.04,
+          "max_leak": 0.06232453677709152,
+          "margin": 0.9776754632229085,
+          "benign_argmin": "ABSTH_HEAP_BENIGN_09",
+          "leak_argmax": "ABSTH_HEAP_LEAK_12",
+          "pass": true
+        },
+        "allocRate_mibps": {
+          "min_benign": 4.050668554418819,
+          "max_leak": 0.9448979452033344,
+          "margin": 3.105770609215485,
+          "benign_argmin": "ABSTH_HEAP_BENIGN_05",
+          "leak_argmax": "ABSTH_HEAP_LEAK_02",
+          "pass": true
+        }
+      },
+      "pass": true
+    },
+    "metaspace": {
+      "n_benign": 15,
+      "n_leak": 15,
+      "metrics": {
+        "rps": {
+          "min_benign": 52.321719478491296,
+          "max_leak": 31.982386339928773,
+          "margin": 20.339333138562523,
+          "benign_argmin": "ABSTH_META_BENIGN_02",
+          "leak_argmax": "ABSTH_META_LEAK_04",
+          "pass": true
+        },
+        "concurrency": {
+          "min_benign": 0.11339633129516398,
+          "max_leak": 0.0723499719573752,
+          "margin": 0.041046359337788774,
+          "benign_argmin": "ABSTH_META_BENIGN_15",
+          "leak_argmax": "ABSTH_META_LEAK_01",
+          "pass": true
+        },
+        "allocRate_mibps": {
+          "min_benign": 3.07892490261989,
+          "max_leak": 0.7718936612397396,
+          "margin": 2.307031241380151,
+          "benign_argmin": "ABSTH_META_BENIGN_03",
+          "leak_argmax": "ABSTH_META_LEAK_12",
+          "pass": true
+        }
+      },
+      "pass": true
+    },
+    "native": {
+      "n_benign": 15,
+      "n_leak": 15,
+      "metrics": {
+        "rps": {
+          "min_benign": 52.34816971426036,
+          "max_leak": 31.982412443466753,
+          "margin": 20.365757270793605,
+          "benign_argmin": "ABSTH_NATIVE_BENIGN_02",
+          "leak_argmax": "ABSTH_NATIVE_LEAK_04",
+          "pass": true
+        },
+        "concurrency": {
+          "min_benign": 0.13166666666666665,
+          "max_leak": 0.06565656565656566,
+          "margin": 0.06601010101010099,
+          "benign_argmin": "ABSTH_NATIVE_BENIGN_04",
+          "leak_argmax": "ABSTH_NATIVE_LEAK_01",
+          "pass": true
+        },
+        "allocRate_mibps": {
+          "min_benign": 3.6664674119609137,
+          "max_leak": 0.7337690070549149,
+          "margin": 2.9326984049059988,
+          "benign_argmin": "ABSTH_NATIVE_BENIGN_09",
+          "leak_argmax": "ABSTH_NATIVE_LEAK_15",
+          "pass": true
+        }
+      },
+      "pass": true
+    }
+  },
+  "all_pass": true
+}

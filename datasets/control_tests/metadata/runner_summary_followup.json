@@ -1,0 +1,154 @@
+{
+  "n_scenarios": 13,
+  "parallel": 13,
+  "duration": 1800,
+  "idle": 620,
+  "heap": "512m",
+  "ok_result": 13,
+  "rows": [
+    {
+      "scenario_id": "CTRL_LEAK_01",
+      "entrypoint": "control.leak.CtrlLeak01",
+      "label": "leak",
+      "skipped_existing": false,
+      "exit": 0,
+      "timed_out": false,
+      "elapsed_sec": 2442.7,
+      "result_exists": true,
+      "bundle_exists": true
+    },
+    {
+      "scenario_id": "CTRL_LEAK_02",
+      "entrypoint": "control.leak.CtrlLeak02",
+      "label": "leak",
+      "skipped_existing": false,
+      "exit": 0,
+      "timed_out": false,
+      "elapsed_sec": 2438.4,
+      "result_exists": true,
+      "bundle_exists": true
+    },
+    {
+      "scenario_id": "CTRL_LEAK_03",
+      "entrypoint": "control.leak.CtrlLeak03",
+      "label": "leak",
+      "skipped_existing": false,
+      "exit": 0,
+      "timed_out": false,
+      "elapsed_sec": 2442.6,
+      "result_exists": true,
+      "bundle_exists": true
+    },
+    {
+      "scenario_id": "CTRL_LEAK_04",
+      "entrypoint": "control.leak.CtrlLeak04",
+      "label": "leak",
+      "skipped_existing": false,
+      "exit": 0,
+      "timed_out": false,
+      "elapsed_sec": 2440.0,
+      "result_exists": true,
+      "bundle_exists": true
+    },
+    {
+      "scenario_id": "CTRL_LEAK_05",
+      "entrypoint": "control.leak.CtrlLeak05",
+      "label": "leak",
+      "skipped_existing": false,
+      "exit": 0,
+      "timed_out": false,
+      "elapsed_sec": 2435.3,
+      "result_exists": true,
+      "bundle_exists": true
+    },
+    {
+      "scenario_id": "CTRL_LEAK_06",
+      "entrypoint": "control.leak.CtrlLeak06",
+      "label": "leak",
+      "skipped_existing": false,
+      "exit": 0,
+      "timed_out": false,
+      "elapsed_sec": 2441.9,
+      "result_exists": true,
+      "bundle_exists": true
+    },
+    {
+      "scenario_id": "CTRL_LEAK_07",
+      "entrypoint": "control.leak.CtrlLeak07",
+      "label": "leak",
+      "skipped_existing": false,
+      "exit": 0,
+      "timed_out": false,
+      "elapsed_sec": 2441.9,
+      "result_exists": true,
+      "bundle_exists": true
+    },
+    {
+      "scenario_id": "CTRL_LEAK_08",
+      "entrypoint": "control.leak.CtrlLeak08",
+      "label": "leak",
+      "skipped_existing": false,
+      "exit": 0,
+      "timed_out": false,
+      "elapsed_sec": 2438.3,
+      "result_exists": true,
+      "bundle_exists": true
+    },
+    {
+      "scenario_id": "CTRL_LEAK_09",
+      "entrypoint": "control.leak.CtrlLeak09",
+      "label": "leak",
+      "skipped_existing": false,
+      "exit": 0,
+      "timed_out": false,
+      "elapsed_sec": 2438.3,
+      "result_exists": true,
+      "bundle_exists": true
+    },
+    {
+      "scenario_id": "CTRL_LEAK_10",
+      "entrypoint": "control.leak.CtrlLeak10",
+      "label": "leak",
+      "skipped_existing": false,
+      "exit": 0,
+      "timed_out": false,
+      "elapsed_sec": 2436.8,
+      "result_exists": true,
+      "bundle_exists": true
+    },
+    {
+      "scenario_id": "CTRL_LEAK_11",
+      "entrypoint": "control.leak.CtrlLeak11",
+      "label": "leak",
+      "skipped_existing": false,
+      "exit": 0,
+      "timed_out": false,
+      "elapsed_sec": 2442.6,
+      "result_exists": true,
+      "bundle_exists": true
+    },
+    {
+      "scenario_id": "CTRL_LEAK_12",
+      "entrypoint": "control.leak.CtrlLeak12",
+      "label": "leak",
+      "skipped_existing": false,
+      "exit": 0,
+      "timed_out": false,
+      "elapsed_sec": 2441.9,
+      "result_exists": true,
+      "bundle_exists": true
+    },
+    {
+      "scenario_id": "CTRL_LEAK_13",
+      "entrypoint": "control.leak.CtrlLeak13",
+      "label": "leak",
+      "skipped_existing": false,
+      "exit": 0,
+      "timed_out": false,
+      "elapsed_sec": 2438.5,
+      "result_exists": true,
+      "bundle_exists": true
+    }
+  ],
+  "elapsed_sec": 2442.7
+}

@@ -1,0 +1,44 @@
+{
+  "n_scenarios": 84,
+  "n_series_rows": 8241,
+  "n_points_min": 5,
+  "n_points_max": 6315,
+  "m1_n_segments_distribution": {
+    "1": 14,
+    "2": 22,
+    "3": 22,
+    "4": 22,
+    "5": 2,
+    "10": 1,
+    "29": 1
+  },
+  "data_quality_counts": {
+    "OK_M1": 81,
+    "MERGED_DENSE_M1": 2,
+    "SHORT_M1_SINGLE_SEGMENT": 1
+  },
+  "n_merged_dense": 2,
+  "analytic_no_nan": true,
+  "variants": {
+    "A2": {
+      "file_base": "leak_tests_dataset_A2_b",
+      "n_rows": 84,
+      "n_features": 8
+    },
+    "B2": {
+      "file_base": "leak_tests_dataset_B2_bd",
+      "n_rows": 84,
+      "n_features": 16
+    },
+    "C2": {
+      "file_base": "leak_tests_dataset_C2_bdmask",
+      "n_rows": 84,
+      "n_features": 24
+    },
+    "D": {
+      "file_base": "leak_tests_dataset_D_b_d_hs_he_mask",
+      "n_rows": 84,
+      "n_features": 42
+    }
+  }
+}

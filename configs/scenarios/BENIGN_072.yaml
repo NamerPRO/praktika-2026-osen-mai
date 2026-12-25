@@ -1,0 +1,30 @@
+scenario_id: BENIGN_072
+scenario_type: benign
+scenario_class: benign_warmup
+entrypoint: apps.benign.Benign072
+leak_types:
+  []
+description: "Комбинация: прогрев + ограниченный кэш"
+expected_behavior: "рост во время прогрева и заполнения, затем плато"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: warmup_fill_flat
+expected_detection_characteristics: "G1: ранний рост, затем плато; не утечка"
+retention_mechanism: "интенсивный прогрев с последующей стабилизацией + LRU-кэш с вытеснением по maximumSize"
+classification_rationale: "рост только в прогрев, затем плато | размер ограничен, память стабилизируется"
+combination: "WarmupThenStable, BoundedLruCache"
+parameters:
+  stableKiB: 4
+  warmKiB: 256
+  warmupSec: 20
+  keySpace: 30000
+  maxEntries: 8192
+  valueKiB: 16
+load:
+  base_rps: 60.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - WarmupThenStable
+  - BoundedLruCache
+seed: 2224

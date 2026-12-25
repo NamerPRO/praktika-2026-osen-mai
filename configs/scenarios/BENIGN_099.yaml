@@ -1,0 +1,29 @@
+scenario_id: BENIGN_099
+scenario_type: benign
+scenario_class: benign_load_change
+entrypoint: apps.benign.Benign099
+leak_types:
+  []
+description: "Комбинация: изменение нагрузки + пул + клиент"
+expected_behavior: "память не зависит от нагрузки"
+expected_memory_domain:
+  - heap
+  - threads
+expected_growth_pattern: constant
+expected_detection_characteristics: "G1: наклон ~0 при меняющейся нагрузке"
+retention_mechanism: "память не зависит от интенсивности запросов + один управляемый пул, корректное завершение + один переиспользуемый HttpClient"
+classification_rationale: "аллокация и освобождение, память стабильна | число потоков ограничено | число потоков и селекторов стабильно"
+combination: "LoadChangeNoLeak, ThreadPoolNormal, ReusedHttpClient"
+parameters:
+  perRequestKiB: 32
+  poolSize: 12
+  taskKiB: 32
+load:
+  base_rps: 60.0
+  base_concurrency: 8.0
+profile: step
+mechanisms:
+  - LoadChangeNoLeak
+  - ThreadPoolNormal
+  - ReusedHttpClient
+seed: 2683

@@ -1,0 +1,24 @@
+scenario_id: LEAK_012
+scenario_type: leak
+scenario_class: heap_retention
+entrypoint: apps.leak.Leak012
+leak_types:
+  - XML DOM Nodes
+description: "XML DOM Nodes: много узлов на запрос"
+expected_behavior: "быстрое накопление узлов и документов"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G2: высокая концентрация на классе узлов"
+retention_mechanism: "узел DOM держит родительский Document целиком"
+classification_rationale: "сохранение Node удерживает всё дерево"
+combination: "single:XmlDomNodes"
+parameters:
+  nodesPerRequest: 200
+load:
+  base_rps: 20.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - XmlDomNodes
+seed: 204

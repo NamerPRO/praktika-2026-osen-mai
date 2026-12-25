@@ -1,0 +1,25 @@
+scenario_id: BENIGN_052
+scenario_type: benign
+scenario_class: benign_stable
+entrypoint: apps.benign.Benign052
+leak_types:
+  []
+description: "Виртуальные потоки завершаются"
+expected_behavior: "число живых потоков ограничено"
+expected_memory_domain:
+  - heap
+  - threads
+expected_growth_pattern: constant
+expected_detection_characteristics: "threads стабильно"
+retention_mechanism: "виртуальные потоки завершаются и не закрепляются"
+classification_rationale: "число живых потоков ограничено"
+combination: "single:VirtualThreadsFinish"
+parameters:
+  schemaKiB: 32
+load:
+  base_rps: 80.0
+  base_concurrency: 8.0
+profile: constant
+mechanisms:
+  - VirtualThreadsFinish
+seed: 1884

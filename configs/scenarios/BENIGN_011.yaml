@@ -1,0 +1,26 @@
+scenario_id: BENIGN_011
+scenario_type: benign
+scenario_class: benign_bounded_cache
+entrypoint: apps.benign.Benign011
+leak_types:
+  []
+description: "Кэш с длинным TTL 120 с"
+expected_behavior: "медленное заполнение с последующей стабилизацией"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: fill_then_flat
+expected_detection_characteristics: "G1: медленный рост, затем плато"
+retention_mechanism: "кэш с истечением записей по TTL"
+classification_rationale: "записи удаляются, объём ограничен"
+combination: "single:BoundedTtlCache"
+parameters:
+  keySpace: 100000
+  ttlSec: 120
+  valueKiB: 8
+load:
+  base_rps: 40.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - BoundedTtlCache
+seed: 1187

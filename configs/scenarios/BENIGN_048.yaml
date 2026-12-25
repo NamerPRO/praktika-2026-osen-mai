@@ -1,0 +1,24 @@
+scenario_id: BENIGN_048
+scenario_type: benign
+scenario_class: benign_stable
+entrypoint: apps.benign.Benign048
+leak_types:
+  []
+description: "Снятие наблюдателя с крупным состоянием"
+expected_behavior: "память освобождается"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: constant
+expected_detection_characteristics: "стабильно"
+retention_mechanism: "наблюдатель подключается и снимается в том же запросе"
+classification_rationale: "захваченное состояние освобождается"
+combination: "single:ObserverListenerRemoved"
+parameters:
+  stateKiB: 64
+load:
+  base_rps: 50.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - ObserverListenerRemoved
+seed: 1816

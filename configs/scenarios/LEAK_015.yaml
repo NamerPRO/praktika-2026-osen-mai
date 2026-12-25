@@ -1,0 +1,24 @@
+scenario_id: LEAK_015
+scenario_type: leak
+scenario_class: unbounded_growth
+entrypoint: apps.leak.Leak015
+leak_types:
+  - Unbounded Key Set
+description: "Unbounded Key Set: много ключей на запрос"
+expected_behavior: "ускоренный рост множества"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G1: крутой наклон; риск OOM"
+retention_mechanism: "множество ключей идемпотентности без лимита и TTL"
+classification_rationale: "это не утечка ссылки, а неограниченный рост структуры"
+combination: "single:UnboundedKeySet"
+parameters:
+  keysPerRequest: 200
+load:
+  base_rps: 50.0
+  base_concurrency: 8.0
+profile: constant
+mechanisms:
+  - UnboundedKeySet
+seed: 255

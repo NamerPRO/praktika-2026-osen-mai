@@ -1,0 +1,82 @@
+{
+  "n_windows_total": 160,
+  "n_windows_segmented": 160,
+  "default_config": {
+    "method": "pelt",
+    "cost_model": "linear",
+    "penalty": 0.1,
+    "min_size": 3,
+    "jump": 1,
+    "standardize": true,
+    "heap_scale_floor_mib": 2.0,
+    "window_width": 7
+  },
+  "n_segments_distribution_all": {
+    "1": 125,
+    "2": 22,
+    "4": 3,
+    "6": 1,
+    "5": 2,
+    "34": 2,
+    "3": 3,
+    "12": 1,
+    "18": 1
+  },
+  "n_segments_distribution_non_dense": {
+    "1": 125,
+    "2": 22,
+    "4": 3,
+    "6": 1,
+    "5": 2,
+    "3": 3
+  },
+  "n_segments_by_label": {
+    "benign": {
+      "1": 97,
+      "2": 20,
+      "4": 3,
+      "6": 1,
+      "5": 2,
+      "34": 2,
+      "3": 3,
+      "12": 1,
+      "18": 1
+    },
+    "leak": {
+      "1": 28,
+      "2": 2
+    }
+  },
+  "max_segments_non_dense": 6,
+  "dense_windows_segments": [
+    {
+      "sample_id": "BENIGN_040",
+      "n_points": 172,
+      "n_segments": 34,
+      "approximation_rmse_mib": 32.017568297674146
+    },
+    {
+      "sample_id": "BENIGN_051",
+      "n_points": 294,
+      "n_segments": 34,
+      "approximation_rmse_mib": 0.27858213560842293
+    },
+    {
+      "sample_id": "BENIGN_082",
+      "n_points": 219,
+      "n_segments": 12,
+      "approximation_rmse_mib": 19.644985407061355
+    },
+    {
+      "sample_id": "BENIGN_098",
+      "n_points": 73,
+      "n_segments": 18,
+      "approximation_rmse_mib": 23.22885364346551
+    }
+  ],
+  "mean_rmse_ols_mib": 1.6036397977622134,
+  "sum_duration_norm_min_max": [
+    1.0,
+    1.0
+  ]
+}

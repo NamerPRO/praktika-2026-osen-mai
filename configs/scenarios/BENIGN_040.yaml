@@ -1,0 +1,24 @@
+scenario_id: BENIGN_040
+scenario_type: benign
+scenario_class: benign_reference
+entrypoint: apps.benign.Benign040
+leak_types:
+  []
+description: "SoftReference-кэш с крупными значениями"
+expected_behavior: "записи освобождаются под давлением"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: constant
+expected_detection_characteristics: "стабильно"
+retention_mechanism: "SoftReference-кэш освобождается под давлением"
+classification_rationale: "записи вычищаются, объём ограничен"
+combination: "single:SoftRefRelease"
+parameters:
+  valueKiB: 256
+load:
+  base_rps: 30.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - SoftRefRelease
+seed: 1680

@@ -1,0 +1,106 @@
+{
+  "experiment": "loadproof_v3_abstention_runner_20261223",
+  "policy": "ml-research/config/abstention_loadproof_v3_20261223.json",
+  "model_id": "LOADPROOF_V3__catboost",
+  "threshold": 0.5,
+  "elapsed_sec": 0.3,
+  "summaries": {
+    "controlling_stake_new_schema2_20261221": {
+      "n": 50,
+      "status_counts": {
+        "abstain": 50
+      },
+      "abstain_code_counts": {
+        "DEGENERATE_FEATURES": 50
+      },
+      "coverage": 0.0,
+      "abstain_fraction": 1.0,
+      "name": "controlling_stake_new_schema2_20261221",
+      "model_id": "LOADPROOF_V3__catboost",
+      "features_path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\верхнеуровневый анализатор\\ml-research\\data\\loadproof_v3_controlling_stake_20261223\\new_schema2_20261221\\features_controlling_stake.csv.gz",
+      "service_path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\верхнеуровневый анализатор\\ml-research\\data\\loadproof_v3_controlling_stake_20261223\\new_schema2_20261221\\service_fields_controlling_stake.csv"
+    },
+    "controlling_stake_legacy_20261216": {
+      "n": 50,
+      "status_counts": {
+        "abstain": 50
+      },
+      "abstain_code_counts": {
+        "INSUFFICIENT_DATA": 50
+      },
+      "coverage": 0.0,
+      "abstain_fraction": 1.0,
+      "name": "controlling_stake_legacy_20261216",
+      "model_id": "LOADPROOF_V3__catboost",
+      "features_path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\верхнеуровневый анализатор\\ml-research\\data\\loadproof_v3_controlling_stake_20261223\\legacy_20261216\\features_controlling_stake.csv.gz",
+      "service_path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\верхнеуровневый анализатор\\ml-research\\data\\loadproof_v3_controlling_stake_20261223\\legacy_20261216\\service_fields_controlling_stake.csv"
+    },
+    "heldout59": {
+      "n": 59,
+      "status_counts": {
+        "predict": 57,
+        "abstain": 2
+      },
+      "abstain_code_counts": {
+        "LOW_CONFIDENCE": 2
+      },
+      "coverage": 0.9661016949152542,
+      "abstain_fraction": 0.03389830508474578,
+      "covered_metrics": {
+        "n": 57,
+        "n_pos": 27,
+        "F1": 0.912280701754386,
+        "ROC_AUC": 0.9604938271604939,
+        "PR_AUC": 0.9451845494308297,
+        "TPR": 0.9629629629629629,
+        "FPR": 0.13333333333333333,
+        "Precision": 0.8666666666666667,
+        "Brier": 0.06655247806555142,
+        "Accuracy": 0.9122807017543859,
+        "TP": 26,
+        "FP": 4,
+        "TN": 26,
+        "FN": 1
+      },
+      "covered_verdict_matches": 52,
+      "name": "heldout59",
+      "model_id": "LOADPROOF_V3__catboost",
+      "features_path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\верхнеуровневый анализатор\\CANDIDATE_FINAL_MODEL_1\\data\\evaluation\\heldout59_w08_w12\\unified_features_heldout59.csv",
+      "service_path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\верхнеуровневый анализатор\\CANDIDATE_FINAL_MODEL_1\\data\\evaluation\\heldout59_w08_w12\\service_fields_heldout59.csv"
+    },
+    "extended_w01_w09": {
+      "n": 117,
+      "status_counts": {
+        "predict": 113,
+        "abstain": 4
+      },
+      "abstain_code_counts": {
+        "INSUFFICIENT_DATA": 2,
+        "LOW_CONFIDENCE": 2
+      },
+      "coverage": 0.9658119658119658,
+      "abstain_fraction": 0.03418803418803418,
+      "covered_metrics": {
+        "n": 113,
+        "n_pos": 58,
+        "F1": 0.9827586206896551,
+        "ROC_AUC": 0.9993730407523511,
+        "PR_AUC": 0.9994105080715049,
+        "TPR": 0.9827586206896551,
+        "FPR": 0.01818181818181818,
+        "Precision": 0.9827586206896551,
+        "Brier": 0.03114415695869541,
+        "Accuracy": 0.9823008849557522,
+        "TP": 57,
+        "FP": 1,
+        "TN": 54,
+        "FN": 1
+      },
+      "covered_verdict_matches": 111,
+      "name": "extended_w01_w09",
+      "model_id": "LOADPROOF_V3__catboost",
+      "features_path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\верхнеуровневый анализатор\\ml-research\\data\\loadproof_v3_extended_w01_w09_20261223\\features_extended_w01_w09.csv.gz",
+      "service_path": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\верхнеуровневый анализатор\\ml-research\\data\\loadproof_v3_extended_w01_w09_20261223\\service_fields_extended_w01_w09.csv"
+    }
+  }
+}

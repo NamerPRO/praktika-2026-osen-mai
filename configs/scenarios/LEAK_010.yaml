@@ -1,0 +1,25 @@
+scenario_id: LEAK_010
+scenario_type: leak
+scenario_class: heap_retention
+entrypoint: apps.leak.Leak010
+leak_types:
+  - SubList View
+description: "SubList View с крупными событиями и большим числом подписок"
+expected_behavior: "быстрый рост родительского списка"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G2: кандидат — ArrayList родительского списка"
+retention_mechanism: "subList-представление хранит ссылку на весь исходный список"
+classification_rationale: "логически 10 элементов удерживают миллион исторических элементов"
+combination: "single:SubListView"
+parameters:
+  eventKiB: 16
+  eventsPerRequest: 20
+load:
+  base_rps: 30.0
+  base_concurrency: 8.0
+profile: constant
+mechanisms:
+  - SubListView
+seed: 170

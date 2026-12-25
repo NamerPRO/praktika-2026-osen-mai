@@ -1,0 +1,24 @@
+scenario_id: BENIGN_043
+scenario_type: benign
+scenario_class: benign_bounded_cache
+entrypoint: apps.benign.Benign043
+leak_types:
+  []
+description: "Длинное окно дедупликации"
+expected_behavior: "медленное накопление с истечением"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: constant
+expected_detection_characteristics: "G1: плато"
+retention_mechanism: "окно дедупликации ограничено по времени"
+classification_rationale: "ключи истекают и удаляются"
+combination: "single:IdempotencyCacheTtl"
+parameters:
+  ttlSec: 120
+load:
+  base_rps: 60.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - IdempotencyCacheTtl
+seed: 1731

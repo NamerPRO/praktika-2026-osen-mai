@@ -1,0 +1,78 @@
+// Proof program for synthetic scenario SYN_0105_benign
+// Family: benign_stable_jitter. Mechanism: bounded stable working set with tiny drift; observations scatter around the line
+// The program models retained Java-heap chunks (sizes in bytes) and
+// prints retained MiB (base + live retained set) after each Full-GC checkpoint.
+import java.util.*;
+
+public class SYN_0105_benign {
+    static final long BASE_BYTES = 118288841L;
+    static final ArrayList<Long> live = new ArrayList<>();
+
+    static void add(long bytes) { if (bytes > 0) live.add(bytes); }
+    static void removeOldest(int n) { for (int i = 0; i < n && !live.isEmpty(); i++) live.remove(0); }
+    static void removeNewest(int n) { for (int i = 0; i < n && !live.isEmpty(); i++) live.remove(live.size() - 1); }
+    static void clearAll() { live.clear(); }
+    static long totalLive() { long s = 0; for (long b : live) s += b; return s; }
+    static void measure(int step) {
+        System.out.printf(Locale.ROOT, "%d %.3f%n", step, (BASE_BYTES + totalLive()) / 1048576.0);
+    }
+
+    public static void main(String[] args) {
+        // checkpoint 0
+        clearAll();
+        add(955570L);
+        measure(0);
+        // checkpoint 1
+        clearAll();
+        add(946335L);
+        measure(1);
+        // checkpoint 2
+        clearAll();
+        add(937100L);
+        measure(2);
+        // checkpoint 3
+        clearAll();
+        add(927865L);
+        measure(3);
+        // checkpoint 4
+        clearAll();
+        add(918630L);
+        measure(4);
+        // checkpoint 5
+        clearAll();
+        add(909395L);
+        measure(5);
+        // checkpoint 6
+        clearAll();
+        add(900159L);
+        measure(6);
+        // checkpoint 7
+        clearAll();
+        add(890924L);
+        measure(7);
+        // checkpoint 8
+        clearAll();
+        add(881689L);
+        measure(8);
+        // checkpoint 9
+        clearAll();
+        add(872454L);
+        measure(9);
+        // checkpoint 10
+        clearAll();
+        add(863219L);
+        measure(10);
+        // checkpoint 11
+        clearAll();
+        add(853984L);
+        measure(11);
+        // checkpoint 12
+        clearAll();
+        add(844749L);
+        measure(12);
+        // checkpoint 13
+        clearAll();
+        add(835514L);
+        measure(13);
+    }
+}

@@ -1,0 +1,27 @@
+scenario_id: LEAK_054
+scenario_type: leak
+scenario_class: native_fragmentation
+entrypoint: apps.leak.Leak054
+leak_types:
+  - Native Fragmentation
+description: "Native Fragmentation с интенсивным чередованием"
+expected_behavior: "высокая фрагментация, RSS растёт без роста heap"
+expected_memory_domain:
+  - native
+expected_growth_pattern: constant
+expected_detection_characteristics: "container: residual growth, G1 нейтрален"
+retention_mechanism: "чередующиеся выделения/освобождения буферов разных размеров"
+classification_rationale: "освобождённые блоки дробят память на дырки; RSS не падает"
+combination: "single:NativeFragmentation"
+parameters:
+  liveLimit: 4000
+  maxKiB: 8192
+  minKiB: 8
+  opsPerStep: 200
+load:
+  base_rps: 80.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - NativeFragmentation
+seed: 918

@@ -1,0 +1,25 @@
+scenario_id: BENIGN_045
+scenario_type: benign
+scenario_class: benign_timer
+entrypoint: apps.benign.Benign045
+leak_types:
+  []
+description: "Периодические задачи корректно отменяются"
+expected_behavior: "число активных задач ограничено"
+expected_memory_domain:
+  - heap
+  - threads
+expected_growth_pattern: constant
+expected_detection_characteristics: "threads и heap стабильны"
+retention_mechanism: "периодические задачи корректно отменяются"
+classification_rationale: "число активных задач ограничено"
+combination: "single:TimerTaskCancelled"
+parameters:
+  payloadKiB: 16
+load:
+  base_rps: 60.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - TimerTaskCancelled
+seed: 1765

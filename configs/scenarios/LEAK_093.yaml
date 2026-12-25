@@ -1,0 +1,28 @@
+scenario_id: LEAK_093
+scenario_type: leak
+scenario_class: heap_retention
+entrypoint: apps.leak.Leak093
+leak_types:
+  - ThreadLocal
+  - DIY Cache
+description: "Комбинация: ThreadLocal на пуле + неограниченный кэш"
+expected_behavior: "растут два независимых показателя: контекст потоков и кэш"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G1: рост; G2: несколько кандидатов с ростом"
+retention_mechanism: "ThreadLocal не очищается на переиспользуемых потоках + HashMap-кэш без вытеснения и TTL"
+classification_rationale: "контекст предыдущего запроса остаётся на потоке пула | карта растёт неограниченно и удерживает крупные значения"
+combination: "ThreadLocalReused, DiyCache"
+parameters:
+  contextKiB: 128
+  keySpace: 500000
+  valueKiB: 256
+load:
+  base_rps: 50.0
+  base_concurrency: 8.0
+profile: constant
+mechanisms:
+  - ThreadLocalReused
+  - DiyCache
+seed: 1581

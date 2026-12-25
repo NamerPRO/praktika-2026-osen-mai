@@ -1,0 +1,24 @@
+scenario_id: LEAK_004
+scenario_type: leak
+scenario_class: heap_retention
+entrypoint: apps.leak.Leak004
+leak_types:
+  - Inner Class Reference
+description: "Inner Class Reference: нестатический внутренний класс удерживает this$0 с большим каталогом"
+expected_behavior: "каждый запрос оставляет Picker, удерживающий 32 МиБ Warehouse"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G1 + G2: кандидат — Picker; удержание через неявную ссылку"
+retention_mechanism: "нестатический внутренний класс неявно держит this$0 -> большое поле"
+classification_rationale: "утечка через скрытую ссылку на внешний экземпляр"
+combination: "single:InnerClassReference"
+parameters:
+  warehouseKiB: 6
+load:
+  base_rps: 30.0
+  base_concurrency: 6.0
+profile: constant
+mechanisms:
+  - InnerClassReference
+seed: 68

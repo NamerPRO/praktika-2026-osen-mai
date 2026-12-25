@@ -1,0 +1,25 @@
+scenario_id: LEAK_067
+scenario_type: leak
+scenario_class: heap_retention
+entrypoint: apps.leak.Leak067
+leak_types:
+  - Session Bloat
+description: "Session Bloat: сессия на каждый запрос с сотнями атрибутов"
+expected_behavior: "сессии живут до таймаута, память растёт под нагрузкой"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G1: рост; G2: кандидат — HashMap сессии"
+retention_mechanism: "сессия создаётся на каждый запрос и живёт до таймаута"
+classification_rationale: "накопленные атрибуты сессий исчерпывают память под нагрузкой"
+combination: "single:SessionBloat"
+parameters:
+  attrKiB: 1
+  attrs: 100
+load:
+  base_rps: 50.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - SessionBloat
+seed: 1139

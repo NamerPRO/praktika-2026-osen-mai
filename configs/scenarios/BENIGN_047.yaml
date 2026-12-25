@@ -1,0 +1,24 @@
+scenario_id: BENIGN_047
+scenario_type: benign
+scenario_class: benign_stable
+entrypoint: apps.benign.Benign047
+leak_types:
+  []
+description: "Наблюдатель подключается и снимается"
+expected_behavior: "захваченное состояние освобождается"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: constant
+expected_detection_characteristics: "G2: нет роста listeners"
+retention_mechanism: "наблюдатель подключается и снимается в том же запросе"
+classification_rationale: "захваченное состояние освобождается"
+combination: "single:ObserverListenerRemoved"
+parameters:
+  stateKiB: 8
+load:
+  base_rps: 60.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - ObserverListenerRemoved
+seed: 1799

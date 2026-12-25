@@ -1,0 +1,24 @@
+scenario_id: LEAK_005
+scenario_type: leak
+scenario_class: heap_retention
+entrypoint: apps.leak.Leak005
+leak_types:
+  - Inner Class Reference
+description: "Inner Class Reference: крупный внешний объект 64 МиБ удерживается через this$0"
+expected_behavior: "быстрый рост при низком RPS"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G1: крутой наклон; G2: концентрация на классе внутреннего класса"
+retention_mechanism: "нестатический внутренний класс неявно держит this$0 -> большое поле"
+classification_rationale: "утечка через скрытую ссылку на внешний экземпляр"
+combination: "single:InnerClassReference"
+parameters:
+  warehouseKiB: 5
+load:
+  base_rps: 20.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - InnerClassReference
+seed: 85

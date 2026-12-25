@@ -1,0 +1,25 @@
+scenario_id: LEAK_047
+scenario_type: leak
+scenario_class: resource_leak
+entrypoint: apps.leak.Leak047
+leak_types:
+  - HttpClient Leak
+description: "HttpClient Leak с несколькими клиентами на запрос"
+expected_behavior: "быстрый рост числа потоков вне кучи"
+expected_memory_domain:
+  - threads
+  - native
+expected_growth_pattern: linear
+expected_detection_characteristics: "G1: слабый рост, container: сильный рост RSS"
+retention_mechanism: "новый HttpClient на каждый запрос"
+classification_rationale: "каждый клиент поднимает пул потоков и NIO-селектор вне кучи"
+combination: "single:HttpClientLeak"
+parameters:
+  clientsPerRequest: 4
+load:
+  base_rps: 30.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - HttpClientLeak
+seed: 799

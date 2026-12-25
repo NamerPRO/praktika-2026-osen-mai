@@ -1,0 +1,25 @@
+scenario_id: LEAK_086
+scenario_type: leak
+scenario_class: unbounded_growth
+entrypoint: apps.leak.Leak086
+leak_types:
+  - Properties Growth
+description: "Properties Growth с большим числом ключей"
+expected_behavior: "много мелких записей"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G2: рост числа записей"
+retention_mechanism: "долгоживущий Properties с постоянным добавлением ключей"
+classification_rationale: "структура растёт неограниченно"
+combination: "single:PropertiesGrowth"
+parameters:
+  perRequest: 1000
+  valueChars: 128
+load:
+  base_rps: 40.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - PropertiesGrowth
+seed: 1462

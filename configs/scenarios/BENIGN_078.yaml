@@ -1,0 +1,27 @@
+scenario_id: BENIGN_078
+scenario_type: benign
+scenario_class: benign_spike_release
+entrypoint: apps.benign.Benign078
+leak_types:
+  []
+description: "Комбинация: временный пик + генерация отчётов"
+expected_behavior: "высокие пики с освобождением"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: spike_release
+expected_detection_characteristics: "устойчивость к пикам"
+retention_mechanism: "временный большой пик с последующим освобождением + генерация отчёта с освобождением промежуточных структур"
+classification_rationale: "heap возвращается к базовому уровню | память возвращается после запроса"
+combination: "TempSpikeThenRelease, ReportGeneration"
+parameters:
+  cooldownSec: 30
+  spikeMiB: 64
+  rows: 10000
+load:
+  base_rps: 40.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - TempSpikeThenRelease
+  - ReportGeneration
+seed: 2326

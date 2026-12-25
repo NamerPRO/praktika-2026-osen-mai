@@ -1,0 +1,24 @@
+{
+  "n_rows": 50,
+  "n_leak": 25,
+  "n_benign": 25,
+  "n_legacy_features": 862,
+  "n_ablation_features": 110,
+  "legacy_nan_fraction": 0.023248259860788864,
+  "ablation_nan_fraction": 0.14545454545454545,
+  "g1_score_available": 0,
+  "g1_hMaxR_nan": 50,
+  "g1_f1_nan": 50,
+  "ygc_nan_fraction": 0.0,
+  "f1_nan_fraction": 0.0,
+  "f3_main_nan": 0,
+  "f3_pairs_valid_sum": 55.0,
+  "f5_sufficient": 50,
+  "f4_available": 0,
+  "f6_available": 50,
+  "g1_status_distribution": {
+    "0": 25,
+    "1": 25
+  },
+  "elapsed_sec": 18.2
+}

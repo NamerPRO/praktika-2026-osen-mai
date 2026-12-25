@@ -1,0 +1,39 @@
+{
+  "n_samples": 160,
+  "same_sample_order_all_variants": true,
+  "unique_sample_ids": true,
+  "required_service_fields_present": true,
+  "no_nan_in_frames": {
+    "A": true,
+    "B": true,
+    "C": true
+  },
+  "n_features": {
+    "A": 8,
+    "B": 16,
+    "C": 24
+  },
+  "expected_feature_counts": {
+    "A": 8,
+    "B": 16,
+    "C": 24
+  },
+  "feature_names_match": true,
+  "no_service_fields_used_as_features": true,
+  "label_counts": {
+    "0": 130,
+    "1": 30
+  },
+  "data_quality_counts": {
+    "OK": 156,
+    "EXCESSIVE_SEGMENTS": 3,
+    "MERGED_DEGRADED": 1
+  },
+  "mask_matches_real_segments": true,
+  "padding_zero_tails": true,
+  "sum_normalized_durations_equals_1": true,
+  "sum_d_norm_max_abs_error": 0.0,
+  "original_segment_count_ge_merged": true,
+  "merged_count_equals_K_when_merged": true,
+  "all_checks_passed": true
+}

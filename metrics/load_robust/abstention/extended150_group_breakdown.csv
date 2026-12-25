@@ -1,0 +1,21 @@
+model_kind,group,n,n_leak,predict_n,abstain_n,correct_predict_n,incorrect_predict_n,abstain_codes
+catboost,combined_benign,15,0,14,1,14,0,"{""LOW_CONFIDENCE"": 1}"
+catboost,cross_domain_leak,15,15,15,0,15,0,{}
+catboost,heap_transient_bounded_negative,15,0,15,0,15,0,{}
+catboost,legacy_heap_leak_extra,15,15,13,2,12,1,"{""LOW_CONFIDENCE"": 2}"
+catboost,offheap_benign,15,0,15,0,14,1,{}
+catboost,offheap_leak,15,15,15,0,15,0,{}
+catboost,threads_benign,15,0,15,0,15,0,{}
+catboost,threads_heap_leak,15,15,15,0,15,0,{}
+catboost,threads_leak,15,15,15,0,15,0,{}
+catboost,threads_resource_exhaustion,15,0,12,3,12,0,"{""INSUFFICIENT_DATA"": 3}"
+random_forest,combined_benign,15,0,15,0,15,0,{}
+random_forest,cross_domain_leak,15,15,15,0,15,0,{}
+random_forest,heap_transient_bounded_negative,15,0,15,0,15,0,{}
+random_forest,legacy_heap_leak_extra,15,15,12,3,9,3,"{""LOW_CONFIDENCE"": 3}"
+random_forest,offheap_benign,15,0,15,0,12,3,{}
+random_forest,offheap_leak,15,15,15,0,15,0,{}
+random_forest,threads_benign,15,0,15,0,15,0,{}
+random_forest,threads_heap_leak,15,15,15,0,15,0,{}
+random_forest,threads_leak,15,15,15,0,15,0,{}
+random_forest,threads_resource_exhaustion,15,0,12,3,12,0,"{""INSUFFICIENT_DATA"": 3}"

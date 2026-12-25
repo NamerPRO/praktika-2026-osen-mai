@@ -1,0 +1,25 @@
+scenario_id: LEAK_009
+scenario_type: leak
+scenario_class: heap_retention
+entrypoint: apps.leak.Leak009
+leak_types:
+  - SubList View
+description: "SubList View: subList хранит ссылку на весь список событий"
+expected_behavior: "логически 10 элементов удерживают всю историю"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G1: устойчивый рост удерживаемой родительской структуры"
+retention_mechanism: "subList-представление хранит ссылку на весь исходный список"
+classification_rationale: "логически 10 элементов удерживают миллион исторических элементов"
+combination: "single:SubListView"
+parameters:
+  eventKiB: 8
+  eventsPerRequest: 4
+load:
+  base_rps: 60.0
+  base_concurrency: 6.0
+profile: constant
+mechanisms:
+  - SubListView
+seed: 153

@@ -1,0 +1,37 @@
+{
+  "n_rows_eval": 444,
+  "model_families": [
+    "catboost",
+    "random_forest"
+  ],
+  "experiments": [
+    "E1_C2",
+    "E2_C2_G1",
+    "E3_C2_G2",
+    "E4_C2_G1_G2",
+    "E5_C2_G1_G2_G3_Q",
+    "E5_F_C2_G1_G2_G3_Q_F",
+    "E6_D_G1_G2_G3",
+    "E6_F_D_G1_G2_G3_F"
+  ],
+  "protocols": [
+    "raw_05",
+    "inner_threshold",
+    "calibrated_05"
+  ],
+  "by_source_n": {
+    "leak_tests": {
+      "n": 84,
+      "n_leak": 84
+    },
+    "real_160": {
+      "n": 160,
+      "n_leak": 30
+    },
+    "synthetic": {
+      "n": 200,
+      "n_leak": 100
+    }
+  },
+  "metrics_wide_rows": 48
+}

@@ -1,0 +1,25 @@
+scenario_id: LEAK_038
+scenario_type: leak
+scenario_class: heap_retention
+entrypoint: apps.leak.Leak038
+leak_types:
+  - Hibernate Persistence Context
+description: "Hibernate Persistence Context: кэш первого уровня не очищается"
+expected_behavior: "объём пропорционален числу обработанных сущностей"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G2: кандидат — сущности/byte[] контекста"
+retention_mechanism: "кэш первого уровня не очищается до конца транзакции"
+classification_rationale: "все прочитанные сущности остаются в персистентном контексте"
+combination: "single:PersistenceContext"
+parameters:
+  entitiesPerTransaction: 500
+  entityKiB: 4
+load:
+  base_rps: 30.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - PersistenceContext
+seed: 646

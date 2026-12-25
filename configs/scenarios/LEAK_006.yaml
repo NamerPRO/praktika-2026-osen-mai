@@ -1,0 +1,24 @@
+scenario_id: LEAK_006
+scenario_type: leak
+scenario_class: heap_retention
+entrypoint: apps.leak.Leak006
+leak_types:
+  - Inner Class Reference
+description: "Inner Class Reference с постепенным разгоном нагрузки"
+expected_behavior: "рост ускоряется вместе с RPS, но базовый уровень после GC тоже растёт"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "проверка сопоставления окон по нагрузке (matched load)"
+retention_mechanism: "нестатический внутренний класс неявно держит this$0 -> большое поле"
+classification_rationale: "утечка через скрытую ссылку на внешний экземпляр"
+combination: "single:InnerClassReference"
+parameters:
+  warehouseBytes: 224
+load:
+  base_rps: 40.0
+  base_concurrency: 8.0
+profile: linear
+mechanisms:
+  - InnerClassReference
+seed: 102

@@ -1,0 +1,28 @@
+scenario_id: BENIGN_079
+scenario_type: benign
+scenario_class: benign_streaming
+entrypoint: apps.benign.Benign079
+leak_types:
+  []
+description: "Комбинация: потоковый разбор + скользящее окно"
+expected_behavior: "ограниченные буферы и окно"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: fill_then_flat
+expected_detection_characteristics: "стабильно"
+retention_mechanism: "потоковая обработка по чанкам без удержания входа + скользящее окно на ArrayDeque фиксированного размера"
+classification_rationale: "память пропорциональна одному чанку | окно ограничено, старое вытесняется"
+combination: "StreamingParse, SlidingWindowDeque"
+parameters:
+  chunkKiB: 8
+  chunks: 64
+  eventKiB: 4
+  maxWindow: 128
+load:
+  base_rps: 60.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - StreamingParse
+  - SlidingWindowDeque
+seed: 2343

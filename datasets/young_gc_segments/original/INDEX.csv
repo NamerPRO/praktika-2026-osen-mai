@@ -1,0 +1,229 @@
+scenario_id,folder,wave,scenario_type,scenario_class,source_group,n_young_gc,n_segments,segmentation_method,segment_types,slopes_mib_per_min_json,png
+BENIGN_001,BENIGN_001,col_20261220_full_w01,benign,benign_stable,benign_pkg,9,1,attempt2_robust_tukey_dp,linear,[0.030981],BENIGN_001.png
+BENIGN_002,BENIGN_002,col_20261220_full_w01,benign,benign_stable,benign_pkg,35,1,attempt2_robust_tukey_dp,linear,[0.024821],BENIGN_002.png
+BENIGN_003,BENIGN_003,col_20261220_full_w01,benign,benign_warmup,benign_pkg,3,2,sparse_polyline_interpolation,sparse_polyline;sparse_polyline,"[0.012407, 0.015985]",BENIGN_003.png
+BENIGN_004,BENIGN_004,col_20261220_full_w01,benign,benign_warmup,benign_pkg,4,3,sparse_polyline_interpolation,sparse_polyline;sparse_polyline;sparse_polyline,"[-0.007173, 0.013862, 0.041081]",BENIGN_004.png
+BENIGN_005,BENIGN_005,col_20261220_full_w01,benign,benign_warmup,benign_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.007143],BENIGN_005.png
+BENIGN_006,BENIGN_006,col_20261220_full_w01,benign,benign_bounded_cache,benign_pkg,63,1,attempt2_robust_tukey_dp,linear,[1.156336],BENIGN_006.png
+BENIGN_007,BENIGN_007,col_20261220_full_w01,benign,benign_bounded_cache,benign_pkg,26,4,attempt2_robust_tukey_dp,linear;linear;linear;linear,"[45.848515, 40.122744, -0.649139, -14.297125]",BENIGN_007.png
+BENIGN_008,BENIGN_008,col_20261220_full_w01,benign,benign_bounded_cache,benign_pkg,248,2,attempt2_robust_tukey_dp,linear;linear,"[-0.467386, -0.306634]",BENIGN_008.png
+BENIGN_009,BENIGN_009,col_20261220_full_w01,benign,benign_bounded_cache,benign_pkg,14,1,attempt2_robust_tukey_dp,linear,[0.016763],BENIGN_009.png
+BENIGN_010,BENIGN_010,col_20261220_full_w01,benign,benign_bounded_cache,benign_pkg,20,4,attempt2_robust_tukey_dp,linear;linear;linear;linear,"[25.523646, 39.232849, 37.984724, 37.346471]",BENIGN_010.png
+BENIGN_011,BENIGN_011,col_20261220_full_w01,benign,benign_bounded_cache,benign_pkg,4,3,sparse_polyline_interpolation,sparse_polyline;sparse_polyline;sparse_polyline,"[4.689643, 2.373121, 2.052436]",BENIGN_011.png
+BENIGN_012,BENIGN_012,col_20261220_full_w01,benign,benign_bounded_cache,benign_pkg,6,2,attempt2_robust_tukey_dp,linear;linear,"[17.583239, 3.249565]",BENIGN_012.png
+BENIGN_013,BENIGN_013,col_20261220_full_w01,benign,benign_bounded_cache,benign_pkg,3,2,sparse_polyline_interpolation,sparse_polyline;sparse_polyline,"[22.462579, 4.970827]",BENIGN_013.png
+BENIGN_014,BENIGN_014,col_20261220_full_w02,benign,benign_bounded_cache,benign_pkg,4,3,sparse_polyline_interpolation,sparse_polyline;sparse_polyline;sparse_polyline,"[15.722177, 14.725914, 1.486075]",BENIGN_014.png
+BENIGN_015,BENIGN_015,col_20261220_full_w02,benign,benign_load_change,benign_pkg,40,1,attempt2_robust_tukey_dp,linear,[0.023876],BENIGN_015.png
+BENIGN_016,BENIGN_016,col_20261220_full_w02,benign,benign_load_change,benign_pkg,21,1,attempt2_robust_tukey_dp,linear,[0.027124],BENIGN_016.png
+BENIGN_017,BENIGN_017,col_20261220_full_w02,benign,benign_periodic,benign_pkg,29,1,attempt2_robust_tukey_dp,oscillation_plateau,[0.0],BENIGN_017.png
+BENIGN_018,BENIGN_018,col_20261220_full_w02,benign,benign_periodic,benign_pkg,44,1,attempt2_robust_tukey_dp,oscillation_plateau,[0.0],BENIGN_018.png
+BENIGN_019,BENIGN_019,col_20261220_full_w02,benign,benign_periodic,benign_pkg,14,3,attempt2_robust_tukey_dp,linear;linear;linear,"[32.15529, 15.824274, 27.094538]",BENIGN_019.png
+BENIGN_020,BENIGN_020,col_20261220_full_w02,benign,benign_spike_release,benign_pkg,184,1,attempt2_robust_tukey_dp,oscillation_plateau,[0.0],BENIGN_020.png
+BENIGN_021,BENIGN_021,col_20261220_full_w02,benign,benign_spike_release,benign_pkg,126,1,attempt2_robust_tukey_dp,oscillation_plateau,[0.0],BENIGN_021.png
+BENIGN_022,BENIGN_022,col_20261220_full_w02,benign,benign_spike_release,benign_pkg,187,1,attempt2_robust_tukey_dp,oscillation_plateau,[0.0],BENIGN_022.png
+BENIGN_023,BENIGN_023,col_20261220_full_w02,benign,benign_churn,benign_pkg,188,1,attempt2_robust_tukey_dp,linear,[0.043467],BENIGN_023.png
+BENIGN_024,BENIGN_024,col_20261220_full_w02,benign,benign_churn,benign_pkg,185,1,attempt2_robust_tukey_dp,linear,[0.042719],BENIGN_024.png
+BENIGN_025,BENIGN_025,col_20261220_full_w02,benign,benign_pool_normal,benign_pkg,3,2,sparse_polyline_interpolation,sparse_polyline;sparse_polyline,"[-0.103697, 0.030757]",BENIGN_025.png
+BENIGN_026,BENIGN_026,col_20261220_full_w02,benign,benign_pool_normal,benign_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.003219],BENIGN_026.png
+BENIGN_027,BENIGN_027,col_20261220_full_w03,benign,benign_pool_normal,benign_pkg,1,1,sparse_polyline_interpolation,sparse_constant,[0.0],BENIGN_027.png
+BENIGN_028,BENIGN_028,col_20261220_full_w03,benign,benign_pool_normal,benign_pkg,1,1,sparse_polyline_interpolation,sparse_constant,[0.0],BENIGN_028.png
+BENIGN_029,BENIGN_029,col_20261220_full_w03,benign,benign_pool_normal,benign_pkg,1,1,sparse_polyline_interpolation,sparse_constant,[0.0],BENIGN_029.png
+BENIGN_030,BENIGN_030,col_20261220_full_w03,benign,benign_bounded_queue,benign_pkg,7,1,attempt2_robust_tukey_dp,linear,[0.015848],BENIGN_030.png
+BENIGN_031,BENIGN_031,col_20261220_full_w03,benign,benign_bounded_queue,benign_pkg,64,1,attempt2_robust_tukey_dp,linear,[0.034806],BENIGN_031.png
+BENIGN_032,BENIGN_032,col_20261220_full_w03,benign,benign_offheap_pool,benign_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.014161],BENIGN_032.png
+BENIGN_033,BENIGN_033,col_20261220_full_w03,benign,benign_offheap_pool,benign_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.016649],BENIGN_033.png
+BENIGN_034,BENIGN_034,col_20261220_full_w03,benign,benign_offheap_pool,benign_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.019317],BENIGN_034.png
+BENIGN_035,BENIGN_035,col_20261220_full_w03,benign,benign_offheap_pool,benign_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.026332],BENIGN_035.png
+BENIGN_036,BENIGN_036,col_20261220_full_w03,benign,benign_offheap_pool,benign_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.021503],BENIGN_036.png
+BENIGN_037,BENIGN_037,col_20261220_full_w03,benign,benign_reference,benign_pkg,8,1,attempt2_robust_tukey_dp,linear,[0.026647],BENIGN_037.png
+BENIGN_038,BENIGN_038,col_20261220_full_w03,benign,benign_reference,benign_pkg,35,1,attempt2_robust_tukey_dp,linear,[0.038349],BENIGN_038.png
+BENIGN_039,BENIGN_039,col_20261220_full_w03,benign,benign_reference,benign_pkg,22,2,attempt2_robust_tukey_dp,linear;linear,"[84.566027, 0.030035]",BENIGN_039.png
+BENIGN_040,BENIGN_040,col_20261220_full_w04,benign,benign_reference,benign_pkg,1196,1,attempt2_robust_tukey_dp,oscillation_plateau,[0.0],BENIGN_040.png
+BENIGN_041,BENIGN_041,col_20261220_full_w04,benign,benign_bounded_cache,benign_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.010778],BENIGN_041.png
+BENIGN_042,BENIGN_042,col_20261220_full_w04,benign,benign_bounded_cache,benign_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.008136],BENIGN_042.png
+BENIGN_043,BENIGN_043,col_20261220_full_w04,benign,benign_bounded_cache,benign_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.036815],BENIGN_043.png
+BENIGN_044,BENIGN_044,col_20261220_full_w04,benign,benign_stable,benign_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.010687],BENIGN_044.png
+BENIGN_045,BENIGN_045,col_20261220_full_w04,benign,benign_timer,benign_pkg,8,1,attempt2_robust_tukey_dp,linear,[0.010992],BENIGN_045.png
+BENIGN_046,BENIGN_046,col_20261220_full_w04,benign,benign_timer,benign_pkg,43,1,attempt2_robust_tukey_dp,linear,[0.023691],BENIGN_046.png
+BENIGN_047,BENIGN_047,col_20261220_full_w04,benign,benign_stable,benign_pkg,5,4,sparse_polyline_interpolation,sparse_polyline;sparse_polyline;sparse_polyline;sparse_polyline,"[-0.020306, 0.005311, 0.026279, 0.039758]",BENIGN_047.png
+BENIGN_048,BENIGN_048,col_20261220_full_w04,benign,benign_stable,benign_pkg,21,1,attempt2_robust_tukey_dp,linear,[0.026737],BENIGN_048.png
+BENIGN_049,BENIGN_049,col_20261220_full_w04,benign,benign_stable,benign_pkg,25,1,attempt2_robust_tukey_dp,linear,[0.028282],BENIGN_049.png
+BENIGN_050,BENIGN_050,col_20261220_full_w04,benign,benign_stable,benign_pkg,99,1,attempt2_robust_tukey_dp,linear,[0.039264],BENIGN_050.png
+BENIGN_051,BENIGN_051,col_20261220_full_w04,benign,benign_stable,benign_pkg,1117,1,attempt2_robust_tukey_dp,oscillation_plateau,[0.0],BENIGN_051.png
+BENIGN_052,BENIGN_052,col_20261220_full_w04,benign,benign_stable,benign_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.020425],BENIGN_052.png
+BENIGN_053,BENIGN_053,col_20261220_full_w05,benign,benign_stable,benign_pkg,3,2,sparse_polyline_interpolation,sparse_polyline;sparse_polyline,"[-0.540732, 0.017247]",BENIGN_053.png
+BENIGN_054,BENIGN_054,col_20261220_full_w05,benign,benign_streaming,benign_pkg,91,1,attempt2_robust_tukey_dp,linear,[0.036838],BENIGN_054.png
+BENIGN_055,BENIGN_055,col_20261220_full_w05,benign,benign_streaming,benign_pkg,480,1,attempt2_robust_tukey_dp,linear,[0.056081],BENIGN_055.png
+BENIGN_056,BENIGN_056,col_20261220_full_w05,benign,benign_streaming,benign_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.928823],BENIGN_056.png
+BENIGN_057,BENIGN_057,col_20261220_full_w05,benign,benign_streaming,benign_pkg,3,2,sparse_polyline_interpolation,sparse_polyline;sparse_polyline,"[1.131863, 1.767202]",BENIGN_057.png
+BENIGN_058,BENIGN_058,col_20261220_full_w05,benign,benign_streaming,benign_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[2.403746],BENIGN_058.png
+BENIGN_059,BENIGN_059,col_20261220_full_w05,benign,benign_streaming,benign_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.009324],BENIGN_059.png
+BENIGN_060,BENIGN_060,col_20261220_full_w05,benign,benign_streaming,benign_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.019257],BENIGN_060.png
+BENIGN_061,BENIGN_061,col_20261220_full_w05,benign,benign_streaming,benign_pkg,4,3,sparse_polyline_interpolation,sparse_polyline;sparse_polyline;sparse_polyline,"[-0.013466, 0.048248, 0.028424]",BENIGN_061.png
+BENIGN_062,BENIGN_062,col_20261220_full_w05,benign,benign_streaming,benign_pkg,5,4,sparse_polyline_interpolation,sparse_polyline;sparse_polyline;sparse_polyline;sparse_polyline,"[-0.013435, 0.05316, 0.037255, 0.056773]",BENIGN_062.png
+BENIGN_063,BENIGN_063,col_20261220_full_w05,benign,benign_spike_release,benign_pkg,44,1,attempt2_robust_tukey_dp,linear,[0.03295],BENIGN_063.png
+BENIGN_064,BENIGN_064,col_20261220_full_w05,benign,benign_spike_release,benign_pkg,5355,1,attempt2_robust_tukey_dp,oscillation_plateau,[0.0],BENIGN_064.png
+BENIGN_065,BENIGN_065,col_20261220_full_w05,benign,benign_pool_normal,benign_pkg,1,1,sparse_polyline_interpolation,sparse_constant,[0.0],BENIGN_065.png
+BENIGN_066,BENIGN_066,col_20261220_full_w06,benign,benign_pool_normal,benign_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.028641],BENIGN_066.png
+BENIGN_067,BENIGN_067,col_20261220_full_w06,benign,benign_streaming,benign_pkg,25,1,attempt2_robust_tukey_dp,linear,[0.02744],BENIGN_067.png
+BENIGN_068,BENIGN_068,col_20261220_full_w06,benign,benign_streaming,benign_pkg,12,1,attempt2_robust_tukey_dp,linear,[0.024265],BENIGN_068.png
+BENIGN_069,BENIGN_069,col_20261220_full_w06,benign,benign_stable,benign_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.011223],BENIGN_069.png
+BENIGN_070,BENIGN_070,col_20261220_full_w06,benign,benign_pool_normal,benign_pkg,10,1,attempt2_robust_tukey_dp,linear,[0.025992],BENIGN_070.png
+BENIGN_071,BENIGN_071,col_20261220_full_w06,benign,benign_pool_normal,benign_pkg,79,1,attempt2_robust_tukey_dp,linear,[0.035352],BENIGN_071.png
+BENIGN_072,BENIGN_072,col_20261220_full_w06,benign,benign_warmup,benign_pkg,42,7,attempt2_robust_tukey_dp,linear;linear;linear;linear;linear;linear;linear,"[52.09739, 0.001224, -21.257218, -15.591343, -29.517407, -26.641013, -22.925724]",BENIGN_072.png
+BENIGN_073,BENIGN_073,col_20261220_full_w06,benign,benign_bounded_cache,benign_pkg,39,6,attempt2_robust_tukey_dp,linear;linear;linear;linear;linear;linear,"[47.190977, -6.194007, -10.851339, -28.002377, -13.467266, 4.593865]",BENIGN_073.png
+BENIGN_074,BENIGN_074,col_20261220_full_w06,benign,benign_bounded_cache,benign_pkg,6,2,attempt2_robust_tukey_dp,linear;linear,"[2.476583, -0.022538]",BENIGN_074.png
+BENIGN_075,BENIGN_075,col_20261220_full_w06,benign,benign_pool_normal,benign_pkg,1,1,sparse_polyline_interpolation,sparse_constant,[0.0],BENIGN_075.png
+BENIGN_076,BENIGN_076,col_20261220_full_w06,benign,benign_offheap_pool,benign_pkg,5,4,sparse_polyline_interpolation,sparse_polyline;sparse_polyline;sparse_polyline;sparse_polyline,"[-0.033956, 0.039295, 0.051843, -0.005663]",BENIGN_076.png
+BENIGN_077,BENIGN_077,col_20261220_full_w06,benign,benign_periodic,benign_pkg,866,1,attempt2_robust_tukey_dp,oscillation_plateau,[0.0],BENIGN_077.png
+BENIGN_078,BENIGN_078,col_20261220_full_w06,benign,benign_spike_release,benign_pkg,1756,1,attempt2_robust_tukey_dp,oscillation_plateau,[0.0],BENIGN_078.png
+BENIGN_079,BENIGN_079,col_20261220_full_w07,benign,benign_streaming,benign_pkg,181,1,attempt2_robust_tukey_dp,linear,[0.039572],BENIGN_079.png
+BENIGN_080,BENIGN_080,col_20261220_full_w07,benign,benign_streaming,benign_pkg,27,4,attempt2_robust_tukey_dp,linear;linear;linear;linear,"[7.712817, 7.628636, 7.607267, 6.472345]",BENIGN_080.png
+BENIGN_081,BENIGN_081,col_20261220_full_w07,benign,benign_stable,benign_pkg,15,1,attempt2_robust_tukey_dp,linear,[0.036608],BENIGN_081.png
+BENIGN_082,BENIGN_082,col_20261220_full_w07,benign,benign_reference,benign_pkg,719,1,attempt2_robust_tukey_dp,oscillation_plateau,[0.0],BENIGN_082.png
+BENIGN_083,BENIGN_083,col_20261220_full_w07,benign,benign_stable,benign_pkg,3,2,sparse_polyline_interpolation,sparse_polyline;sparse_polyline,"[0.036, 0.036544]",BENIGN_083.png
+BENIGN_084,BENIGN_084,col_20261220_full_w07,benign,benign_bounded_cache,benign_pkg,72,1,attempt2_robust_tukey_dp,linear,[1.60655],BENIGN_084.png
+BENIGN_085,BENIGN_085,col_20261220_full_w07,benign,benign_warmup,benign_pkg,67,1,attempt2_robust_tukey_dp,linear,[0.035194],BENIGN_085.png
+BENIGN_086,BENIGN_086,col_20261220_full_w07,benign,benign_bounded_cache,benign_pkg,10,2,attempt2_robust_tukey_dp,linear;linear,"[7.380238, 0.102003]",BENIGN_086.png
+BENIGN_087,BENIGN_087,col_20261220_full_w07,benign,benign_pool_normal,benign_pkg,14,1,attempt2_robust_tukey_dp,linear,[0.026116],BENIGN_087.png
+BENIGN_088,BENIGN_088,col_20261220_full_w07,benign,benign_streaming,benign_pkg,46,1,attempt2_robust_tukey_dp,linear,[0.029208],BENIGN_088.png
+BENIGN_089,BENIGN_089,col_20261220_full_w07,benign,benign_bounded_cache,benign_pkg,9,1,attempt2_robust_tukey_dp,linear,[0.018343],BENIGN_089.png
+BENIGN_090,BENIGN_090,col_20261220_full_w07,benign,benign_streaming,benign_pkg,182,1,attempt2_robust_tukey_dp,linear,[3.934918],BENIGN_090.png
+BENIGN_091,BENIGN_091,col_20261220_full_w07,benign,benign_stable,benign_pkg,25,1,attempt2_robust_tukey_dp,linear,[0.029465],BENIGN_091.png
+BENIGN_092,BENIGN_092,col_20261220_full_w08,benign,benign_offheap_pool,benign_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.00961],BENIGN_092.png
+BENIGN_093,BENIGN_093,col_20261220_full_w08,benign,benign_stable,benign_pkg,160,1,attempt2_robust_tukey_dp,linear,[0.042837],BENIGN_093.png
+BENIGN_094,BENIGN_094,col_20261220_full_w08,benign,benign_bounded_cache,benign_pkg,21,5,attempt2_robust_tukey_dp,linear;linear;linear;linear;linear,"[13.438396, 21.724944, 46.573639, 18.263621, 18.889872]",BENIGN_094.png
+BENIGN_095,BENIGN_095,col_20261220_full_w08,benign,benign_pool_normal,benign_pkg,8,1,attempt2_robust_tukey_dp,linear,[0.023835],BENIGN_095.png
+BENIGN_096,BENIGN_096,col_20261220_full_w08,benign,benign_warmup,benign_pkg,37,7,attempt2_robust_tukey_dp,linear;linear;linear;linear;linear;linear;linear,"[51.675809, -9.834395, -15.680119, -18.606201, -17.369443, -18.309976, -21.075661]",BENIGN_096.png
+BENIGN_097,BENIGN_097,col_20261220_full_w08,benign,benign_periodic,benign_pkg,46,1,attempt2_robust_tukey_dp,linear,[0.056168],BENIGN_097.png
+BENIGN_098,BENIGN_098,col_20261220_full_w08,benign,benign_spike_release,benign_pkg,428,1,attempt2_robust_tukey_dp,oscillation_plateau,[0.0],BENIGN_098.png
+BENIGN_099,BENIGN_099,col_20261220_full_w08,benign,benign_load_change,benign_pkg,97,1,attempt2_robust_tukey_dp,linear,[0.037732],BENIGN_099.png
+BENIGN_100,BENIGN_100,col_20261220_full_w08,benign,benign_streaming,benign_pkg,25,2,attempt2_robust_tukey_dp,linear;linear,"[8.973487, 8.296319]",BENIGN_100.png
+LEAK_001,LEAK_001,col_20261220_full_w08,non_leak_transient,transient_retention,leak_pkg,233,1,attempt2_robust_tukey_dp,oscillation_plateau,[0.0],LEAK_001.png
+LEAK_002,LEAK_002,col_20261220_full_w08,non_leak_transient,transient_retention,leak_pkg,175,1,attempt2_robust_tukey_dp,oscillation_plateau,[0.0],LEAK_002.png
+LEAK_003,LEAK_003,col_20261220_full_w08,non_leak_transient,transient_retention,leak_pkg,1060,1,attempt2_robust_tukey_dp,oscillation_plateau,[0.0],LEAK_003.png
+LEAK_004,LEAK_004,col_20261220_full_w08,leak,heap_retention,leak_pkg,5,4,sparse_polyline_interpolation,sparse_polyline;sparse_polyline;sparse_polyline;sparse_polyline,"[10.904304, 10.972449, 10.874586, 11.463208]",LEAK_004.png
+LEAK_005,LEAK_005,col_20261220_full_w09,leak,heap_retention,leak_pkg,3,2,sparse_polyline_interpolation,sparse_polyline;sparse_polyline,"[5.96895, 6.177386]",LEAK_005.png
+LEAK_006,LEAK_006,col_20261220_full_w09,leak,heap_retention,leak_pkg,3,2,sparse_polyline_interpolation,sparse_polyline;sparse_polyline,"[4.624, 7.456649]",LEAK_006.png
+LEAK_007,LEAK_007,col_20261220_full_w09,leak,heap_retention,leak_pkg,3,2,sparse_polyline_interpolation,sparse_polyline;sparse_polyline,"[8.101947, 8.142818]",LEAK_007.png
+LEAK_008,LEAK_008,col_20261220_full_w09,leak,heap_retention,leak_pkg,4,3,sparse_polyline_interpolation,sparse_polyline;sparse_polyline;sparse_polyline,"[9.103248, 9.069373, 9.830644]",LEAK_008.png
+LEAK_009,LEAK_009,col_20261220_full_w09,leak,heap_retention,leak_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[3.580014],LEAK_009.png
+LEAK_010,LEAK_010,col_20261220_full_w09,leak,heap_retention,leak_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[1.794773],LEAK_010.png
+LEAK_011,LEAK_011,col_20261220_full_w09,leak,heap_retention,leak_pkg,4,3,sparse_polyline_interpolation,sparse_polyline;sparse_polyline;sparse_polyline,"[11.490793, 11.142105, 12.493712]",LEAK_011.png
+LEAK_012,LEAK_012,col_20261220_full_w09,leak,heap_retention,leak_pkg,6,2,attempt2_robust_tukey_dp,linear;linear,"[16.089241, 10.400065]",LEAK_012.png
+LEAK_013,LEAK_013,col_20261220_full_w09,leak,heap_retention,leak_pkg,5,4,sparse_polyline_interpolation,sparse_polyline;sparse_polyline;sparse_polyline;sparse_polyline,"[11.544323, 11.374705, 10.372011, 16.454286]",LEAK_013.png
+LEAK_014,LEAK_014,col_20261220_full_w09,leak,unbounded_growth,leak_pkg,3,2,sparse_polyline_interpolation,sparse_polyline;sparse_polyline,"[3.568672, 3.646301]",LEAK_014.png
+LEAK_015,LEAK_015,col_20261220_full_w09,leak,unbounded_growth,leak_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[2.278927],LEAK_015.png
+LEAK_016,LEAK_016,col_20261220_full_w09,non_leak_bounded,bounded_context,leak_pkg,13,1,attempt2_robust_tukey_dp,linear,[0.029026],LEAK_016.png
+LEAK_017,LEAK_017,col_20261220_full_w09,non_leak_bounded,bounded_context,leak_pkg,206,1,attempt2_robust_tukey_dp,oscillation_plateau,[0.0],LEAK_017.png
+LEAK_018,LEAK_018,col_20261220_full_w10,non_leak_bounded,bounded_context,leak_pkg,6,1,attempt2_robust_tukey_dp,linear,[0.018791],LEAK_018.png
+LEAK_019,LEAK_019,col_20261220_full_w10,non_leak_bounded,bounded_context,leak_pkg,29,1,attempt2_robust_tukey_dp,linear,[0.034947],LEAK_019.png
+LEAK_020,LEAK_020,col_20261220_full_w10,non_leak_bounded,bounded_context,leak_pkg,28,1,attempt2_robust_tukey_dp,linear,[0.020732],LEAK_020.png
+LEAK_021,LEAK_021,col_20261220_full_w10,leak,thread_leak,leak_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.012563],LEAK_021.png
+LEAK_022,LEAK_022,col_20261220_full_w10,leak,thread_leak,leak_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.012721],LEAK_022.png
+LEAK_023,LEAK_023,col_20261220_full_w10,leak,unbounded_growth,leak_pkg,18,5,attempt2_robust_tukey_dp,linear;linear;linear;linear;linear,"[8.182756, 53.988318, 55.661402, 57.28439, 54.939176]",LEAK_023.png
+LEAK_024,LEAK_024,col_20261220_full_w10,leak,unbounded_growth,leak_pkg,6,2,attempt2_robust_tukey_dp,linear;linear,"[11.220799, 6.167113]",LEAK_024.png
+LEAK_025,LEAK_025,col_20261220_full_w10,resource_exhaustion,resource_exhaustion,leak_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.021372],LEAK_025.png
+LEAK_026,LEAK_026,col_20261220_full_w10,resource_exhaustion,resource_exhaustion,leak_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.01549],LEAK_026.png
+LEAK_027,LEAK_027,col_20261220_full_w10,resource_exhaustion,resource_exhaustion,leak_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.058377],LEAK_027.png
+LEAK_028,LEAK_028,col_20261220_full_w10,resource_exhaustion,resource_exhaustion,leak_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.195658],LEAK_028.png
+LEAK_029,LEAK_029,col_20261220_full_w10,leak,unbounded_growth,leak_pkg,3,2,sparse_polyline_interpolation,sparse_polyline;sparse_polyline,"[5.308017, 5.496966]",LEAK_029.png
+LEAK_030,LEAK_030,col_20261220_full_w10,leak,unbounded_growth,leak_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[2.609805],LEAK_030.png
+LEAK_031,LEAK_031,col_20261220_full_w11,leak,unbounded_growth,leak_pkg,3,2,sparse_polyline_interpolation,sparse_polyline;sparse_polyline,"[7.226159, 7.427502]",LEAK_031.png
+LEAK_032,LEAK_032,col_20261220_full_w11,leak,unbounded_growth,leak_pkg,3,2,sparse_polyline_interpolation,sparse_polyline;sparse_polyline,"[6.293224, 6.61305]",LEAK_032.png
+LEAK_033,LEAK_033,col_20261220_full_w11,leak,unbounded_growth,leak_pkg,3,2,sparse_polyline_interpolation,sparse_polyline;sparse_polyline,"[5.316717, 5.528644]",LEAK_033.png
+LEAK_034,LEAK_034,col_20261220_full_w11,leak,unbounded_growth,leak_pkg,5,4,sparse_polyline_interpolation,sparse_polyline;sparse_polyline;sparse_polyline;sparse_polyline,"[6.840825, 7.339193, 8.113268, 6.510561]",LEAK_034.png
+LEAK_035,LEAK_035,col_20261220_full_w11,leak,unbounded_growth,leak_pkg,3,2,sparse_polyline_interpolation,sparse_polyline;sparse_polyline,"[4.252986, 4.470059]",LEAK_035.png
+LEAK_036,LEAK_036,col_20261220_full_w11,leak,heap_retention,leak_pkg,3,2,sparse_polyline_interpolation,sparse_polyline;sparse_polyline,"[1.993452, 2.292815]",LEAK_036.png
+LEAK_037,LEAK_037,col_20261220_full_w11,leak,heap_retention,leak_pkg,5,4,sparse_polyline_interpolation,sparse_polyline;sparse_polyline;sparse_polyline;sparse_polyline,"[6.483658, 6.62491, 6.966377, 7.15549]",LEAK_037.png
+LEAK_038,LEAK_038,col_20261220_full_w11,leak,heap_retention,leak_pkg,3,2,sparse_polyline_interpolation,sparse_polyline;sparse_polyline,"[5.365997, 5.552113]",LEAK_038.png
+LEAK_039,LEAK_039,col_20261220_full_w11,leak,heap_retention,leak_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[2.982825],LEAK_039.png
+LEAK_040,LEAK_040,col_20261220_full_w11,leak,metaspace_growth,leak_pkg,541,1,attempt2_robust_tukey_dp,oscillation_plateau,[0.0],LEAK_040.png
+LEAK_041,LEAK_041,col_20261220_full_w11,leak,metaspace_growth,leak_pkg,488,1,attempt2_robust_tukey_dp,linear,[4.287137],LEAK_041.png
+LEAK_042,LEAK_042,col_20261220_full_w11,leak,metaspace_growth,leak_pkg,1182,1,attempt2_robust_tukey_dp,oscillation_plateau,[0.0],LEAK_042.png
+LEAK_043,LEAK_043,col_20261220_full_w11,leak,metaspace_growth,leak_pkg,1695,1,attempt2_robust_tukey_dp,oscillation_plateau,[0.0],LEAK_043.png
+LEAK_044,LEAK_044,col_20261220_full_w12,leak,resource_leak,leak_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.021224],LEAK_044.png
+LEAK_045,LEAK_045,col_20261220_full_w12,leak,resource_leak,leak_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.011234],LEAK_045.png
+LEAK_046,LEAK_046,col_20261220_full_w12,leak,resource_leak,leak_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.218658],LEAK_046.png
+LEAK_047,LEAK_047,col_20261220_full_w12,leak,resource_leak,leak_pkg,1,1,sparse_polyline_interpolation,sparse_constant,[0.0],LEAK_047.png
+LEAK_048,LEAK_048,col_20261220_full_w12,leak,heap_retention,leak_pkg,4,3,sparse_polyline_interpolation,sparse_polyline;sparse_polyline;sparse_polyline,"[4.793292, 4.973807, 113.311829]",LEAK_048.png
+LEAK_049,LEAK_049,col_20261220_full_w12,leak,heap_retention,leak_pkg,6,1,attempt2_robust_tukey_dp,linear,[10.040985],LEAK_049.png
+LEAK_050,LEAK_050,col_20261220_full_w12,leak,offheap_accumulation,leak_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.354069],LEAK_050.png
+LEAK_051,LEAK_051,col_20261220_full_w12,leak,offheap_accumulation,leak_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.278662],LEAK_051.png
+LEAK_052,LEAK_052,col_20261220_full_w12,leak,offheap_accumulation,leak_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.888327],LEAK_052.png
+LEAK_053,LEAK_053,col_20261220_full_w12,leak,native_fragmentation,leak_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.007507],LEAK_053.png
+LEAK_054,LEAK_054,col_20261220_full_w12,leak,native_fragmentation,leak_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.01829],LEAK_054.png
+LEAK_055,LEAK_055,col_20261220_full_w12,leak,offheap_accumulation,leak_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.482972],LEAK_055.png
+LEAK_056,LEAK_056,col_20261220_full_w12,leak,offheap_accumulation,leak_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.31929],LEAK_056.png
+LEAK_057,LEAK_057,col_20261220_full_w13,non_leak_transient,input_burst_transient,leak_pkg,41,1,attempt2_robust_tukey_dp,linear,[0.028657],LEAK_057.png
+LEAK_058,LEAK_058,col_20261220_full_w13,non_leak_transient,input_burst_transient,leak_pkg,88,1,attempt2_robust_tukey_dp,linear,[0.034279],LEAK_058.png
+LEAK_059,LEAK_059,col_20261220_full_w13,non_leak_transient,input_burst_transient,leak_pkg,705,1,attempt2_robust_tukey_dp,oscillation_plateau,[0.0],LEAK_059.png
+LEAK_060,LEAK_060,col_20261220_full_w13,non_leak_transient,input_burst_transient,leak_pkg,48,1,attempt2_robust_tukey_dp,linear,[0.034853],LEAK_060.png
+LEAK_061,LEAK_061,col_20261220_full_w13,leak,input_driven,leak_pkg,3,2,sparse_polyline_interpolation,sparse_polyline;sparse_polyline,"[5.916085, 6.040953]",LEAK_061.png
+LEAK_062,LEAK_062,col_20261220_full_w13,leak,input_driven,leak_pkg,3,2,sparse_polyline_interpolation,sparse_polyline;sparse_polyline,"[5.312994, 5.514324]",LEAK_062.png
+LEAK_063,LEAK_063,col_20261220_full_w13,leak,heap_retention,leak_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[2.538769],LEAK_063.png
+LEAK_064,LEAK_064,col_20261220_full_w13,leak,heap_retention,leak_pkg,3,2,sparse_polyline_interpolation,sparse_polyline;sparse_polyline,"[7.133511, 7.375536]",LEAK_064.png
+LEAK_065,LEAK_065,col_20261220_full_w13,leak,heap_retention,leak_pkg,3,2,sparse_polyline_interpolation,sparse_polyline;sparse_polyline,"[6.083881, 6.319301]",LEAK_065.png
+LEAK_066,LEAK_066,col_20261220_full_w13,leak,heap_retention,leak_pkg,3,2,sparse_polyline_interpolation,sparse_polyline;sparse_polyline,"[5.017817, 5.056814]",LEAK_066.png
+LEAK_067,LEAK_067,col_20261220_full_w13,leak,heap_retention,leak_pkg,3,2,sparse_polyline_interpolation,sparse_polyline;sparse_polyline,"[7.382383, 7.590365]",LEAK_067.png
+LEAK_068,LEAK_068,col_20261220_full_w13,leak,heap_retention,leak_pkg,3,2,sparse_polyline_interpolation,sparse_polyline;sparse_polyline,"[6.421109, 6.538179]",LEAK_068.png
+LEAK_069,LEAK_069,col_20261220_full_w13,leak,heap_retention,leak_pkg,3,2,sparse_polyline_interpolation,sparse_polyline;sparse_polyline,"[4.239691, 4.061856]",LEAK_069.png
+LEAK_070,LEAK_070,col_20261220_full_w14,leak,heap_retention,leak_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[1.152539],LEAK_070.png
+LEAK_071,LEAK_071,col_20261220_full_w14,leak,pressure_dependent_retention,leak_pkg,3,2,sparse_polyline_interpolation,sparse_polyline;sparse_polyline,"[6.503612, 6.699993]",LEAK_071.png
+LEAK_072,LEAK_072,col_20261220_full_w14,leak,pressure_dependent_retention,leak_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[2.037948],LEAK_072.png
+LEAK_073,LEAK_073,col_20261220_full_w14,leak,unbounded_growth,leak_pkg,3,2,sparse_polyline_interpolation,sparse_polyline;sparse_polyline,"[7.604703, 7.65611]",LEAK_073.png
+LEAK_074,LEAK_074,col_20261220_full_w14,leak,unbounded_growth,leak_pkg,3,2,sparse_polyline_interpolation,sparse_polyline;sparse_polyline,"[4.874889, 5.052678]",LEAK_074.png
+LEAK_075,LEAK_075,col_20261220_full_w14,leak,unbounded_growth,leak_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[3.935626],LEAK_075.png
+LEAK_076,LEAK_076,col_20261220_full_w14,leak,unbounded_growth,leak_pkg,3,2,sparse_polyline_interpolation,sparse_polyline;sparse_polyline,"[7.377681, 7.570373]",LEAK_076.png
+LEAK_077,LEAK_077,col_20261220_full_w14,leak,unbounded_growth,leak_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[7.271806],LEAK_077.png
+LEAK_078,LEAK_078,col_20261220_full_w14,leak,unbounded_growth,leak_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[6.18636],LEAK_078.png
+LEAK_079,LEAK_079,col_20261220_full_w14,leak,resource_leak,leak_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.014435],LEAK_079.png
+LEAK_080,LEAK_080,col_20261220_full_w14,leak,resource_leak,leak_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.004289],LEAK_080.png
+LEAK_081,LEAK_081,col_20261220_full_w14,leak,heap_retention,leak_pkg,13357,1,attempt2_robust_tukey_dp,oscillation_plateau,[0.0],LEAK_081.png
+LEAK_082,LEAK_082,col_20261220_full_w14,leak,heap_retention,leak_pkg,2200,1,attempt2_robust_tukey_dp,oscillation_plateau,[0.0],LEAK_082.png
+LEAK_083,LEAK_083,col_20261220_full_w15,leak,resource_leak,leak_pkg,4,3,sparse_polyline_interpolation,sparse_polyline;sparse_polyline;sparse_polyline,"[6.002436, 6.357435, 6.240625]",LEAK_083.png
+LEAK_084,LEAK_084,col_20261220_full_w15,leak,resource_leak,leak_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[1.846807],LEAK_084.png
+LEAK_085,LEAK_085,col_20261220_full_w15,leak,unbounded_growth,leak_pkg,3,2,sparse_polyline_interpolation,sparse_polyline;sparse_polyline,"[1.868435, 1.965863]",LEAK_085.png
+LEAK_086,LEAK_086,col_20261220_full_w15,leak,unbounded_growth,leak_pkg,3,2,sparse_polyline_interpolation,sparse_polyline;sparse_polyline,"[2.714518, 2.749887]",LEAK_086.png
+LEAK_087,LEAK_087,col_20261220_full_w15,leak,unbounded_growth,leak_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[1.238763],LEAK_087.png
+LEAK_088,LEAK_088,col_20261220_full_w15,leak,unbounded_growth,leak_pkg,3,2,sparse_polyline_interpolation,sparse_polyline;sparse_polyline,"[3.518415, 3.823965]",LEAK_088.png
+LEAK_089,LEAK_089,col_20261220_full_w15,leak,resource_leak,leak_pkg,3,2,sparse_polyline_interpolation,sparse_polyline;sparse_polyline,"[4.799294, 4.968821]",LEAK_089.png
+LEAK_090,LEAK_090,col_20261220_full_w15,leak,resource_leak,leak_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[4.37602],LEAK_090.png
+LEAK_091,LEAK_091,col_20261220_full_w15,leak,unbounded_growth,leak_pkg,3,2,sparse_polyline_interpolation,sparse_polyline;sparse_polyline,"[7.367834, 7.494182]",LEAK_091.png
+LEAK_092,LEAK_092,col_20261220_full_w15,leak,unbounded_growth,leak_pkg,5,4,sparse_polyline_interpolation,sparse_polyline;sparse_polyline;sparse_polyline;sparse_polyline,"[5.164956, 7.905662, 10.799866, 10.383134]",LEAK_092.png
+LEAK_093,LEAK_093,col_20261220_full_w15,leak,heap_retention,leak_pkg,7,1,attempt2_robust_tukey_dp,linear,[6.579781],LEAK_093.png
+LEAK_094,LEAK_094,col_20261220_full_w15,leak,thread_leak,leak_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.012148],LEAK_094.png
+LEAK_095,LEAK_095,col_20261220_full_w15,leak,unbounded_growth,leak_pkg,4,3,sparse_polyline_interpolation,sparse_polyline;sparse_polyline;sparse_polyline,"[8.126457, 8.154422, 8.099183]",LEAK_095.png
+MS_BENIGN_01,apps.metaspace.MetaBenign01,col_20261220_full_w16,benign,benign_warmup,metaspace_pkg,9,1,attempt2_robust_tukey_dp,linear,[0.028644],MS_BENIGN_01.png
+MS_BENIGN_02,apps.metaspace.MetaBenign02,col_20261220_full_w16,benign,benign_bounded_cache,metaspace_pkg,8,1,attempt2_robust_tukey_dp,linear,[0.023147],MS_BENIGN_02.png
+MS_LEAK_01,apps.metaspace.MetaLeak01,col_20261220_full_w16,leak,metaspace_growth,metaspace_pkg,86,1,attempt2_robust_tukey_dp,linear,[0.677396],MS_LEAK_01.png
+MS_LEAK_02,apps.metaspace.MetaLeak02,col_20261220_full_w16,leak,metaspace_growth,metaspace_pkg,56,1,attempt2_robust_tukey_dp,linear,[0.810027],MS_LEAK_02.png
+MS_LEAK_03,apps.metaspace.MetaLeak03,col_20261220_full_w16,leak,metaspace_growth,metaspace_pkg,90,1,attempt2_robust_tukey_dp,linear,[0.10767],MS_LEAK_03.png
+MS_LEAK_04,apps.metaspace.MetaLeak04,col_20261220_full_w16,leak,metaspace_growth,metaspace_pkg,85,1,attempt2_robust_tukey_dp,linear,[0.091415],MS_LEAK_04.png
+MS_LEAK_05,apps.metaspace.MetaLeak05,col_20261220_full_w16,leak,metaspace_growth,metaspace_pkg,81,1,attempt2_robust_tukey_dp,linear,[0.153858],MS_LEAK_05.png
+MS_LEAK_06,apps.metaspace.MetaLeak06,col_20261220_full_w16,leak,metaspace_growth,metaspace_pkg,82,1,attempt2_robust_tukey_dp,linear,[0.58944],MS_LEAK_06.png
+LEAK_096,LEAK_096,col_20261220_full_w16,leak,metaspace_growth,leak_pkg,426,1,attempt2_robust_tukey_dp,linear,[5.560018],LEAK_096.png
+LEAK_097,LEAK_097,col_20261220_full_w16,leak,offheap_accumulation,leak_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.562998],LEAK_097.png
+LEAK_098,LEAK_098,col_20261220_full_w16,leak,unbounded_growth,leak_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[2.955008],LEAK_098.png
+LEAK_099,LEAK_099,col_20261220_full_w16,leak,unbounded_growth,leak_pkg,5,4,sparse_polyline_interpolation,sparse_polyline;sparse_polyline;sparse_polyline;sparse_polyline,"[14.889152, 5.598014, 13.483542, 11.542825]",LEAK_099.png
+LEAK_100,LEAK_100,col_20261220_full_w16,leak,offheap_accumulation,leak_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[0.424407],LEAK_100.png
+MS_BENIGN_03,apps.metaspace.MetaBenign03,col_20261220_full_w17,benign,benign_stable,metaspace_pkg,9,1,attempt2_robust_tukey_dp,linear,[0.023906],MS_BENIGN_03.png
+NATIVE_BENIGN_01,apps.nativemem.NativeBenign01,col_20261220_full_w17,benign,benign_pool_normal,nativemem_pkg,9,1,attempt2_robust_tukey_dp,linear,[0.021404],NATIVE_BENIGN_01.png
+NATIVE_BENIGN_02,apps.nativemem.NativeBenign02,col_20261220_full_w17,benign,benign_churn,nativemem_pkg,21,1,attempt2_robust_tukey_dp,linear,[0.021827],NATIVE_BENIGN_02.png
+NATIVE_BENIGN_03,apps.nativemem.NativeBenign03,col_20261220_full_w17,benign,benign_periodic,nativemem_pkg,28,1,attempt2_robust_tukey_dp,linear,[0.019475],NATIVE_BENIGN_03.png
+NATIVE_LEAK_01,apps.nativemem.NativeLeak01,col_20261220_full_w17,leak,offheap_accumulation,nativemem_pkg,6,1,attempt2_robust_tukey_dp,linear,[0.005612],NATIVE_LEAK_01.png
+NATIVE_LEAK_02,apps.nativemem.NativeLeak02,col_20261220_full_w17,leak,offheap_accumulation,nativemem_pkg,6,1,attempt2_robust_tukey_dp,linear,[0.293591],NATIVE_LEAK_02.png
+NATIVE_LEAK_03,apps.nativemem.NativeLeak03,col_20261220_full_w17,leak,offheap_accumulation,nativemem_pkg,7,1,attempt2_robust_tukey_dp,linear,[0.020322],NATIVE_LEAK_03.png
+NATIVE_LEAK_04,apps.nativemem.NativeLeak04,col_20261220_full_w17,leak,offheap_accumulation,nativemem_pkg,6,1,attempt2_robust_tukey_dp,linear,[0.016497],NATIVE_LEAK_04.png
+NATIVE_LEAK_05,apps.nativemem.NativeLeak05,col_20261220_full_w17,leak,offheap_accumulation,nativemem_pkg,7,1,attempt2_robust_tukey_dp,linear,[0.033619],NATIVE_LEAK_05.png
+NATIVE_LEAK_06,apps.nativemem.NativeLeak06,col_20261220_full_w17,leak,offheap_accumulation,nativemem_pkg,6,1,attempt2_robust_tukey_dp,linear,[0.024622],NATIVE_LEAK_06.png
+NT_LEAK_DELAYED,apps.newtests.NtLeakDelayed,col_20261220_full_w17,leak,heap_retention,newtests_pkg,3,2,sparse_polyline_interpolation,sparse_polyline;sparse_polyline,"[2.766497, 7.189047]",NT_LEAK_DELAYED.png
+NT_LEAK_SAWTOOTH,apps.newtests.NtLeakSawtooth,col_20261220_full_w17,leak,heap_retention,newtests_pkg,4,3,sparse_polyline_interpolation,sparse_polyline;sparse_polyline;sparse_polyline,"[6.394222, 5.014265, 4.763805]",NT_LEAK_SAWTOOTH.png
+NT_LEAK_SLOW,apps.newtests.NtLeakSlow,col_20261220_full_w17,leak,heap_retention,newtests_pkg,2,1,sparse_polyline_interpolation,sparse_polyline,[1.219435],NT_LEAK_SLOW.png
+NT_BENIGN_CHURN,apps.newtests.NtBenignChurn,col_20261220_full_w18,benign,benign_churn,newtests_pkg,60,1,attempt2_robust_tukey_dp,plateau,[0.022072],NT_BENIGN_CHURN.png
+NT_BENIGN_FILL,apps.newtests.NtBenignFill,col_20261220_full_w18,benign,benign_bounded_cache,newtests_pkg,4,3,sparse_polyline_interpolation,sparse_polyline;sparse_polyline;sparse_polyline,"[14.191818, 14.282499, 1.906833]",NT_BENIGN_FILL.png
+NT_BENIGN_LOAD,apps.newtests.NtBenignLoad,col_20261220_full_w18,benign,benign_load_change,newtests_pkg,3,2,sparse_polyline_interpolation,sparse_polyline;sparse_polyline,"[38.080955, -1.952453]",NT_BENIGN_LOAD.png
+NT_BENIGN_RING,apps.newtests.NtBenignRing,col_20261220_full_w18,benign,benign_bounded_queue,newtests_pkg,24,6,attempt2_robust_tukey_dp,linear;linear;linear;linear;linear;linear,"[44.390715, 49.38613, 37.767626, 48.444513, 47.854379, 0.317858]",NT_BENIGN_RING.png
+NT_BENIGN_SOFT,apps.newtests.NtBenignSoft,col_20261220_full_w18,benign,benign_reference,newtests_pkg,11,2,attempt2_robust_tukey_dp,linear;linear,"[96.734707, -26.697537]",NT_BENIGN_SOFT.png
+NT_LEAK_ACCEL,apps.newtests.NtLeakAccel,col_20261220_full_w18,leak,unbounded_growth,newtests_pkg,3,2,sparse_polyline_interpolation,sparse_polyline;sparse_polyline,"[3.683274, 6.923939]",NT_LEAK_ACCEL.png
+NT_LEAK_BURSTY,apps.newtests.NtLeakBursty,col_20261220_full_w18,leak,heap_retention,newtests_pkg,3,2,sparse_polyline_interpolation,sparse_polyline;sparse_polyline,"[3.175232, 3.352691]",NT_LEAK_BURSTY.png

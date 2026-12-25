@@ -1,0 +1,27 @@
+scenario_id: BENIGN_089
+scenario_type: benign
+scenario_class: benign_bounded_cache
+entrypoint: apps.benign.Benign089
+leak_types:
+  []
+description: "Комбинация: окно дедупликации + отменяемые задачи"
+expected_behavior: "ограничено по времени и числу задач"
+expected_memory_domain:
+  - heap
+  - threads
+expected_growth_pattern: constant
+expected_detection_characteristics: "стабильно"
+retention_mechanism: "окно дедупликации ограничено по времени + периодические задачи корректно отменяются"
+classification_rationale: "ключи истекают и удаляются | число активных задач ограничено"
+combination: "IdempotencyCacheTtl, TimerTaskCancelled"
+parameters:
+  ttlSec: 20
+  payloadKiB: 16
+load:
+  base_rps: 70.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - IdempotencyCacheTtl
+  - TimerTaskCancelled
+seed: 2513

@@ -1,0 +1,29 @@
+scenario_id: LEAK_098
+scenario_type: leak
+scenario_class: unbounded_growth
+entrypoint: apps.leak.Leak098
+leak_types:
+  - Unbounded Async Queue
+  - Input Retention
+description: "Комбинация: очередь крупных объектов + удержание входов"
+expected_behavior: "двойное удержание крупных буферов"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G1: рост; G2: кандидат — byte[] payload"
+retention_mechanism: "неограниченная очередь задач удерживает крупные payload + сырые входные данные накапливаются без ограничения"
+classification_rationale: "производитель быстрее потребителя — очередь растёт | объём памяти пропорционален накопленному входу"
+combination: "UnboundedAsyncQueue, InputRetention"
+parameters:
+  consumerFrac: 1.0
+  consumerMs: 60
+  payloadKiB: 1
+  inputKiB: 1
+load:
+  base_rps: 40.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - UnboundedAsyncQueue
+  - InputRetention
+seed: 1666

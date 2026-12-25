@@ -1,0 +1,24 @@
+scenario_id: LEAK_034
+scenario_type: leak
+scenario_class: unbounded_growth
+entrypoint: apps.leak.Leak034
+leak_types:
+  - High-Cardinality Tags
+description: "High-Cardinality Tags: UUID в значении тега метрики"
+expected_behavior: "реестр метрик растёт неограниченно"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G2: кандидат — Map$Node / double[] серий"
+retention_mechanism: "реестр метрик с уникальным значением тега на запрос"
+classification_rationale: "число временных серий растёт неограниченно"
+combination: "single:HighCardinalityTags"
+parameters:
+  seriesPerRequest: 50
+load:
+  base_rps: 60.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - HighCardinalityTags
+seed: 578

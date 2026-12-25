@@ -1,0 +1,21 @@
+{
+  "experiment": "all_external_tests_abstention_20261223",
+  "models": [
+    "LOADPROOF_V3__catboost",
+    "LOADPROOF_V3__random_forest"
+  ],
+  "threshold": 0.5,
+  "datasets": [
+    "old75",
+    "old75_clean",
+    "reverse90",
+    "ABSTH90",
+    "ABSTH30",
+    "heldout59_w08_w12",
+    "extended150",
+    "controlling_stake_new_schema2",
+    "controlling_stake_legacy_16_12"
+  ],
+  "elapsed_sec": 1.7,
+  "note": "Raw metrics are on all rows at 0.5; covered metrics only on predict rows. No test tuning."
+}

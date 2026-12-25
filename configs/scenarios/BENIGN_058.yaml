@@ -1,0 +1,25 @@
+scenario_id: BENIGN_058
+scenario_type: benign
+scenario_class: benign_streaming
+entrypoint: apps.benign.Benign058
+leak_types:
+  []
+description: "Большой период пакета"
+expected_behavior: "длинные пилообразные циклы с ограниченным максимумом"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: fill_then_flat
+expected_detection_characteristics: "G1: периодичность с плато"
+retention_mechanism: "пакетная обработка с периодической очисткой"
+classification_rationale: "объём ограничен размером пакета"
+combination: "single:BatchProcessingClear"
+parameters:
+  batchSize: 250000
+  itemKiB: 1
+load:
+  base_rps: 40.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - BatchProcessingClear
+seed: 1986

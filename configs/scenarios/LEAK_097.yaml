@@ -1,0 +1,29 @@
+scenario_id: LEAK_097
+scenario_type: leak
+scenario_class: offheap_accumulation
+entrypoint: apps.leak.Leak097
+leak_types:
+  - Direct ByteBuffer
+  - Static Collection
+description: "Комбинация: рост вне кучи + рост кучи"
+expected_behavior: "растут и heap, и off-heap"
+expected_memory_domain:
+  - offheap
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G1 + H_native: оба канала показывают рост"
+retention_mechanism: "прямой буфер удерживается ссылкой, Cleaner не срабатывает + статическая коллекция с постоянным ростом"
+classification_rationale: "память вне кучи ограничена MaxDirectMemorySize и не видна GC | структура не имеет предела роста"
+combination: "DirectByteBufferLeak, StaticCollectionGrowth"
+parameters:
+  bufferMiB: 8
+  bytes: 8192
+  perRequest: 32
+load:
+  base_rps: 40.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - DirectByteBufferLeak
+  - StaticCollectionGrowth
+seed: 1649

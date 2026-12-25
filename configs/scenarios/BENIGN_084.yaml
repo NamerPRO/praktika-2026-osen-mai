@@ -1,0 +1,30 @@
+scenario_id: BENIGN_084
+scenario_type: benign
+scenario_class: benign_bounded_cache
+entrypoint: apps.benign.Benign084
+leak_types:
+  []
+description: "Комбинация: ограниченный кэш + пул прямых буферов"
+expected_behavior: "heap и off-heap ограничены"
+expected_memory_domain:
+  - heap
+  - offheap
+expected_growth_pattern: fill_then_flat
+expected_detection_characteristics: "стабильно"
+retention_mechanism: "LRU-кэш с вытеснением по maximumSize + ограниченный пул прямых буферов, возврат в пул"
+classification_rationale: "размер ограничен, память стабилизируется | объём вне кучи стабилен"
+combination: "BoundedLruCache, DirectBufferPool"
+parameters:
+  keySpace: 20000
+  maxEntries: 4096
+  valueKiB: 32
+  bufferMiB: 4
+  poolSize: 16
+load:
+  base_rps: 60.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - BoundedLruCache
+  - DirectBufferPool
+seed: 2428

@@ -1,0 +1,24 @@
+scenario_id: LEAK_008
+scenario_type: leak
+scenario_class: heap_retention
+entrypoint: apps.leak.Leak008
+leak_types:
+  - Shutdown Hook
+description: "Shutdown Hook с пачками запросов"
+expected_behavior: "ступенчатый рост, синхронный пачкам нагрузки"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: step
+expected_detection_characteristics: "G3: рост по классам, если включено ObjectCount"
+retention_mechanism: "поток shutdown-хука замыкает крупный объект и живёт вечно"
+classification_rationale: "зарегистрированные хуки — GC root; замыкание удерживает объект навсегда"
+combination: "single:ShutdownHookLeak"
+parameters:
+  cacheMiB: 8
+load:
+  base_rps: 50.0
+  base_concurrency: 6.0
+profile: bursty
+mechanisms:
+  - ShutdownHookLeak
+seed: 136

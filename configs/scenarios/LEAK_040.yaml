@@ -1,0 +1,25 @@
+scenario_id: LEAK_040
+scenario_type: leak
+scenario_class: metaspace_growth
+entrypoint: apps.leak.Leak040
+leak_types:
+  - ClassLoader Leak
+description: "ClassLoader Leak: новый URLClassLoader на каждую загрузку плагина"
+expected_behavior: "Metaspace и число классов растут, ClassLoader не собирается"
+expected_memory_domain:
+  - metaspace
+expected_growth_pattern: linear
+expected_detection_characteristics: "H_meta: рост Metaspace; classLoad растёт, classUnload отсутствует"
+retention_mechanism: "URLClassLoader не собирается, пока живы его классы/экземпляры"
+classification_rationale: "каждая загрузка навсегда оставляет свой ClassLoader и метаданные"
+combination: "single:ClassLoaderLeak"
+parameters:
+  classPayloadKiB: 8
+  classesPerStep: 3
+load:
+  base_rps: 5.0
+  base_concurrency: 2.0
+profile: constant
+mechanisms:
+  - ClassLoaderLeak
+seed: 680

@@ -1,0 +1,8 @@
+data_quality,label_name,source_group,n_windows
+EXCESSIVE_SEGMENTS,benign,benign_v10a,3
+MERGED_DEGRADED,benign,benign_v10a,1
+OK,benign,benign_v10a,96
+OK,benign,controlling-stake,25
+OK,benign,newtests_full,5
+OK,leak,controlling-stake,25
+OK,leak,newtests_full,5

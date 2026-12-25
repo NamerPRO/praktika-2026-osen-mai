@@ -1,0 +1,25 @@
+scenario_id: LEAK_003
+scenario_type: non_leak_transient
+scenario_class: transient_retention
+entrypoint: apps.leak.Leak003
+leak_types:
+  - Long Stack Frame
+description: "Long Stack Frame: короткая задержка и малый DTO — медленная форма удержания"
+expected_behavior: "временное удержание DTO на время запроса; после выхода объект недостижим — базовый уровень heap не растёт"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G1: базовая линия плоская; возможны кратковременные пики"
+retention_mechanism: "локальная переменная метода удерживает крупный DTO до выхода из метода"
+classification_rationale: "объект, ненужный после извлечения полей, остаётся достижимым из GC root-стека"
+combination: "single:LongStackFrame"
+parameters:
+  dtoMiB: 4
+  slowMs: 50
+load:
+  base_rps: 120.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - LongStackFrame
+seed: 51

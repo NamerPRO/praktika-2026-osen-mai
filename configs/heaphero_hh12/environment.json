@@ -1,0 +1,17 @@
+{
+  "release": "CANDIDATE_FINAL_MODEL_3",
+  "author": "Авдиянц Петр Станиславович, группа М8О-206СВ-25",
+  "captured_local": "2026-12-25T17:47:43",
+  "os": "Windows-11-10.0.26300-SP0",
+  "python": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]",
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "sklearn": "1.10.0",
+    "catboost": "1.2.10",
+    "xgboost": "3.5.0",
+    "joblib": "1.6.0",
+    "docx": "1.2.0"
+  }
+}

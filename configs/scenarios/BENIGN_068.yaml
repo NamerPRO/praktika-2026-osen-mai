@@ -1,0 +1,24 @@
+scenario_id: BENIGN_068
+scenario_type: benign
+scenario_class: benign_streaming
+entrypoint: apps.benign.Benign068
+leak_types:
+  []
+description: "Строгое ограничение входа"
+expected_behavior: "высокая доля отказов без утечки"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: constant
+expected_detection_characteristics: "стабильно"
+retention_mechanism: "слишком большой вход отклоняется до обработки"
+classification_rationale: "объём памяти ограничен валидацией"
+combination: "single:InputValidated"
+parameters:
+  maxInputKiB: 64
+load:
+  base_rps: 80.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - InputValidated
+seed: 2156

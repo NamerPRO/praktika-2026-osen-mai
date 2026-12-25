@@ -1,0 +1,24 @@
+scenario_id: BENIGN_050
+scenario_type: benign
+scenario_class: benign_stable
+entrypoint: apps.benign.Benign050
+leak_types:
+  []
+description: "ThreadLocal с крупным контекстом и очисткой"
+expected_behavior: "память освобождается каждый запрос"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: constant
+expected_detection_characteristics: "стабильно"
+retention_mechanism: "ThreadLocal очищается через remove() в finally"
+classification_rationale: "контекст не остаётся на потоке"
+combination: "single:ThreadLocalRemoved"
+parameters:
+  contextKiB: 256
+load:
+  base_rps: 50.0
+  base_concurrency: 8.0
+profile: constant
+mechanisms:
+  - ThreadLocalRemoved
+seed: 1850

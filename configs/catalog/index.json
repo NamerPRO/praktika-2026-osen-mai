@@ -1,0 +1,2844 @@
+[
+  {
+    "scenario_id": "LEAK_001",
+    "entrypoint": "apps.leak.Leak001",
+    "scenario_type": "non_leak_transient",
+    "scenario_class": "transient_retention",
+    "leak_types": [
+      "Long Stack Frame"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:LongStackFrame",
+    "description": "Long Stack Frame: большой DTO читается в локальную переменную и удерживается на время медленной постобработки"
+  },
+  {
+    "scenario_id": "LEAK_002",
+    "entrypoint": "apps.leak.Leak002",
+    "scenario_type": "non_leak_transient",
+    "scenario_class": "transient_retention",
+    "leak_types": [
+      "Long Stack Frame"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:LongStackFrame",
+    "description": "Long Stack Frame: увеличенный DTO 16 МиБ и длительная задержка увеличивают объём удержания"
+  },
+  {
+    "scenario_id": "LEAK_003",
+    "entrypoint": "apps.leak.Leak003",
+    "scenario_type": "non_leak_transient",
+    "scenario_class": "transient_retention",
+    "leak_types": [
+      "Long Stack Frame"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:LongStackFrame",
+    "description": "Long Stack Frame: короткая задержка и малый DTO — медленная форма удержания"
+  },
+  {
+    "scenario_id": "LEAK_004",
+    "entrypoint": "apps.leak.Leak004",
+    "scenario_type": "leak",
+    "scenario_class": "heap_retention",
+    "leak_types": [
+      "Inner Class Reference"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:InnerClassReference",
+    "description": "Inner Class Reference: нестатический внутренний класс удерживает this$0 с большим каталогом"
+  },
+  {
+    "scenario_id": "LEAK_005",
+    "entrypoint": "apps.leak.Leak005",
+    "scenario_type": "leak",
+    "scenario_class": "heap_retention",
+    "leak_types": [
+      "Inner Class Reference"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:InnerClassReference",
+    "description": "Inner Class Reference: крупный внешний объект 64 МиБ удерживается через this$0"
+  },
+  {
+    "scenario_id": "LEAK_006",
+    "entrypoint": "apps.leak.Leak006",
+    "scenario_type": "leak",
+    "scenario_class": "heap_retention",
+    "leak_types": [
+      "Inner Class Reference"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:InnerClassReference",
+    "description": "Inner Class Reference с постепенным разгоном нагрузки"
+  },
+  {
+    "scenario_id": "LEAK_007",
+    "entrypoint": "apps.leak.Leak007",
+    "scenario_type": "leak",
+    "scenario_class": "heap_retention",
+    "leak_types": [
+      "Shutdown Hook"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:ShutdownHookLeak",
+    "description": "Shutdown Hook: каждый запрос регистрирует хук, замыкающий кэш"
+  },
+  {
+    "scenario_id": "LEAK_008",
+    "entrypoint": "apps.leak.Leak008",
+    "scenario_type": "leak",
+    "scenario_class": "heap_retention",
+    "leak_types": [
+      "Shutdown Hook"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "step",
+    "combination": "single:ShutdownHookLeak",
+    "description": "Shutdown Hook с пачками запросов"
+  },
+  {
+    "scenario_id": "LEAK_009",
+    "entrypoint": "apps.leak.Leak009",
+    "scenario_type": "leak",
+    "scenario_class": "heap_retention",
+    "leak_types": [
+      "SubList View"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:SubListView",
+    "description": "SubList View: subList хранит ссылку на весь список событий"
+  },
+  {
+    "scenario_id": "LEAK_010",
+    "entrypoint": "apps.leak.Leak010",
+    "scenario_type": "leak",
+    "scenario_class": "heap_retention",
+    "leak_types": [
+      "SubList View"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:SubListView",
+    "description": "SubList View с крупными событиями и большим числом подписок"
+  },
+  {
+    "scenario_id": "LEAK_011",
+    "entrypoint": "apps.leak.Leak011",
+    "scenario_type": "leak",
+    "scenario_class": "heap_retention",
+    "leak_types": [
+      "XML DOM Nodes"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:XmlDomNodes",
+    "description": "XML DOM Nodes: узлы удерживают весь Document"
+  },
+  {
+    "scenario_id": "LEAK_012",
+    "entrypoint": "apps.leak.Leak012",
+    "scenario_type": "leak",
+    "scenario_class": "heap_retention",
+    "leak_types": [
+      "XML DOM Nodes"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:XmlDomNodes",
+    "description": "XML DOM Nodes: много узлов на запрос"
+  },
+  {
+    "scenario_id": "LEAK_013",
+    "entrypoint": "apps.leak.Leak013",
+    "scenario_type": "leak",
+    "scenario_class": "heap_retention",
+    "leak_types": [
+      "XML DOM Nodes"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "periodic",
+    "combination": "single:XmlDomNodes",
+    "description": "XML DOM Nodes с периодической нагрузкой"
+  },
+  {
+    "scenario_id": "LEAK_014",
+    "entrypoint": "apps.leak.Leak014",
+    "scenario_type": "leak",
+    "scenario_class": "unbounded_growth",
+    "leak_types": [
+      "Unbounded Key Set"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:UnboundedKeySet",
+    "description": "Unbounded Key Set: фильтр идемпотентности без политики вытеснения"
+  },
+  {
+    "scenario_id": "LEAK_015",
+    "entrypoint": "apps.leak.Leak015",
+    "scenario_type": "leak",
+    "scenario_class": "unbounded_growth",
+    "leak_types": [
+      "Unbounded Key Set"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:UnboundedKeySet",
+    "description": "Unbounded Key Set: много ключей на запрос"
+  },
+  {
+    "scenario_id": "LEAK_016",
+    "entrypoint": "apps.leak.Leak016",
+    "scenario_type": "non_leak_bounded",
+    "scenario_class": "bounded_context",
+    "leak_types": [
+      "ThreadLocal"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:ThreadLocalReused",
+    "description": "ThreadLocal на переиспользуемых потоках: remove() не вызывается"
+  },
+  {
+    "scenario_id": "LEAK_017",
+    "entrypoint": "apps.leak.Leak017",
+    "scenario_type": "non_leak_bounded",
+    "scenario_class": "bounded_context",
+    "leak_types": [
+      "ThreadLocal"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:ThreadLocalReused",
+    "description": "ThreadLocal с крупным контекстом 1 МиБ"
+  },
+  {
+    "scenario_id": "LEAK_018",
+    "entrypoint": "apps.leak.Leak018",
+    "scenario_type": "non_leak_bounded",
+    "scenario_class": "bounded_context",
+    "leak_types": [
+      "ThreadLocal"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:ThreadLocalReused",
+    "description": "ThreadLocal с отложенным проявлением"
+  },
+  {
+    "scenario_id": "LEAK_019",
+    "entrypoint": "apps.leak.Leak019",
+    "scenario_type": "non_leak_bounded",
+    "scenario_class": "bounded_context",
+    "leak_types": [
+      "ThreadLocal"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "step",
+    "combination": "single:ThreadLocalVirtualThreads",
+    "description": "ThreadLocal-кэш на виртуальных потоках: схема создаётся заново"
+  },
+  {
+    "scenario_id": "LEAK_020",
+    "entrypoint": "apps.leak.Leak020",
+    "scenario_type": "non_leak_bounded",
+    "scenario_class": "bounded_context",
+    "leak_types": [
+      "ThreadLocal"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "step",
+    "combination": "single:ThreadLocalVirtualThreads",
+    "description": "ThreadLocal-кэш на большом числе виртуальных потоков"
+  },
+  {
+    "scenario_id": "LEAK_021",
+    "entrypoint": "apps.leak.Leak021",
+    "scenario_type": "leak",
+    "scenario_class": "thread_leak",
+    "leak_types": [
+      "Thread Leak"
+    ],
+    "expected_memory_domain": [
+      "threads"
+    ],
+    "growth": "linear",
+    "combination": "single:ThreadLeak",
+    "description": "Thread Leak: пул потоков на запрос без shutdown()"
+  },
+  {
+    "scenario_id": "LEAK_022",
+    "entrypoint": "apps.leak.Leak022",
+    "scenario_type": "leak",
+    "scenario_class": "thread_leak",
+    "leak_types": [
+      "Thread Leak"
+    ],
+    "expected_memory_domain": [
+      "threads"
+    ],
+    "growth": "linear",
+    "combination": "single:ThreadLeak",
+    "description": "Thread Leak с большим числом потоков на запрос"
+  },
+  {
+    "scenario_id": "LEAK_023",
+    "entrypoint": "apps.leak.Leak023",
+    "scenario_type": "leak",
+    "scenario_class": "unbounded_growth",
+    "leak_types": [
+      "Unbounded Async Queue"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:UnboundedAsyncQueue",
+    "description": "Unbounded Async Queue: производитель быстрее потребителя"
+  },
+  {
+    "scenario_id": "LEAK_024",
+    "entrypoint": "apps.leak.Leak024",
+    "scenario_type": "leak",
+    "scenario_class": "unbounded_growth",
+    "leak_types": [
+      "Unbounded Async Queue"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:UnboundedAsyncQueue",
+    "description": "Unbounded Async Queue с медленным потребителем"
+  },
+  {
+    "scenario_id": "LEAK_025",
+    "entrypoint": "apps.leak.Leak025",
+    "scenario_type": "resource_exhaustion",
+    "scenario_class": "resource_exhaustion",
+    "leak_types": [
+      "Deadlock"
+    ],
+    "expected_memory_domain": [
+      "threads"
+    ],
+    "growth": "step",
+    "combination": "single:Deadlock",
+    "description": "Deadlock: циклическое ожидание двух мониторов"
+  },
+  {
+    "scenario_id": "LEAK_026",
+    "entrypoint": "apps.leak.Leak026",
+    "scenario_type": "resource_exhaustion",
+    "scenario_class": "resource_exhaustion",
+    "leak_types": [
+      "Deadlock Pro"
+    ],
+    "expected_memory_domain": [
+      "threads"
+    ],
+    "growth": "step",
+    "combination": "single:ConcurrentHashMapComputeDeadlock",
+    "description": "Deadlock Pro: вложенные compute двух карт"
+  },
+  {
+    "scenario_id": "LEAK_027",
+    "entrypoint": "apps.leak.Leak027",
+    "scenario_type": "resource_exhaustion",
+    "scenario_class": "resource_exhaustion",
+    "leak_types": [
+      "Thread Starvation"
+    ],
+    "expected_memory_domain": [
+      "threads"
+    ],
+    "growth": "constant",
+    "combination": "single:ThreadStarvation",
+    "description": "Thread Starvation: долгие синхронные операции исчерпывают пул"
+  },
+  {
+    "scenario_id": "LEAK_028",
+    "entrypoint": "apps.leak.Leak028",
+    "scenario_type": "resource_exhaustion",
+    "scenario_class": "resource_exhaustion",
+    "leak_types": [
+      "Thread Pool Self-Submit"
+    ],
+    "expected_memory_domain": [
+      "threads"
+    ],
+    "growth": "constant",
+    "combination": "single:ThreadPoolSelfSubmit",
+    "description": "Thread Pool Self-Submit: подзадачи в тот же пул"
+  },
+  {
+    "scenario_id": "LEAK_029",
+    "entrypoint": "apps.leak.Leak029",
+    "scenario_type": "leak",
+    "scenario_class": "unbounded_growth",
+    "leak_types": [
+      "DIY Cache"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:DiyCache",
+    "description": "DIY Cache: HashMap-кэш без вытеснения, мелкие значения"
+  },
+  {
+    "scenario_id": "LEAK_030",
+    "entrypoint": "apps.leak.Leak030",
+    "scenario_type": "leak",
+    "scenario_class": "unbounded_growth",
+    "leak_types": [
+      "DIY Cache"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:DiyCache",
+    "description": "DIY Cache с крупными значениями 512 КиБ"
+  },
+  {
+    "scenario_id": "LEAK_031",
+    "entrypoint": "apps.leak.Leak031",
+    "scenario_type": "leak",
+    "scenario_class": "unbounded_growth",
+    "leak_types": [
+      "DIY Cache"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:DiyCache",
+    "description": "DIY Cache с очень крупными значениями"
+  },
+  {
+    "scenario_id": "LEAK_032",
+    "entrypoint": "apps.leak.Leak032",
+    "scenario_type": "leak",
+    "scenario_class": "unbounded_growth",
+    "leak_types": [
+      "Cache Key Problems"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:CacheKeyProblems",
+    "description": "Cache Key Problems: мутирующий ключ ломает равенство"
+  },
+  {
+    "scenario_id": "LEAK_033",
+    "entrypoint": "apps.leak.Leak033",
+    "scenario_type": "leak",
+    "scenario_class": "unbounded_growth",
+    "leak_types": [
+      "Cache Key Problems"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:CacheKeyProblems",
+    "description": "Cache Key Problems с малым пространством ключей"
+  },
+  {
+    "scenario_id": "LEAK_034",
+    "entrypoint": "apps.leak.Leak034",
+    "scenario_type": "leak",
+    "scenario_class": "unbounded_growth",
+    "leak_types": [
+      "High-Cardinality Tags"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:HighCardinalityTags",
+    "description": "High-Cardinality Tags: UUID в значении тега метрики"
+  },
+  {
+    "scenario_id": "LEAK_035",
+    "entrypoint": "apps.leak.Leak035",
+    "scenario_type": "leak",
+    "scenario_class": "unbounded_growth",
+    "leak_types": [
+      "High-Cardinality Tags"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:HighCardinalityTags",
+    "description": "High-Cardinality Tags с высокой кардинальностью"
+  },
+  {
+    "scenario_id": "LEAK_036",
+    "entrypoint": "apps.leak.Leak036",
+    "scenario_type": "leak",
+    "scenario_class": "heap_retention",
+    "leak_types": [
+      "Timer / SSE Leak"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:TimerSseLeak",
+    "description": "Timer / SSE Leak: периодические задачи не отменяются"
+  },
+  {
+    "scenario_id": "LEAK_037",
+    "entrypoint": "apps.leak.Leak037",
+    "scenario_type": "leak",
+    "scenario_class": "heap_retention",
+    "leak_types": [
+      "Timer / SSE Leak"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:TimerSseLeak",
+    "description": "Timer / SSE Leak с крупными emitter"
+  },
+  {
+    "scenario_id": "LEAK_038",
+    "entrypoint": "apps.leak.Leak038",
+    "scenario_type": "leak",
+    "scenario_class": "heap_retention",
+    "leak_types": [
+      "Hibernate Persistence Context"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:PersistenceContext",
+    "description": "Hibernate Persistence Context: кэш первого уровня не очищается"
+  },
+  {
+    "scenario_id": "LEAK_039",
+    "entrypoint": "apps.leak.Leak039",
+    "scenario_type": "leak",
+    "scenario_class": "heap_retention",
+    "leak_types": [
+      "Hibernate Persistence Context"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:PersistenceContext",
+    "description": "Persistence Context с крупными сущностями"
+  },
+  {
+    "scenario_id": "LEAK_040",
+    "entrypoint": "apps.leak.Leak040",
+    "scenario_type": "leak",
+    "scenario_class": "metaspace_growth",
+    "leak_types": [
+      "ClassLoader Leak"
+    ],
+    "expected_memory_domain": [
+      "metaspace"
+    ],
+    "growth": "linear",
+    "combination": "single:ClassLoaderLeak",
+    "description": "ClassLoader Leak: новый URLClassLoader на каждую загрузку плагина"
+  },
+  {
+    "scenario_id": "LEAK_041",
+    "entrypoint": "apps.leak.Leak041",
+    "scenario_type": "leak",
+    "scenario_class": "metaspace_growth",
+    "leak_types": [
+      "ClassLoader Leak"
+    ],
+    "expected_memory_domain": [
+      "metaspace"
+    ],
+    "growth": "linear",
+    "combination": "single:ClassLoaderLeak",
+    "description": "ClassLoader Leak с высокой скоростью загрузки"
+  },
+  {
+    "scenario_id": "LEAK_042",
+    "entrypoint": "apps.leak.Leak042",
+    "scenario_type": "leak",
+    "scenario_class": "metaspace_growth",
+    "leak_types": [
+      "Metaspace Growth"
+    ],
+    "expected_memory_domain": [
+      "metaspace"
+    ],
+    "growth": "linear",
+    "combination": "single:MetaspaceClassGrowth",
+    "description": "Metaspace Class Growth: retained Class-объекты"
+  },
+  {
+    "scenario_id": "LEAK_043",
+    "entrypoint": "apps.leak.Leak043",
+    "scenario_type": "leak",
+    "scenario_class": "metaspace_growth",
+    "leak_types": [
+      "Metaspace Growth"
+    ],
+    "expected_memory_domain": [
+      "metaspace"
+    ],
+    "growth": "linear",
+    "combination": "single:MetaspaceClassGrowth",
+    "description": "Metaspace Class Growth с высокой скоростью"
+  },
+  {
+    "scenario_id": "LEAK_044",
+    "entrypoint": "apps.leak.Leak044",
+    "scenario_type": "leak",
+    "scenario_class": "resource_leak",
+    "leak_types": [
+      "Connection Leak"
+    ],
+    "expected_memory_domain": [
+      "native",
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:ConnectionLeak",
+    "description": "Connection Leak: соединение не возвращается в пул при исключении"
+  },
+  {
+    "scenario_id": "LEAK_045",
+    "entrypoint": "apps.leak.Leak045",
+    "scenario_type": "leak",
+    "scenario_class": "resource_leak",
+    "leak_types": [
+      "Connection Leak"
+    ],
+    "expected_memory_domain": [
+      "native",
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:ConnectionLeak",
+    "description": "Connection Leak с высокой долей отказов"
+  },
+  {
+    "scenario_id": "LEAK_046",
+    "entrypoint": "apps.leak.Leak046",
+    "scenario_type": "leak",
+    "scenario_class": "resource_leak",
+    "leak_types": [
+      "HttpClient Leak"
+    ],
+    "expected_memory_domain": [
+      "threads",
+      "native"
+    ],
+    "growth": "linear",
+    "combination": "single:HttpClientLeak",
+    "description": "HttpClient Leak: новый клиент на каждый запрос"
+  },
+  {
+    "scenario_id": "LEAK_047",
+    "entrypoint": "apps.leak.Leak047",
+    "scenario_type": "leak",
+    "scenario_class": "resource_leak",
+    "leak_types": [
+      "HttpClient Leak"
+    ],
+    "expected_memory_domain": [
+      "threads",
+      "native"
+    ],
+    "growth": "linear",
+    "combination": "single:HttpClientLeak",
+    "description": "HttpClient Leak с несколькими клиентами на запрос"
+  },
+  {
+    "scenario_id": "LEAK_048",
+    "entrypoint": "apps.leak.Leak048",
+    "scenario_type": "leak",
+    "scenario_class": "heap_retention",
+    "leak_types": [
+      "Timer / SSE Leak"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:TimerRetention",
+    "description": "Timer Retention: Timer не отменяется"
+  },
+  {
+    "scenario_id": "LEAK_049",
+    "entrypoint": "apps.leak.Leak049",
+    "scenario_type": "leak",
+    "scenario_class": "heap_retention",
+    "leak_types": [
+      "Timer / SSE Leak"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:TimerRetention",
+    "description": "Timer Retention с крупными payload"
+  },
+  {
+    "scenario_id": "LEAK_050",
+    "entrypoint": "apps.leak.Leak050",
+    "scenario_type": "leak",
+    "scenario_class": "offheap_accumulation",
+    "leak_types": [
+      "Direct ByteBuffer"
+    ],
+    "expected_memory_domain": [
+      "offheap"
+    ],
+    "growth": "linear",
+    "combination": "single:DirectByteBufferLeak",
+    "description": "Direct ByteBuffer: прямой буфер удерживается ссылкой"
+  },
+  {
+    "scenario_id": "LEAK_051",
+    "entrypoint": "apps.leak.Leak051",
+    "scenario_type": "leak",
+    "scenario_class": "offheap_accumulation",
+    "leak_types": [
+      "Direct ByteBuffer"
+    ],
+    "expected_memory_domain": [
+      "offheap"
+    ],
+    "growth": "linear",
+    "combination": "single:DirectByteBufferLeak",
+    "description": "Direct ByteBuffer с крупными буферами"
+  },
+  {
+    "scenario_id": "LEAK_052",
+    "entrypoint": "apps.leak.Leak052",
+    "scenario_type": "leak",
+    "scenario_class": "offheap_accumulation",
+    "leak_types": [
+      "Direct ByteBuffer"
+    ],
+    "expected_memory_domain": [
+      "offheap"
+    ],
+    "growth": "linear",
+    "combination": "single:DirectByteBufferLeak",
+    "description": "Direct ByteBuffer с мелкими буферами и высоким RPS"
+  },
+  {
+    "scenario_id": "LEAK_053",
+    "entrypoint": "apps.leak.Leak053",
+    "scenario_type": "leak",
+    "scenario_class": "native_fragmentation",
+    "leak_types": [
+      "Native Fragmentation"
+    ],
+    "expected_memory_domain": [
+      "native"
+    ],
+    "growth": "constant",
+    "combination": "single:NativeFragmentation",
+    "description": "Native Fragmentation: чередующиеся выделения/освобождения разных размеров"
+  },
+  {
+    "scenario_id": "LEAK_054",
+    "entrypoint": "apps.leak.Leak054",
+    "scenario_type": "leak",
+    "scenario_class": "native_fragmentation",
+    "leak_types": [
+      "Native Fragmentation"
+    ],
+    "expected_memory_domain": [
+      "native"
+    ],
+    "growth": "constant",
+    "combination": "single:NativeFragmentation",
+    "description": "Native Fragmentation с интенсивным чередованием"
+  },
+  {
+    "scenario_id": "LEAK_055",
+    "entrypoint": "apps.leak.Leak055",
+    "scenario_type": "leak",
+    "scenario_class": "offheap_accumulation",
+    "leak_types": [
+      "Mapped ByteBuffer"
+    ],
+    "expected_memory_domain": [
+      "offheap",
+      "native"
+    ],
+    "growth": "linear",
+    "combination": "single:MappedBufferLeak",
+    "description": "Mapped Byte Buffer: отображаемый регион удерживается ссылкой"
+  },
+  {
+    "scenario_id": "LEAK_056",
+    "entrypoint": "apps.leak.Leak056",
+    "scenario_type": "leak",
+    "scenario_class": "offheap_accumulation",
+    "leak_types": [
+      "Mapped ByteBuffer"
+    ],
+    "expected_memory_domain": [
+      "offheap",
+      "native"
+    ],
+    "growth": "linear",
+    "combination": "single:MappedBufferLeak",
+    "description": "Mapped Byte Buffer с крупными регионами"
+  },
+  {
+    "scenario_id": "LEAK_057",
+    "entrypoint": "apps.leak.Leak057",
+    "scenario_type": "non_leak_transient",
+    "scenario_class": "input_burst_transient",
+    "leak_types": [
+      "XML Billion Laughs"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "bursty",
+    "combination": "single:XmlBillionLaughs",
+    "description": "XML Billion Laughs: рекурсивное разворачивание сущностей"
+  },
+  {
+    "scenario_id": "LEAK_058",
+    "entrypoint": "apps.leak.Leak058",
+    "scenario_type": "non_leak_transient",
+    "scenario_class": "input_burst_transient",
+    "leak_types": [
+      "XML Billion Laughs"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "bursty",
+    "combination": "single:XmlBillionLaughs",
+    "description": "XML Billion Laughs с глубокой вложенностью"
+  },
+  {
+    "scenario_id": "LEAK_059",
+    "entrypoint": "apps.leak.Leak059",
+    "scenario_type": "non_leak_transient",
+    "scenario_class": "input_burst_transient",
+    "leak_types": [
+      "Number Parse"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "bursty",
+    "combination": "single:NumberParse",
+    "description": "Number Parse: 1E999999 разворачивается в огромную строку"
+  },
+  {
+    "scenario_id": "LEAK_060",
+    "entrypoint": "apps.leak.Leak060",
+    "scenario_type": "non_leak_transient",
+    "scenario_class": "input_burst_transient",
+    "leak_types": [
+      "Number Parse"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "bursty",
+    "combination": "single:NumberParse",
+    "description": "Number Parse с меньшей экспонентой"
+  },
+  {
+    "scenario_id": "LEAK_061",
+    "entrypoint": "apps.leak.Leak061",
+    "scenario_type": "leak",
+    "scenario_class": "input_driven",
+    "leak_types": [
+      "Input Retention"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:InputRetention",
+    "description": "Input Retention: сырые входные данные накапливаются"
+  },
+  {
+    "scenario_id": "LEAK_062",
+    "entrypoint": "apps.leak.Leak062",
+    "scenario_type": "leak",
+    "scenario_class": "input_driven",
+    "leak_types": [
+      "Input Retention"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:InputRetention",
+    "description": "Input Retention с крупными входами"
+  },
+  {
+    "scenario_id": "LEAK_063",
+    "entrypoint": "apps.leak.Leak063",
+    "scenario_type": "leak",
+    "scenario_class": "heap_retention",
+    "leak_types": [
+      "Observer Leak"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:ObserverLeak",
+    "description": "Observer Leak: слушатель не снимается и захватывает состояние"
+  },
+  {
+    "scenario_id": "LEAK_064",
+    "entrypoint": "apps.leak.Leak064",
+    "scenario_type": "leak",
+    "scenario_class": "heap_retention",
+    "leak_types": [
+      "Observer Leak"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:ObserverLeak",
+    "description": "Observer Leak с крупным состоянием"
+  },
+  {
+    "scenario_id": "LEAK_065",
+    "entrypoint": "apps.leak.Leak065",
+    "scenario_type": "leak",
+    "scenario_class": "heap_retention",
+    "leak_types": [
+      "Observer Leak"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:ListenerChain",
+    "description": "Listener Chain: PropertyChangeListener не отписывается"
+  },
+  {
+    "scenario_id": "LEAK_066",
+    "entrypoint": "apps.leak.Leak066",
+    "scenario_type": "leak",
+    "scenario_class": "heap_retention",
+    "leak_types": [
+      "Observer Leak"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:ListenerChain",
+    "description": "Listener Chain с мелкими payload и высоким RPS"
+  },
+  {
+    "scenario_id": "LEAK_067",
+    "entrypoint": "apps.leak.Leak067",
+    "scenario_type": "leak",
+    "scenario_class": "heap_retention",
+    "leak_types": [
+      "Session Bloat"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:SessionBloat",
+    "description": "Session Bloat: сессия на каждый запрос с сотнями атрибутов"
+  },
+  {
+    "scenario_id": "LEAK_068",
+    "entrypoint": "apps.leak.Leak068",
+    "scenario_type": "leak",
+    "scenario_class": "heap_retention",
+    "leak_types": [
+      "Session Bloat"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:SessionBloat",
+    "description": "Session Bloat с крупными сессиями"
+  },
+  {
+    "scenario_id": "LEAK_069",
+    "entrypoint": "apps.leak.Leak069",
+    "scenario_type": "leak",
+    "scenario_class": "heap_retention",
+    "leak_types": [
+      "Reference Queue Backlog"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:ReferenceQueueBacklog",
+    "description": "Reference Queue Backlog: ReferenceQueue не вычитывается"
+  },
+  {
+    "scenario_id": "LEAK_070",
+    "entrypoint": "apps.leak.Leak070",
+    "scenario_type": "leak",
+    "scenario_class": "heap_retention",
+    "leak_types": [
+      "Reference Queue Backlog"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:ReferenceQueueBacklog",
+    "description": "Reference Queue Backlog с большим числом референсов"
+  },
+  {
+    "scenario_id": "LEAK_071",
+    "entrypoint": "apps.leak.Leak071",
+    "scenario_type": "leak",
+    "scenario_class": "pressure_dependent_retention",
+    "leak_types": [
+      "SoftReference Cache"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:SoftRefCacheAbuse",
+    "description": "SoftReference Cache без вытеснения"
+  },
+  {
+    "scenario_id": "LEAK_072",
+    "entrypoint": "apps.leak.Leak072",
+    "scenario_type": "leak",
+    "scenario_class": "pressure_dependent_retention",
+    "leak_types": [
+      "SoftReference Cache"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:SoftRefCacheAbuse",
+    "description": "SoftReference Cache с крупными значениями"
+  },
+  {
+    "scenario_id": "LEAK_073",
+    "entrypoint": "apps.leak.Leak073",
+    "scenario_type": "leak",
+    "scenario_class": "unbounded_growth",
+    "leak_types": [
+      "Static Collection"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:StaticCollectionGrowth",
+    "description": "Static Collection Growth: статический список с постоянным ростом"
+  },
+  {
+    "scenario_id": "LEAK_074",
+    "entrypoint": "apps.leak.Leak074",
+    "scenario_type": "leak",
+    "scenario_class": "unbounded_growth",
+    "leak_types": [
+      "Static Collection"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:StaticCollectionGrowth",
+    "description": "Static Collection Growth с крупными элементами"
+  },
+  {
+    "scenario_id": "LEAK_075",
+    "entrypoint": "apps.leak.Leak075",
+    "scenario_type": "leak",
+    "scenario_class": "unbounded_growth",
+    "leak_types": [
+      "WeakHashMap Misuse"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:WeakHashMapMisuse",
+    "description": "WeakHashMap Misuse: ключи сильно удерживаются в другом списке"
+  },
+  {
+    "scenario_id": "LEAK_076",
+    "entrypoint": "apps.leak.Leak076",
+    "scenario_type": "leak",
+    "scenario_class": "unbounded_growth",
+    "leak_types": [
+      "WeakHashMap Misuse"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:WeakHashMapMisuse",
+    "description": "WeakHashMap Misuse с крупными значениями"
+  },
+  {
+    "scenario_id": "LEAK_077",
+    "entrypoint": "apps.leak.Leak077",
+    "scenario_type": "leak",
+    "scenario_class": "unbounded_growth",
+    "leak_types": [
+      "Stream Growth"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:ByteArrayOutputStreamGrowth",
+    "description": "ByteArrayOutputStream Growth: поток только дописывается"
+  },
+  {
+    "scenario_id": "LEAK_078",
+    "entrypoint": "apps.leak.Leak078",
+    "scenario_type": "leak",
+    "scenario_class": "unbounded_growth",
+    "leak_types": [
+      "Stream Growth"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:ByteArrayOutputStreamGrowth",
+    "description": "ByteArrayOutputStream Growth с крупными чанками"
+  },
+  {
+    "scenario_id": "LEAK_079",
+    "entrypoint": "apps.leak.Leak079",
+    "scenario_type": "leak",
+    "scenario_class": "resource_leak",
+    "leak_types": [
+      "Executor Queue Growth"
+    ],
+    "expected_memory_domain": [
+      "heap",
+      "threads"
+    ],
+    "growth": "linear",
+    "combination": "single:ExecutorQueueGrowth",
+    "description": "Executor Queue Growth: пул на запрос, задачи удерживаются в очереди"
+  },
+  {
+    "scenario_id": "LEAK_080",
+    "entrypoint": "apps.leak.Leak080",
+    "scenario_type": "leak",
+    "scenario_class": "resource_leak",
+    "leak_types": [
+      "Executor Queue Growth"
+    ],
+    "expected_memory_domain": [
+      "heap",
+      "threads"
+    ],
+    "growth": "linear",
+    "combination": "single:ExecutorQueueGrowth",
+    "description": "Executor Queue Growth с крупными очередями"
+  },
+  {
+    "scenario_id": "LEAK_081",
+    "entrypoint": "apps.leak.Leak081",
+    "scenario_type": "leak",
+    "scenario_class": "heap_retention",
+    "leak_types": [
+      "Array Resize"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:ArrayResizeLeak",
+    "description": "Array Resize: старые массивы удерживаются при перевыделении"
+  },
+  {
+    "scenario_id": "LEAK_082",
+    "entrypoint": "apps.leak.Leak082",
+    "scenario_type": "leak",
+    "scenario_class": "heap_retention",
+    "leak_types": [
+      "Array Resize"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:ArrayResizeLeak",
+    "description": "Array Resize с крупным шагом роста"
+  },
+  {
+    "scenario_id": "LEAK_083",
+    "entrypoint": "apps.leak.Leak083",
+    "scenario_type": "leak",
+    "scenario_class": "resource_leak",
+    "leak_types": [
+      "Stream Leak"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:StreamLeak",
+    "description": "Stream Leak: незакрытые потоки удерживают буферы"
+  },
+  {
+    "scenario_id": "LEAK_084",
+    "entrypoint": "apps.leak.Leak084",
+    "scenario_type": "leak",
+    "scenario_class": "resource_leak",
+    "leak_types": [
+      "Stream Leak"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:StreamLeak",
+    "description": "Stream Leak с крупными буферами"
+  },
+  {
+    "scenario_id": "LEAK_085",
+    "entrypoint": "apps.leak.Leak085",
+    "scenario_type": "leak",
+    "scenario_class": "unbounded_growth",
+    "leak_types": [
+      "Properties Growth"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:PropertiesGrowth",
+    "description": "Properties Growth: долгоживущий Properties растёт"
+  },
+  {
+    "scenario_id": "LEAK_086",
+    "entrypoint": "apps.leak.Leak086",
+    "scenario_type": "leak",
+    "scenario_class": "unbounded_growth",
+    "leak_types": [
+      "Properties Growth"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:PropertiesGrowth",
+    "description": "Properties Growth с большим числом ключей"
+  },
+  {
+    "scenario_id": "LEAK_087",
+    "entrypoint": "apps.leak.Leak087",
+    "scenario_type": "leak",
+    "scenario_class": "unbounded_growth",
+    "leak_types": [
+      "String Interner"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:InternerGrowth",
+    "description": "String Interner Growth: ручной interner с сильными ссылками"
+  },
+  {
+    "scenario_id": "LEAK_088",
+    "entrypoint": "apps.leak.Leak088",
+    "scenario_type": "leak",
+    "scenario_class": "unbounded_growth",
+    "leak_types": [
+      "String Interner"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:InternerGrowth",
+    "description": "String Interner Growth с короткими строками"
+  },
+  {
+    "scenario_id": "LEAK_089",
+    "entrypoint": "apps.leak.Leak089",
+    "scenario_type": "leak",
+    "scenario_class": "resource_leak",
+    "leak_types": [
+      "ResultSet Leak"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:ResultSetLeak",
+    "description": "Result Set Leak: наборы строк не закрываются"
+  },
+  {
+    "scenario_id": "LEAK_090",
+    "entrypoint": "apps.leak.Leak090",
+    "scenario_type": "leak",
+    "scenario_class": "resource_leak",
+    "leak_types": [
+      "ResultSet Leak"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "single:ResultSetLeak",
+    "description": "Result Set Leak с большим числом строк"
+  },
+  {
+    "scenario_id": "LEAK_091",
+    "entrypoint": "apps.leak.Leak091",
+    "scenario_type": "leak",
+    "scenario_class": "unbounded_growth",
+    "leak_types": [
+      "DIY Cache"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "delayed_linear",
+    "combination": "single:DiyCache",
+    "description": "Утечка с отложенным проявлением: кэш начинает расти после периода прогрева"
+  },
+  {
+    "scenario_id": "LEAK_092",
+    "entrypoint": "apps.leak.Leak092",
+    "scenario_type": "leak",
+    "scenario_class": "unbounded_growth",
+    "leak_types": [
+      "High-Cardinality Tags"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "step",
+    "combination": "single:HighCardinalityTags",
+    "description": "High-Cardinality Tags со ступенчатым ростом нагрузки"
+  },
+  {
+    "scenario_id": "LEAK_093",
+    "entrypoint": "apps.leak.Leak093",
+    "scenario_type": "leak",
+    "scenario_class": "heap_retention",
+    "leak_types": [
+      "ThreadLocal",
+      "DIY Cache"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "ThreadLocalReused, DiyCache",
+    "description": "Комбинация: ThreadLocal на пуле + неограниченный кэш"
+  },
+  {
+    "scenario_id": "LEAK_094",
+    "entrypoint": "apps.leak.Leak094",
+    "scenario_type": "leak",
+    "scenario_class": "thread_leak",
+    "leak_types": [
+      "Thread Leak",
+      "Executor Queue Growth"
+    ],
+    "expected_memory_domain": [
+      "threads",
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "ThreadLeak, ExecutorQueueGrowth",
+    "description": "Комбинация: утечка потоков + накопление задач в очередях"
+  },
+  {
+    "scenario_id": "LEAK_095",
+    "entrypoint": "apps.leak.Leak095",
+    "scenario_type": "leak",
+    "scenario_class": "unbounded_growth",
+    "leak_types": [
+      "High-Cardinality Tags",
+      "DIY Cache"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "HighCardinalityTags, DiyCache",
+    "description": "Комбинация: высококардинальные метки + рост кэша"
+  },
+  {
+    "scenario_id": "LEAK_096",
+    "entrypoint": "apps.leak.Leak096",
+    "scenario_type": "leak",
+    "scenario_class": "metaspace_growth",
+    "leak_types": [
+      "ClassLoader Leak",
+      "Thread Leak"
+    ],
+    "expected_memory_domain": [
+      "metaspace",
+      "threads"
+    ],
+    "growth": "linear",
+    "combination": "ClassLoaderLeak, ThreadLeak",
+    "description": "Комбинация: утечка ClassLoader + утечка потоков"
+  },
+  {
+    "scenario_id": "LEAK_097",
+    "entrypoint": "apps.leak.Leak097",
+    "scenario_type": "leak",
+    "scenario_class": "offheap_accumulation",
+    "leak_types": [
+      "Direct ByteBuffer",
+      "Static Collection"
+    ],
+    "expected_memory_domain": [
+      "offheap",
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "DirectByteBufferLeak, StaticCollectionGrowth",
+    "description": "Комбинация: рост вне кучи + рост кучи"
+  },
+  {
+    "scenario_id": "LEAK_098",
+    "entrypoint": "apps.leak.Leak098",
+    "scenario_type": "leak",
+    "scenario_class": "unbounded_growth",
+    "leak_types": [
+      "Unbounded Async Queue",
+      "Input Retention"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "UnboundedAsyncQueue, InputRetention",
+    "description": "Комбинация: очередь крупных объектов + удержание входов"
+  },
+  {
+    "scenario_id": "LEAK_099",
+    "entrypoint": "apps.leak.Leak099",
+    "scenario_type": "leak",
+    "scenario_class": "unbounded_growth",
+    "leak_types": [
+      "Static Collection",
+      "Stream Growth",
+      "Properties Growth"
+    ],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "linear",
+    "combination": "StaticCollectionGrowth, ByteArrayOutputStreamGrowth, PropertiesGrowth",
+    "description": "Комбинация: несколько независимо растущих структур"
+  },
+  {
+    "scenario_id": "LEAK_100",
+    "entrypoint": "apps.leak.Leak100",
+    "scenario_type": "leak",
+    "scenario_class": "offheap_accumulation",
+    "leak_types": [
+      "Direct ByteBuffer",
+      "Native Fragmentation"
+    ],
+    "expected_memory_domain": [
+      "offheap",
+      "native"
+    ],
+    "growth": "linear",
+    "combination": "DirectByteBufferLeak, NativeFragmentation",
+    "description": "Комбинация: удержание прямых буферов + фрагментация нативной памяти"
+  },
+  {
+    "scenario_id": "BENIGN_001",
+    "entrypoint": "apps.benign.Benign001",
+    "scenario_type": "benign",
+    "scenario_class": "benign_stable",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "constant",
+    "combination": "single:StableWork",
+    "description": "Стабильная работа: короткоживущие объекты, постоянный рабочий набор"
+  },
+  {
+    "scenario_id": "BENIGN_002",
+    "entrypoint": "apps.benign.Benign002",
+    "scenario_type": "benign",
+    "scenario_class": "benign_stable",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "constant",
+    "combination": "single:StableWork",
+    "description": "Стабильная работа с крупным рабочим набором на запрос"
+  },
+  {
+    "scenario_id": "BENIGN_003",
+    "entrypoint": "apps.benign.Benign003",
+    "scenario_type": "benign",
+    "scenario_class": "benign_warmup",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "warmup_then_flat",
+    "combination": "single:WarmupThenStable",
+    "description": "Нормальный прогрев 15 с с последующей стабилизацией"
+  },
+  {
+    "scenario_id": "BENIGN_004",
+    "entrypoint": "apps.benign.Benign004",
+    "scenario_type": "benign",
+    "scenario_class": "benign_warmup",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "warmup_then_flat",
+    "combination": "single:WarmupThenStable",
+    "description": "Прогрев 45 с с интенсивной JIT-компиляцией"
+  },
+  {
+    "scenario_id": "BENIGN_005",
+    "entrypoint": "apps.benign.Benign005",
+    "scenario_type": "benign",
+    "scenario_class": "benign_warmup",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "warmup_then_flat",
+    "combination": "single:WarmupThenStable",
+    "description": "Затяжной прогрев 90 с (типичный для тяжёлого сервиса)"
+  },
+  {
+    "scenario_id": "BENIGN_006",
+    "entrypoint": "apps.benign.Benign006",
+    "scenario_type": "benign",
+    "scenario_class": "benign_bounded_cache",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "fill_then_flat",
+    "combination": "single:BoundedLruCache",
+    "description": "Ограниченный LRU-кэш: заполнение до ёмкости и стабилизация"
+  },
+  {
+    "scenario_id": "BENIGN_007",
+    "entrypoint": "apps.benign.Benign007",
+    "scenario_type": "benign",
+    "scenario_class": "benign_bounded_cache",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "fill_then_flat",
+    "combination": "single:BoundedLruCache",
+    "description": "Большой LRU-кэш с длительным заполнением"
+  },
+  {
+    "scenario_id": "BENIGN_008",
+    "entrypoint": "apps.benign.Benign008",
+    "scenario_type": "benign",
+    "scenario_class": "benign_bounded_cache",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "fill_then_flat",
+    "combination": "single:BoundedLruCache",
+    "description": "Малый LRU-кэш с крупными значениями"
+  },
+  {
+    "scenario_id": "BENIGN_009",
+    "entrypoint": "apps.benign.Benign009",
+    "scenario_type": "benign",
+    "scenario_class": "benign_bounded_cache",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "fill_then_flat",
+    "combination": "single:BoundedTtlCache",
+    "description": "Кэш с TTL 10 с: записи быстро истекают"
+  },
+  {
+    "scenario_id": "BENIGN_010",
+    "entrypoint": "apps.benign.Benign010",
+    "scenario_type": "benign",
+    "scenario_class": "benign_bounded_cache",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "fill_then_flat",
+    "combination": "single:BoundedTtlCache",
+    "description": "Кэш с TTL 60 с"
+  },
+  {
+    "scenario_id": "BENIGN_011",
+    "entrypoint": "apps.benign.Benign011",
+    "scenario_type": "benign",
+    "scenario_class": "benign_bounded_cache",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "fill_then_flat",
+    "combination": "single:BoundedTtlCache",
+    "description": "Кэш с длинным TTL 120 с"
+  },
+  {
+    "scenario_id": "BENIGN_012",
+    "entrypoint": "apps.benign.Benign012",
+    "scenario_type": "benign",
+    "scenario_class": "benign_bounded_cache",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "fill_then_flat",
+    "combination": "single:LegitCacheGrowthPlateau",
+    "description": "Легитимный рост кэша до проектного размера"
+  },
+  {
+    "scenario_id": "BENIGN_013",
+    "entrypoint": "apps.benign.Benign013",
+    "scenario_type": "benign",
+    "scenario_class": "benign_bounded_cache",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "fill_then_flat",
+    "combination": "single:LegitCacheGrowthPlateau",
+    "description": "Легитимный рост кэша до малой ёмкости"
+  },
+  {
+    "scenario_id": "BENIGN_014",
+    "entrypoint": "apps.benign.Benign014",
+    "scenario_type": "benign",
+    "scenario_class": "benign_bounded_cache",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "fill_then_flat",
+    "combination": "single:LegitCacheGrowthPlateau",
+    "description": "Легитимный рост кэша до большой ёмкости"
+  },
+  {
+    "scenario_id": "BENIGN_015",
+    "entrypoint": "apps.benign.Benign015",
+    "scenario_type": "benign",
+    "scenario_class": "benign_load_change",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "constant",
+    "combination": "single:LoadChangeNoLeak",
+    "description": "Изменение нагрузки без утечки"
+  },
+  {
+    "scenario_id": "BENIGN_016",
+    "entrypoint": "apps.benign.Benign016",
+    "scenario_type": "benign",
+    "scenario_class": "benign_load_change",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "periodic",
+    "combination": "single:LoadChangeNoLeak",
+    "description": "Периодическое изменение нагрузки без утечки"
+  },
+  {
+    "scenario_id": "BENIGN_017",
+    "entrypoint": "apps.benign.Benign017",
+    "scenario_type": "benign",
+    "scenario_class": "benign_periodic",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "periodic",
+    "combination": "single:PeriodicWorkingSet",
+    "description": "Периодический рабочий набор 16 МиБ"
+  },
+  {
+    "scenario_id": "BENIGN_018",
+    "entrypoint": "apps.benign.Benign018",
+    "scenario_type": "benign",
+    "scenario_class": "benign_periodic",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "periodic",
+    "combination": "single:PeriodicWorkingSet",
+    "description": "Крупный периодический рабочий набор"
+  },
+  {
+    "scenario_id": "BENIGN_019",
+    "entrypoint": "apps.benign.Benign019",
+    "scenario_type": "benign",
+    "scenario_class": "benign_periodic",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "periodic",
+    "combination": "single:PeriodicWorkingSet",
+    "description": "Редкий периодический рабочий набор"
+  },
+  {
+    "scenario_id": "BENIGN_020",
+    "entrypoint": "apps.benign.Benign020",
+    "scenario_type": "benign",
+    "scenario_class": "benign_spike_release",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "spike_release",
+    "combination": "single:TempSpikeThenRelease",
+    "description": "Временный пик heap с освобождением"
+  },
+  {
+    "scenario_id": "BENIGN_021",
+    "entrypoint": "apps.benign.Benign021",
+    "scenario_type": "benign",
+    "scenario_class": "benign_spike_release",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "spike_release",
+    "combination": "single:TempSpikeThenRelease",
+    "description": "Крупный временный пик"
+  },
+  {
+    "scenario_id": "BENIGN_022",
+    "entrypoint": "apps.benign.Benign022",
+    "scenario_type": "benign",
+    "scenario_class": "benign_spike_release",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "spike_release",
+    "combination": "single:TempSpikeThenRelease",
+    "description": "Частые небольшие пики"
+  },
+  {
+    "scenario_id": "BENIGN_023",
+    "entrypoint": "apps.benign.Benign023",
+    "scenario_type": "benign",
+    "scenario_class": "benign_churn",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "constant",
+    "combination": "single:AllocationChurn",
+    "description": "Циклы интенсивных аллокаций"
+  },
+  {
+    "scenario_id": "BENIGN_024",
+    "entrypoint": "apps.benign.Benign024",
+    "scenario_type": "benign",
+    "scenario_class": "benign_churn",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "constant",
+    "combination": "single:AllocationChurn",
+    "description": "Интенсивный churn мелкими объектами"
+  },
+  {
+    "scenario_id": "BENIGN_025",
+    "entrypoint": "apps.benign.Benign025",
+    "scenario_type": "benign",
+    "scenario_class": "benign_pool_normal",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "threads"
+    ],
+    "growth": "constant",
+    "combination": "single:ThreadPoolNormal",
+    "description": "Нормальный пул потоков с корректным завершением"
+  },
+  {
+    "scenario_id": "BENIGN_026",
+    "entrypoint": "apps.benign.Benign026",
+    "scenario_type": "benign",
+    "scenario_class": "benign_pool_normal",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "threads"
+    ],
+    "growth": "constant",
+    "combination": "single:ThreadPoolNormal",
+    "description": "Большой пул потоков, нормальная работа"
+  },
+  {
+    "scenario_id": "BENIGN_027",
+    "entrypoint": "apps.benign.Benign027",
+    "scenario_type": "benign",
+    "scenario_class": "benign_pool_normal",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "native"
+    ],
+    "growth": "constant",
+    "combination": "single:ConnectionPoolNormal",
+    "description": "Нормальный пул соединений"
+  },
+  {
+    "scenario_id": "BENIGN_028",
+    "entrypoint": "apps.benign.Benign028",
+    "scenario_type": "benign",
+    "scenario_class": "benign_pool_normal",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "native"
+    ],
+    "growth": "constant",
+    "combination": "single:ConnectionPoolNormal",
+    "description": "Малый пул соединений с крупными буферами"
+  },
+  {
+    "scenario_id": "BENIGN_029",
+    "entrypoint": "apps.benign.Benign029",
+    "scenario_type": "benign",
+    "scenario_class": "benign_pool_normal",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "native"
+    ],
+    "growth": "constant",
+    "combination": "single:ConnectionPoolNormal",
+    "description": "Большой пул соединений"
+  },
+  {
+    "scenario_id": "BENIGN_030",
+    "entrypoint": "apps.benign.Benign030",
+    "scenario_type": "benign",
+    "scenario_class": "benign_bounded_queue",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "constant",
+    "combination": "single:BoundedQueue",
+    "description": "Ограниченная очередь с back-pressure"
+  },
+  {
+    "scenario_id": "BENIGN_031",
+    "entrypoint": "apps.benign.Benign031",
+    "scenario_type": "benign",
+    "scenario_class": "benign_bounded_queue",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "constant",
+    "combination": "single:BoundedQueue",
+    "description": "Ограниченная очередь под пачками нагрузки"
+  },
+  {
+    "scenario_id": "BENIGN_032",
+    "entrypoint": "apps.benign.Benign032",
+    "scenario_type": "benign",
+    "scenario_class": "benign_offheap_pool",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "offheap"
+    ],
+    "growth": "constant",
+    "combination": "single:DirectBufferPool",
+    "description": "Нормальное использование прямых буферов"
+  },
+  {
+    "scenario_id": "BENIGN_033",
+    "entrypoint": "apps.benign.Benign033",
+    "scenario_type": "benign",
+    "scenario_class": "benign_offheap_pool",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "offheap"
+    ],
+    "growth": "constant",
+    "combination": "single:DirectBufferPool",
+    "description": "Малый пул крупных прямых буферов"
+  },
+  {
+    "scenario_id": "BENIGN_034",
+    "entrypoint": "apps.benign.Benign034",
+    "scenario_type": "benign",
+    "scenario_class": "benign_offheap_pool",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "offheap"
+    ],
+    "growth": "constant",
+    "combination": "single:DirectBufferPool",
+    "description": "Большой пул мелких прямых буферов"
+  },
+  {
+    "scenario_id": "BENIGN_035",
+    "entrypoint": "apps.benign.Benign035",
+    "scenario_type": "benign",
+    "scenario_class": "benign_offheap_pool",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "offheap",
+      "native"
+    ],
+    "growth": "constant",
+    "combination": "single:MappedBufferReleased",
+    "description": "Отображаемые регионы освобождаются при перевыделении"
+  },
+  {
+    "scenario_id": "BENIGN_036",
+    "entrypoint": "apps.benign.Benign036",
+    "scenario_type": "benign",
+    "scenario_class": "benign_offheap_pool",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "offheap",
+      "native"
+    ],
+    "growth": "constant",
+    "combination": "single:MappedBufferReleased",
+    "description": "Крупные переиспользуемые отображаемые регионы"
+  },
+  {
+    "scenario_id": "BENIGN_037",
+    "entrypoint": "apps.benign.Benign037",
+    "scenario_type": "benign",
+    "scenario_class": "benign_reference",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "constant",
+    "combination": "single:WeakRefUsage",
+    "description": "Слабые ссылки: объекты освобождаются"
+  },
+  {
+    "scenario_id": "BENIGN_038",
+    "entrypoint": "apps.benign.Benign038",
+    "scenario_type": "benign",
+    "scenario_class": "benign_reference",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "constant",
+    "combination": "single:WeakRefUsage",
+    "description": "Слабые ссылки с крупными объектами"
+  },
+  {
+    "scenario_id": "BENIGN_039",
+    "entrypoint": "apps.benign.Benign039",
+    "scenario_type": "benign",
+    "scenario_class": "benign_reference",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "constant",
+    "combination": "single:SoftRefRelease",
+    "description": "SoftReference-кэш освобождается под давлением"
+  },
+  {
+    "scenario_id": "BENIGN_040",
+    "entrypoint": "apps.benign.Benign040",
+    "scenario_type": "benign",
+    "scenario_class": "benign_reference",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "constant",
+    "combination": "single:SoftRefRelease",
+    "description": "SoftReference-кэш с крупными значениями"
+  },
+  {
+    "scenario_id": "BENIGN_041",
+    "entrypoint": "apps.benign.Benign041",
+    "scenario_type": "benign",
+    "scenario_class": "benign_bounded_cache",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "constant",
+    "combination": "single:IdempotencyCacheTtl",
+    "description": "Окно дедупликации с TTL 30 с"
+  },
+  {
+    "scenario_id": "BENIGN_042",
+    "entrypoint": "apps.benign.Benign042",
+    "scenario_type": "benign",
+    "scenario_class": "benign_bounded_cache",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "constant",
+    "combination": "single:IdempotencyCacheTtl",
+    "description": "Короткое окно дедупликации"
+  },
+  {
+    "scenario_id": "BENIGN_043",
+    "entrypoint": "apps.benign.Benign043",
+    "scenario_type": "benign",
+    "scenario_class": "benign_bounded_cache",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "constant",
+    "combination": "single:IdempotencyCacheTtl",
+    "description": "Длинное окно дедупликации"
+  },
+  {
+    "scenario_id": "BENIGN_044",
+    "entrypoint": "apps.benign.Benign044",
+    "scenario_type": "benign",
+    "scenario_class": "benign_stable",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "constant",
+    "combination": "single:MetricsBoundedTags",
+    "description": "Метрики с ограниченным набором значений тегов"
+  },
+  {
+    "scenario_id": "BENIGN_045",
+    "entrypoint": "apps.benign.Benign045",
+    "scenario_type": "benign",
+    "scenario_class": "benign_timer",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap",
+      "threads"
+    ],
+    "growth": "constant",
+    "combination": "single:TimerTaskCancelled",
+    "description": "Периодические задачи корректно отменяются"
+  },
+  {
+    "scenario_id": "BENIGN_046",
+    "entrypoint": "apps.benign.Benign046",
+    "scenario_type": "benign",
+    "scenario_class": "benign_timer",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap",
+      "threads"
+    ],
+    "growth": "constant",
+    "combination": "single:TimerTaskCancelled",
+    "description": "Отменяемые задачи с крупными payload"
+  },
+  {
+    "scenario_id": "BENIGN_047",
+    "entrypoint": "apps.benign.Benign047",
+    "scenario_type": "benign",
+    "scenario_class": "benign_stable",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "constant",
+    "combination": "single:ObserverListenerRemoved",
+    "description": "Наблюдатель подключается и снимается"
+  },
+  {
+    "scenario_id": "BENIGN_048",
+    "entrypoint": "apps.benign.Benign048",
+    "scenario_type": "benign",
+    "scenario_class": "benign_stable",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "constant",
+    "combination": "single:ObserverListenerRemoved",
+    "description": "Снятие наблюдателя с крупным состоянием"
+  },
+  {
+    "scenario_id": "BENIGN_049",
+    "entrypoint": "apps.benign.Benign049",
+    "scenario_type": "benign",
+    "scenario_class": "benign_stable",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "constant",
+    "combination": "single:ThreadLocalRemoved",
+    "description": "ThreadLocal очищается через remove()"
+  },
+  {
+    "scenario_id": "BENIGN_050",
+    "entrypoint": "apps.benign.Benign050",
+    "scenario_type": "benign",
+    "scenario_class": "benign_stable",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "constant",
+    "combination": "single:ThreadLocalRemoved",
+    "description": "ThreadLocal с крупным контекстом и очисткой"
+  },
+  {
+    "scenario_id": "BENIGN_051",
+    "entrypoint": "apps.benign.Benign051",
+    "scenario_type": "benign",
+    "scenario_class": "benign_stable",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "constant",
+    "combination": "single:ThreadLocalRemoved",
+    "description": "ThreadLocal с очень крупным контекстом"
+  },
+  {
+    "scenario_id": "BENIGN_052",
+    "entrypoint": "apps.benign.Benign052",
+    "scenario_type": "benign",
+    "scenario_class": "benign_stable",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap",
+      "threads"
+    ],
+    "growth": "constant",
+    "combination": "single:VirtualThreadsFinish",
+    "description": "Виртуальные потоки завершаются"
+  },
+  {
+    "scenario_id": "BENIGN_053",
+    "entrypoint": "apps.benign.Benign053",
+    "scenario_type": "benign",
+    "scenario_class": "benign_stable",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap",
+      "threads"
+    ],
+    "growth": "constant",
+    "combination": "single:VirtualThreadsFinish",
+    "description": "Виртуальные потоки с крупной схемой"
+  },
+  {
+    "scenario_id": "BENIGN_054",
+    "entrypoint": "apps.benign.Benign054",
+    "scenario_type": "benign",
+    "scenario_class": "benign_streaming",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "constant",
+    "combination": "single:StreamingParse",
+    "description": "Потоковая обработка по чанкам"
+  },
+  {
+    "scenario_id": "BENIGN_055",
+    "entrypoint": "apps.benign.Benign055",
+    "scenario_type": "benign",
+    "scenario_class": "benign_streaming",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "constant",
+    "combination": "single:StreamingParse",
+    "description": "Потоковая обработка длинного входa"
+  },
+  {
+    "scenario_id": "BENIGN_056",
+    "entrypoint": "apps.benign.Benign056",
+    "scenario_type": "benign",
+    "scenario_class": "benign_streaming",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "fill_then_flat",
+    "combination": "single:BatchProcessingClear",
+    "description": "Батчевая обработка с очисткой пакета"
+  },
+  {
+    "scenario_id": "BENIGN_057",
+    "entrypoint": "apps.benign.Benign057",
+    "scenario_type": "benign",
+    "scenario_class": "benign_streaming",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "fill_then_flat",
+    "combination": "single:BatchProcessingClear",
+    "description": "Батч с крупными элементами"
+  },
+  {
+    "scenario_id": "BENIGN_058",
+    "entrypoint": "apps.benign.Benign058",
+    "scenario_type": "benign",
+    "scenario_class": "benign_streaming",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "fill_then_flat",
+    "combination": "single:BatchProcessingClear",
+    "description": "Большой период пакета"
+  },
+  {
+    "scenario_id": "BENIGN_059",
+    "entrypoint": "apps.benign.Benign059",
+    "scenario_type": "benign",
+    "scenario_class": "benign_streaming",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "constant",
+    "combination": "single:NumberParseBounded",
+    "description": "Валидация чисел до разбора"
+  },
+  {
+    "scenario_id": "BENIGN_060",
+    "entrypoint": "apps.benign.Benign060",
+    "scenario_type": "benign",
+    "scenario_class": "benign_streaming",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "constant",
+    "combination": "single:NumberParseBounded",
+    "description": "Строгая валидация чисел"
+  },
+  {
+    "scenario_id": "BENIGN_061",
+    "entrypoint": "apps.benign.Benign061",
+    "scenario_type": "benign",
+    "scenario_class": "benign_streaming",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "constant",
+    "combination": "single:SlidingWindowDeque",
+    "description": "Скользящее окно фиксированного размера"
+  },
+  {
+    "scenario_id": "BENIGN_062",
+    "entrypoint": "apps.benign.Benign062",
+    "scenario_type": "benign",
+    "scenario_class": "benign_streaming",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "fill_then_flat",
+    "combination": "single:SlidingWindowDeque",
+    "description": "Большое скользящее окно"
+  },
+  {
+    "scenario_id": "BENIGN_063",
+    "entrypoint": "apps.benign.Benign063",
+    "scenario_type": "benign",
+    "scenario_class": "benign_spike_release",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "spike_release",
+    "combination": "single:ReportGeneration",
+    "description": "Генерация отчёта с освобождением"
+  },
+  {
+    "scenario_id": "BENIGN_064",
+    "entrypoint": "apps.benign.Benign064",
+    "scenario_type": "benign",
+    "scenario_class": "benign_spike_release",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "spike_release",
+    "combination": "single:ReportGeneration",
+    "description": "Крупный отчёт с освобождением"
+  },
+  {
+    "scenario_id": "BENIGN_065",
+    "entrypoint": "apps.benign.Benign065",
+    "scenario_type": "benign",
+    "scenario_class": "benign_pool_normal",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "threads"
+    ],
+    "growth": "constant",
+    "combination": "single:ReusedHttpClient",
+    "description": "Один переиспользуемый HttpClient"
+  },
+  {
+    "scenario_id": "BENIGN_066",
+    "entrypoint": "apps.benign.Benign066",
+    "scenario_type": "benign",
+    "scenario_class": "benign_pool_normal",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "threads"
+    ],
+    "growth": "constant",
+    "combination": "single:ReusedHttpClient",
+    "description": "Переиспользуемый клиент при росте нагрузки"
+  },
+  {
+    "scenario_id": "BENIGN_067",
+    "entrypoint": "apps.benign.Benign067",
+    "scenario_type": "benign",
+    "scenario_class": "benign_streaming",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "constant",
+    "combination": "single:InputValidated",
+    "description": "Валидация размера входа"
+  },
+  {
+    "scenario_id": "BENIGN_068",
+    "entrypoint": "apps.benign.Benign068",
+    "scenario_type": "benign",
+    "scenario_class": "benign_streaming",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "constant",
+    "combination": "single:InputValidated",
+    "description": "Строгое ограничение входа"
+  },
+  {
+    "scenario_id": "BENIGN_069",
+    "entrypoint": "apps.benign.Benign069",
+    "scenario_type": "benign",
+    "scenario_class": "benign_stable",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "metaspace"
+    ],
+    "growth": "constant",
+    "combination": "single:StartupClassloadStable",
+    "description": "Классы загружаются один раз при старте"
+  },
+  {
+    "scenario_id": "BENIGN_070",
+    "entrypoint": "apps.benign.Benign070",
+    "scenario_type": "benign",
+    "scenario_class": "benign_pool_normal",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "native"
+    ],
+    "growth": "constant",
+    "combination": "single:FileRoundTrip",
+    "description": "Чтение/запись файла с корректным закрытием"
+  },
+  {
+    "scenario_id": "BENIGN_071",
+    "entrypoint": "apps.benign.Benign071",
+    "scenario_type": "benign",
+    "scenario_class": "benign_pool_normal",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "native"
+    ],
+    "growth": "constant",
+    "combination": "single:FileRoundTrip",
+    "description": "Файловые операции с крупными чанками"
+  },
+  {
+    "scenario_id": "BENIGN_072",
+    "entrypoint": "apps.benign.Benign072",
+    "scenario_type": "benign",
+    "scenario_class": "benign_warmup",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "warmup_fill_flat",
+    "combination": "WarmupThenStable, BoundedLruCache",
+    "description": "Комбинация: прогрев + ограниченный кэш"
+  },
+  {
+    "scenario_id": "BENIGN_073",
+    "entrypoint": "apps.benign.Benign073",
+    "scenario_type": "benign",
+    "scenario_class": "benign_bounded_cache",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap",
+      "threads"
+    ],
+    "growth": "fill_then_flat",
+    "combination": "BoundedLruCache, ThreadPoolNormal",
+    "description": "Комбинация: ограниченный кэш + нормальный пул потоков"
+  },
+  {
+    "scenario_id": "BENIGN_074",
+    "entrypoint": "apps.benign.Benign074",
+    "scenario_type": "benign",
+    "scenario_class": "benign_bounded_cache",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "constant",
+    "combination": "BoundedTtlCache, IdempotencyCacheTtl",
+    "description": "Комбинация: TTL-кэш + окно дедупликации"
+  },
+  {
+    "scenario_id": "BENIGN_075",
+    "entrypoint": "apps.benign.Benign075",
+    "scenario_type": "benign",
+    "scenario_class": "benign_pool_normal",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "native",
+      "threads"
+    ],
+    "growth": "constant",
+    "combination": "ConnectionPoolNormal, ReusedHttpClient",
+    "description": "Комбинация: пул соединений + переиспользуемый клиент"
+  },
+  {
+    "scenario_id": "BENIGN_076",
+    "entrypoint": "apps.benign.Benign076",
+    "scenario_type": "benign",
+    "scenario_class": "benign_offheap_pool",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "offheap",
+      "heap"
+    ],
+    "growth": "constant",
+    "combination": "DirectBufferPool, BoundedQueue",
+    "description": "Комбинация: пул прямых буферов + ограниченная очередь"
+  },
+  {
+    "scenario_id": "BENIGN_077",
+    "entrypoint": "apps.benign.Benign077",
+    "scenario_type": "benign",
+    "scenario_class": "benign_periodic",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "periodic",
+    "combination": "PeriodicWorkingSet, AllocationChurn",
+    "description": "Комбинация: периодический набор + аллокационный churn"
+  },
+  {
+    "scenario_id": "BENIGN_078",
+    "entrypoint": "apps.benign.Benign078",
+    "scenario_type": "benign",
+    "scenario_class": "benign_spike_release",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "spike_release",
+    "combination": "TempSpikeThenRelease, ReportGeneration",
+    "description": "Комбинация: временный пик + генерация отчётов"
+  },
+  {
+    "scenario_id": "BENIGN_079",
+    "entrypoint": "apps.benign.Benign079",
+    "scenario_type": "benign",
+    "scenario_class": "benign_streaming",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "fill_then_flat",
+    "combination": "StreamingParse, SlidingWindowDeque",
+    "description": "Комбинация: потоковый разбор + скользящее окно"
+  },
+  {
+    "scenario_id": "BENIGN_080",
+    "entrypoint": "apps.benign.Benign080",
+    "scenario_type": "benign",
+    "scenario_class": "benign_streaming",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "fill_then_flat",
+    "combination": "BatchProcessingClear, ThreadLocalRemoved",
+    "description": "Комбинация: батчи + очищаемый ThreadLocal"
+  },
+  {
+    "scenario_id": "BENIGN_081",
+    "entrypoint": "apps.benign.Benign081",
+    "scenario_type": "benign",
+    "scenario_class": "benign_stable",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap",
+      "threads"
+    ],
+    "growth": "constant",
+    "combination": "MetricsBoundedTags, TimerTaskCancelled",
+    "description": "Комбинация: ограниченные метрики + отменяемые задачи"
+  },
+  {
+    "scenario_id": "BENIGN_082",
+    "entrypoint": "apps.benign.Benign082",
+    "scenario_type": "benign",
+    "scenario_class": "benign_reference",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "constant",
+    "combination": "WeakRefUsage, SoftRefRelease",
+    "description": "Комбинация: слабые и мягкие ссылки"
+  },
+  {
+    "scenario_id": "BENIGN_083",
+    "entrypoint": "apps.benign.Benign083",
+    "scenario_type": "benign",
+    "scenario_class": "benign_stable",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap",
+      "threads"
+    ],
+    "growth": "constant",
+    "combination": "VirtualThreadsFinish, ThreadPoolNormal",
+    "description": "Комбинация: завершающиеся виртуальные потоки + обычный пул"
+  },
+  {
+    "scenario_id": "BENIGN_084",
+    "entrypoint": "apps.benign.Benign084",
+    "scenario_type": "benign",
+    "scenario_class": "benign_bounded_cache",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap",
+      "offheap"
+    ],
+    "growth": "fill_then_flat",
+    "combination": "BoundedLruCache, DirectBufferPool",
+    "description": "Комбинация: ограниченный кэш + пул прямых буферов"
+  },
+  {
+    "scenario_id": "BENIGN_085",
+    "entrypoint": "apps.benign.Benign085",
+    "scenario_type": "benign",
+    "scenario_class": "benign_warmup",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "warmup_then_flat",
+    "combination": "WarmupThenStable, LoadChangeNoLeak",
+    "description": "Комбинация: прогрев + изменение нагрузки"
+  },
+  {
+    "scenario_id": "BENIGN_086",
+    "entrypoint": "apps.benign.Benign086",
+    "scenario_type": "benign",
+    "scenario_class": "benign_bounded_cache",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "constant",
+    "combination": "BoundedTtlCache, MetricsBoundedTags",
+    "description": "Комбинация: TTL-кэш + ограниченные метрики"
+  },
+  {
+    "scenario_id": "BENIGN_087",
+    "entrypoint": "apps.benign.Benign087",
+    "scenario_type": "benign",
+    "scenario_class": "benign_pool_normal",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "native",
+      "heap"
+    ],
+    "growth": "constant",
+    "combination": "ConnectionPoolNormal, BoundedQueue",
+    "description": "Комбинация: пул соединений + ограниченная очередь"
+  },
+  {
+    "scenario_id": "BENIGN_088",
+    "entrypoint": "apps.benign.Benign088",
+    "scenario_type": "benign",
+    "scenario_class": "benign_streaming",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "spike_release",
+    "combination": "SlidingWindowDeque, ReportGeneration",
+    "description": "Комбинация: скользящее окно + генерация отчёта"
+  },
+  {
+    "scenario_id": "BENIGN_089",
+    "entrypoint": "apps.benign.Benign089",
+    "scenario_type": "benign",
+    "scenario_class": "benign_bounded_cache",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap",
+      "threads"
+    ],
+    "growth": "constant",
+    "combination": "IdempotencyCacheTtl, TimerTaskCancelled",
+    "description": "Комбинация: окно дедупликации + отменяемые задачи"
+  },
+  {
+    "scenario_id": "BENIGN_090",
+    "entrypoint": "apps.benign.Benign090",
+    "scenario_type": "benign",
+    "scenario_class": "benign_streaming",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "fill_then_flat",
+    "combination": "BatchProcessingClear, AllocationChurn",
+    "description": "Комбинация: батчи + churn"
+  },
+  {
+    "scenario_id": "BENIGN_091",
+    "entrypoint": "apps.benign.Benign091",
+    "scenario_type": "benign",
+    "scenario_class": "benign_stable",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap",
+      "threads"
+    ],
+    "growth": "constant",
+    "combination": "ObserverListenerRemoved, TimerTaskCancelled",
+    "description": "Комбинация: снятие наблюдателей + отмена задач"
+  },
+  {
+    "scenario_id": "BENIGN_092",
+    "entrypoint": "apps.benign.Benign092",
+    "scenario_type": "benign",
+    "scenario_class": "benign_offheap_pool",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "offheap",
+      "native"
+    ],
+    "growth": "constant",
+    "combination": "DirectBufferPool, MappedBufferReleased",
+    "description": "Комбинация: пул прямых буферов + переиспользуемые mapped-регионы"
+  },
+  {
+    "scenario_id": "BENIGN_093",
+    "entrypoint": "apps.benign.Benign093",
+    "scenario_type": "benign",
+    "scenario_class": "benign_stable",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap",
+      "threads"
+    ],
+    "growth": "constant",
+    "combination": "VirtualThreadsFinish, StreamingParse",
+    "description": "Комбинация: виртуальные потоки + потоковый разбор"
+  },
+  {
+    "scenario_id": "BENIGN_094",
+    "entrypoint": "apps.benign.Benign094",
+    "scenario_type": "benign",
+    "scenario_class": "benign_bounded_cache",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "fill_then_flat",
+    "combination": "BoundedLruCache, BoundedTtlCache, MetricsBoundedTags",
+    "description": "Комбинация: LRU + TTL + ограниченные метрики"
+  },
+  {
+    "scenario_id": "BENIGN_095",
+    "entrypoint": "apps.benign.Benign095",
+    "scenario_type": "benign",
+    "scenario_class": "benign_pool_normal",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "native",
+      "offheap",
+      "heap"
+    ],
+    "growth": "constant",
+    "combination": "ConnectionPoolNormal, DirectBufferPool, BoundedQueue",
+    "description": "Комбинация: пул соединений + прямые буферы + очередь"
+  },
+  {
+    "scenario_id": "BENIGN_096",
+    "entrypoint": "apps.benign.Benign096",
+    "scenario_type": "benign",
+    "scenario_class": "benign_warmup",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap",
+      "threads"
+    ],
+    "growth": "warmup_fill_flat",
+    "combination": "WarmupThenStable, BoundedLruCache, ThreadPoolNormal",
+    "description": "Комбинация: прогрев + кэш + пул потоков"
+  },
+  {
+    "scenario_id": "BENIGN_097",
+    "entrypoint": "apps.benign.Benign097",
+    "scenario_type": "benign",
+    "scenario_class": "benign_periodic",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "periodic",
+    "combination": "PeriodicWorkingSet, BoundedTtlCache, SlidingWindowDeque",
+    "description": "Комбинация: периодический набор + TTL + окно"
+  },
+  {
+    "scenario_id": "BENIGN_098",
+    "entrypoint": "apps.benign.Benign098",
+    "scenario_type": "benign",
+    "scenario_class": "benign_spike_release",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "spike_release",
+    "combination": "TempSpikeThenRelease, WeakRefUsage, SoftRefRelease",
+    "description": "Комбинация: пики + слабые и мягкие ссылки"
+  },
+  {
+    "scenario_id": "BENIGN_099",
+    "entrypoint": "apps.benign.Benign099",
+    "scenario_type": "benign",
+    "scenario_class": "benign_load_change",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap",
+      "threads"
+    ],
+    "growth": "constant",
+    "combination": "LoadChangeNoLeak, ThreadPoolNormal, ReusedHttpClient",
+    "description": "Комбинация: изменение нагрузки + пул + клиент"
+  },
+  {
+    "scenario_id": "BENIGN_100",
+    "entrypoint": "apps.benign.Benign100",
+    "scenario_type": "benign",
+    "scenario_class": "benign_streaming",
+    "leak_types": [],
+    "expected_memory_domain": [
+      "heap"
+    ],
+    "growth": "fill_then_flat",
+    "combination": "BatchProcessingClear, BoundedQueue, InputValidated",
+    "description": "Комбинация: батчи + очередь + валидация входа"
+  }
+]

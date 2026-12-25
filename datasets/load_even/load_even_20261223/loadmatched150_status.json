@@ -1,0 +1,11 @@
+{
+  "manifest_n": 150,
+  "bundles_found_total": 91,
+  "train_completed": 66,
+  "train_total": 105,
+  "test_completed_count_not_used": 25,
+  "test_total": 45,
+  "gate_150_150_passed": false,
+  "training_dataset_built": false,
+  "reason": "150/150 validation gate not passed; frozen test45 not used."
+}

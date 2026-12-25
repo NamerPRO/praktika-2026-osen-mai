@@ -1,0 +1,25 @@
+scenario_id: LEAK_089
+scenario_type: leak
+scenario_class: resource_leak
+entrypoint: apps.leak.Leak089
+leak_types:
+  - ResultSet Leak
+description: "Result Set Leak: наборы строк не закрываются"
+expected_behavior: "крупные наборы удерживаются в статическом списке"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G2: кандидат — ArrayList/byte[]"
+retention_mechanism: "ResultSet-подобные наборы не закрываются"
+classification_rationale: "крупные наборы строк удерживаются в статическом списке"
+combination: "single:ResultSetLeak"
+parameters:
+  rowBytes: 512
+  rows: 10000
+load:
+  base_rps: 30.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - ResultSetLeak
+seed: 1513

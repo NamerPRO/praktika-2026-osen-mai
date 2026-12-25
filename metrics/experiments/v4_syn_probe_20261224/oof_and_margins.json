@@ -1,0 +1,15 @@
+{
+  "n_train": 409,
+  "margins": {
+    "catboost": 0.08,
+    "random_forest": 0.02
+  },
+  "oof_auc": {
+    "catboost": 0.9836681013868962,
+    "random_forest": 0.9730989956958394
+  },
+  "oof_f1": {
+    "catboost": 0.9371980676328503,
+    "random_forest": 0.8923076923076924
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "IF_ALL": {
+    "feature_set": "ALL",
+    "n_features": 924,
+    "n_train_benign": 85,
+    "n_estimators": 500,
+    "threshold": 0.0,
+    "score": "-decision_function (higher=more anomalous)",
+    "model_path": "models/isolation_forest_20261222/IF_ALL.joblib"
+  },
+  "IF_NO_LOAD": {
+    "feature_set": "NO_LOAD",
+    "n_features": 860,
+    "n_train_benign": 85,
+    "n_estimators": 500,
+    "threshold": 0.0,
+    "score": "-decision_function (higher=more anomalous)",
+    "model_path": "models/isolation_forest_20261222/IF_NO_LOAD.joblib"
+  },
+  "IF_NO_LOAD_GC": {
+    "feature_set": "NO_LOAD_GC",
+    "n_features": 708,
+    "n_train_benign": 85,
+    "n_estimators": 500,
+    "threshold": 0.0,
+    "score": "-decision_function (higher=more anomalous)",
+    "model_path": "models/isolation_forest_20261222/IF_NO_LOAD_GC.joblib"
+  },
+  "IF_RETENTION_STRICT": {
+    "feature_set": "RETENTION_STRICT",
+    "n_features": 429,
+    "n_train_benign": 85,
+    "n_estimators": 500,
+    "threshold": 0.0,
+    "score": "-decision_function (higher=more anomalous)",
+    "model_path": "models/isolation_forest_20261222/IF_RETENTION_STRICT.joblib"
+  },
+  "IF_RETENTION_STRICT_LIF": {
+    "feature_set": "RETENTION_STRICT_LIF",
+    "n_features": 432,
+    "n_train_benign": 85,
+    "n_estimators": 500,
+    "threshold": 0.0,
+    "score": "-decision_function (higher=more anomalous)",
+    "model_path": "models/isolation_forest_20261222/IF_RETENTION_STRICT_LIF.joblib"
+  }
+}

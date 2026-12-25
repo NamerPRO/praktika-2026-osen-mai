@@ -1,0 +1,62 @@
+{
+  "experiment": "loadproof_v4_external_tests_20261224",
+  "release": "LOADPROOF_V4_20261224",
+  "models": [
+    "LOADPROOF_V4__catboost",
+    "LOADPROOF_V4__random_forest"
+  ],
+  "threshold": 0.5,
+  "train": {
+    "n": 300,
+    "loadmatched150": 150,
+    "extended150": 150,
+    "synthetic": 0,
+    "n_leak": 150,
+    "n_benign": 150
+  },
+  "tests": {
+    "old228_all": {
+      "n": 228,
+      "n_leak": 101
+    },
+    "old75": {
+      "n": 75,
+      "n_leak": 33
+    },
+    "old75_clean": {
+      "n": 59,
+      "n_leak": 30
+    },
+    "old153_all": {
+      "n": 153,
+      "n_leak": 68
+    },
+    "old153_clean": {
+      "n": 109,
+      "n_leak": 54
+    },
+    "reverse90": {
+      "n": 90,
+      "n_leak": 45
+    },
+    "ABSTH90": {
+      "n": 90,
+      "n_leak": 45
+    },
+    "ABSTH30": {
+      "n": 30,
+      "n_leak": 15
+    },
+    "controlling_stake_new_schema2": {
+      "n": 50,
+      "n_leak": 25
+    },
+    "controlling_stake_legacy_16_12": {
+      "n": 50,
+      "n_leak": 25
+    }
+  },
+  "abstention_policy": "CANDIDATE_FINAL_MODEL_2/config/abstention_loadproof_v4_20261224.json",
+  "elapsed_sec": 2.5,
+  "note": "Raw metrics on all rows at threshold 0.5; covered metrics only on status=predict rows. No test-driven tuning."
+}

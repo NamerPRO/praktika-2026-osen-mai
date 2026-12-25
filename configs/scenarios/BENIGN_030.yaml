@@ -1,0 +1,24 @@
+scenario_id: BENIGN_030
+scenario_type: benign
+scenario_class: benign_bounded_queue
+entrypoint: apps.benign.Benign030
+leak_types:
+  []
+description: "Ограниченная очередь с back-pressure"
+expected_behavior: "глубина очереди не превышает ёмкость"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: constant
+expected_detection_characteristics: "queue depth ограничена"
+retention_mechanism: "ограниченная очередь с back-pressure"
+classification_rationale: "глубина очереди не превышает ёмкость"
+combination: "single:BoundedQueue"
+parameters:
+  payloadKiB: 8
+load:
+  base_rps: 100.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - BoundedQueue
+seed: 1510

@@ -1,0 +1,35 @@
+{
+  "release": "CANDIDATE_FINAL_MODEL_3",
+  "author": "Авдиянц Петр Станиславович, группа М8О-206СВ-25",
+  "date": "2026-12-25",
+  "feature_set": "HH12",
+  "feature_columns_file": "config/feature_columns.json",
+  "decision_threshold": 0.5,
+  "oof": {
+    "method": "StratifiedKFold",
+    "n_splits": 5,
+    "shuffle": true,
+    "random_state": 2026,
+    "applied_to": "train300 only"
+  },
+  "external_tests": [
+    {"name": "old228_all", "source": "old228", "subset_file": "config/evaluation_subset_ids.json", "purpose": "old collection, all scenarios"},
+    {"name": "old75", "source": "old228", "subset_file": "config/evaluation_subset_ids.json", "purpose": "old test split"},
+    {"name": "old75_clean", "source": "old228", "subset_file": "config/evaluation_subset_ids.json", "purpose": "old test clean subset"},
+    {"name": "old153_all", "source": "old228", "subset_file": "config/evaluation_subset_ids.json", "purpose": "old train split"},
+    {"name": "old153_clean", "source": "old228", "subset_file": "config/evaluation_subset_ids.json", "purpose": "old clean source subset"},
+    {"name": "reverse90", "source": "reverse90", "subset_file": null, "purpose": "reversed load stress test"},
+    {"name": "ABSTH90", "source": "absth90", "subset_file": null, "purpose": "controlling stake external corpus"},
+    {"name": "ABSTH30", "source": "absth90", "subset_file": "config/evaluation_subset_ids.json", "purpose": "registered subset of ABSTH90"},
+    {"name": "controlling_stake_new", "source": "controlling_stake_new", "subset_file": null, "purpose": "controlling stake schema 2"},
+    {"name": "controlling_stake_legacy", "source": "controlling_stake_legacy", "subset_file": null, "purpose": "controlling stake legacy schema"}
+  ],
+  "bootstrap": {
+    "n_resamples": 1000,
+    "stratified_by": "label",
+    "random_state": 2026,
+    "interval": "95 percent percentile"
+  },
+  "metrics": ["F1", "ROC_AUC", "PR_AUC", "Accuracy", "Brier", "TPR", "FPR", "Precision", "TP", "FP", "TN", "FN"],
+  "no_test_tuning": true
+}

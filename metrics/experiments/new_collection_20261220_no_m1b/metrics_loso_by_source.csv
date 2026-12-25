@@ -1,0 +1,9 @@
+protocol,model,n,n_pos,threshold,TP,FP,TN,FN,TPR,FPR,Precision,Recall,F1,BalancedAccuracy,PR_AUC,ROC_AUC,Brier,F1_ci_low,F1_ci_high,PR_AUC_ci_low,PR_AUC_ci_high,ROC_AUC_ci_low,ROC_AUC_ci_high,TPR_ci_low,TPR_ci_high,FPR_ci_low,FPR_ci_high,elapsed_sec,fold_description,held_out_source
+loso_by_source,catboost,200,84,,67,36,80,17,0.7976190476190477,0.3103448275862069,0.6504854368932039,0.7976190476190477,0.716577540106952,,0.760810262915523,0.8396449096880131,0.17828766072862423,,,,,,,,,,,,,old_catalog
+loso_by_source,catboost,9,6,,0,0,3,6,0.0,0.0,0.0,0.0,0.0,,0.7345238095238095,0.6666666666666667,0.3074785519362449,,,,,,,,,,,,,metaspace_pkg
+loso_by_source,catboost,9,6,,0,0,3,6,0.0,0.0,0.0,0.0,0.0,,1.0,1.0,0.2478975955687909,,,,,,,,,,,,,nativemem_pkg
+loso_by_source,catboost,10,5,,4,1,4,1,0.8,0.2,0.8,0.8,0.8000000000000002,,0.9666666666666666,0.9600000000000001,0.09280612198665637,,,,,,,,,,,,,newtests_pkg
+loso_by_source,random_forest,200,84,,68,29,87,16,0.8095238095238095,0.25,0.7010309278350515,0.8095238095238095,0.7513812154696132,,0.8065629490484858,0.8690476190476191,0.15729459144353544,,,,,,,,,,,,,old_catalog
+loso_by_source,random_forest,9,6,,1,0,3,5,0.16666666666666666,0.0,1.0,0.16666666666666666,0.2857142857142857,,0.8734126984126983,0.7777777777777779,0.24097077177669968,,,,,,,,,,,,,metaspace_pkg
+loso_by_source,random_forest,9,6,,0,0,3,6,0.0,0.0,0.0,0.0,0.0,,1.0,1.0,0.2817368544983327,,,,,,,,,,,,,nativemem_pkg
+loso_by_source,random_forest,10,5,,4,1,4,1,0.8,0.2,0.8,0.8,0.8000000000000002,,0.9666666666666666,0.9600000000000001,0.10809109559527538,,,,,,,,,,,,,newtests_pkg

@@ -1,0 +1,26 @@
+scenario_id: BENIGN_003
+scenario_type: benign
+scenario_class: benign_warmup
+entrypoint: apps.benign.Benign003
+leak_types:
+  []
+description: "Нормальный прогрев 15 с с последующей стабилизацией"
+expected_behavior: "рост только в прогрев, затем плато"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: warmup_then_flat
+expected_detection_characteristics: "Warmup: CLEAN_CASE, Tw около прогрева"
+retention_mechanism: "интенсивный прогрев с последующей стабилизацией"
+classification_rationale: "рост только в прогрев, затем плато"
+combination: "single:WarmupThenStable"
+parameters:
+  stableKiB: 4
+  warmKiB: 512
+  warmupSec: 15
+load:
+  base_rps: 60.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - WarmupThenStable
+seed: 1051

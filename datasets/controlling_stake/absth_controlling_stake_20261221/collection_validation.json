@@ -1,0 +1,49 @@
+{
+  "corpus": "absth_controlling_stake_20261221",
+  "n_expected": 90,
+  "n_runs": 90,
+  "n_valid": 90,
+  "n_invalid": 0,
+  "invalid_runs": [],
+  "schemaVersion_counts": {
+    "2": 90
+  },
+  "exit_counts": {
+    "0": 90
+  },
+  "duration_sec_min": 1798.4209997653961,
+  "duration_sec_max": 1800.5329999923706,
+  "duration_sec_median": 1799.4505001306534,
+  "oom_count": 0,
+  "safety_stop_count": 0,
+  "request_errors_nonzero": 0,
+  "collection_errors_nonzero": 0,
+  "bundle_complete_count": 90,
+  "waves": {
+    "col_absth_20261221_w01": 13,
+    "col_absth_20261221_w02": 13,
+    "col_absth_20261221_w03": 13,
+    "col_absth_20261221_w04": 13,
+    "col_absth_20261221_w05": 13,
+    "col_absth_20261221_w06": 13,
+    "col_absth_20261221_w07": 12
+  },
+  "groups": {
+    "heap_benign": 15,
+    "heap_leak": 15,
+    "metaspace_benign": 15,
+    "metaspace_leak": 15,
+    "native_benign": 15,
+    "native_leak": 15
+  },
+  "g1_status_counts": {
+    "DEGRADED": 90
+  },
+  "g1_score_available": 0,
+  "direct_source_counts": {
+    "directBuffers+container": 90
+  },
+  "signal_ok_count": 90,
+  "signal_not_ok": [],
+  "validity_note": "G1 status INSUFFICIENT/OLD_GEN/DEGENERATE is valid for this corpus and never invalidates a run."
+}

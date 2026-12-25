@@ -1,0 +1,25 @@
+{
+  "n_scenarios": 228,
+  "n_png": 228,
+  "methods": {
+    "M1_DP_OLS_all_points": 127,
+    "M1_OLS_single_short_N_lt_3": 62,
+    "M1_DP_OLS_all_points_greedy_merge_to_K8": 39
+  },
+  "n_young_gc": {
+    "min": 1,
+    "median": 5.0,
+    "mean": 169.56140350877192,
+    "max": 13357,
+    "n_lt_3": 62
+  },
+  "n_segments": {
+    "min": 1,
+    "median": 1.0,
+    "mean": 3.206140350877193,
+    "max": 8,
+    "total": 731
+  },
+  "all_points_covered": true,
+  "elapsed_sec": 148.5
+}

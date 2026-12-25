@@ -1,0 +1,25 @@
+scenario_id: LEAK_030
+scenario_type: leak
+scenario_class: unbounded_growth
+entrypoint: apps.leak.Leak030
+leak_types:
+  - DIY Cache
+description: "DIY Cache с крупными значениями 512 КиБ"
+expected_behavior: "быстрый рост объёма кэша"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G1: крутой наклон; риск OOM конечен"
+retention_mechanism: "HashMap-кэш без вытеснения и TTL"
+classification_rationale: "карта растёт неограниченно и удерживает крупные значения"
+combination: "single:DiyCache"
+parameters:
+  keySpace: 1000000
+  valueKiB: 512
+load:
+  base_rps: 40.0
+  base_concurrency: 6.0
+profile: constant
+mechanisms:
+  - DiyCache
+seed: 510

@@ -1,0 +1,25 @@
+scenario_id: BENIGN_034
+scenario_type: benign
+scenario_class: benign_offheap_pool
+entrypoint: apps.benign.Benign034
+leak_types:
+  []
+description: "Большой пул мелких прямых буферов"
+expected_behavior: "стабильный объём off-heap, много буферов"
+expected_memory_domain:
+  - offheap
+expected_growth_pattern: constant
+expected_detection_characteristics: "BufferPool count стабилен"
+retention_mechanism: "ограниченный пул прямых буферов, возврат в пул"
+classification_rationale: "объём вне кучи стабилен"
+combination: "single:DirectBufferPool"
+parameters:
+  bufferMiB: 1
+  poolSize: 128
+load:
+  base_rps: 80.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - DirectBufferPool
+seed: 1578

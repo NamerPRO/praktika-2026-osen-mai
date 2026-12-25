@@ -1,0 +1,25 @@
+scenario_id: BENIGN_056
+scenario_type: benign
+scenario_class: benign_streaming
+entrypoint: apps.benign.Benign056
+leak_types:
+  []
+description: "Батчевая обработка с очисткой пакета"
+expected_behavior: "память ограничена размером пакета"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: fill_then_flat
+expected_detection_characteristics: "G1: пилообразный с плато"
+retention_mechanism: "пакетная обработка с периодической очисткой"
+classification_rationale: "объём ограничен размером пакета"
+combination: "single:BatchProcessingClear"
+parameters:
+  batchSize: 64000
+  itemKiB: 1
+load:
+  base_rps: 80.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - BatchProcessingClear
+seed: 1952

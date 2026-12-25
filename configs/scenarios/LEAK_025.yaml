@@ -1,0 +1,24 @@
+scenario_id: LEAK_025
+scenario_type: resource_exhaustion
+scenario_class: resource_exhaustion
+entrypoint: apps.leak.Leak025
+leak_types:
+  - Deadlock
+description: "Deadlock: циклическое ожидание двух мониторов"
+expected_behavior: "память стабильна, истощаются потоки; не утечка памяти"
+expected_memory_domain:
+  - threads
+expected_growth_pattern: step
+expected_detection_characteristics: "классификация resource_exhaustion; G1 не должен давать leak"
+retention_mechanism: "циклическое ожидание через вложенные synchronized"
+classification_rationale: "формально не утечка памяти, а истощение потоков"
+combination: "single:Deadlock"
+parameters:
+  heldMiB: 8
+load:
+  base_rps: 20.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - Deadlock
+seed: 425

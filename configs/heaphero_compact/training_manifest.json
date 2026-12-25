@@ -1,0 +1,85 @@
+{
+  "release": "HEAPHERO_COMPACT_20261225",
+  "feature_family": "Compact HeapHero-inspired: 10 article signals + 2 non-heap analogies",
+  "n_features_core10": 10,
+  "n_features_total12": 12,
+  "feature_columns_file": "config/feature_columns.json",
+  "core10": [
+    "hh_heap_velocity_norm_per_min",
+    "hh_heap_stochastic_dev_frac",
+    "hh_alloc_rate_mean_norm_per_min",
+    "hh_alloc_spike_ratio_q99_q50",
+    "hh_gc_pause_max_ms",
+    "hh_gc_pause_share",
+    "hh_gc_recovery_efficiency_mean",
+    "hh_postgc_old_baseline_slope_mib_per_cycle",
+    "hh_oldgen_promotion_velocity_mean_mib_per_min",
+    "hh_thread_count_slope_per_min"
+  ],
+  "analogy2": [
+    "hh_metaspace_velocity_mib_per_min",
+    "hh_offheap_residual_slope_mib_per_min"
+  ],
+  "train": {
+    "corpora": [
+      "a_bullet_load_matched_train_20261222 (150)",
+      "a_bullet_load_matched_extended_20261223 (150)"
+    ],
+    "n": 300,
+    "n_leak": 150,
+    "n_benign": 150,
+    "composition": {
+      "loadmatched150": {
+        "n": 150,
+        "leak": 75,
+        "benign": 75,
+        "waves": "col_absth_loadmatched_20261222_w01..w12"
+      },
+      "extended150": {
+        "n": 150,
+        "leak": 75,
+        "benign": 75,
+        "waves": "col_absth_ext_20261223_w01..w12",
+        "groups": {
+          "0": 75,
+          "1": 75
+        }
+      }
+    },
+    "train_ids_list_in_data": true
+  },
+  "validation": "StratifiedKFold(5, shuffle=True, random_state=2026) OOF only on train300",
+  "external_tests": {
+    "old228_all": 228,
+    "old75": 75,
+    "old75_clean": 59,
+    "old153_all": 153,
+    "old153_clean": 109,
+    "reverse90": 90,
+    "ABSTH90": 90,
+    "ABSTH30": 30,
+    "controlling_stake_new": 50,
+    "controlling_stake_legacy": 50
+  },
+  "protocol": {
+    "threshold": 0.5,
+    "tuned_on_external": false,
+    "features_exclude": [
+      "load descriptors",
+      "scenario metadata",
+      "stateStats/mechanism fields",
+      "sample ids"
+    ],
+    "source_raw": "CANDIDATE_FINAL_MODEL_1/repro/proof/runs/v10_batches + original evidence dir for controlling_stake raw bundles",
+    "external_tests_disjoint_from_train": true
+  },
+  "model_ids": [
+    "HEAPHERO_HH_CATBOOST__HH10",
+    "HEAPHERO_HH_CATBOOST__HH12",
+    "HEAPHERO_HH_RANDOM_FOREST__HH10",
+    "HEAPHERO_HH_RANDOM_FOREST__HH12",
+    "HEAPHERO_HH_XGBOOST__HH10",
+    "HEAPHERO_HH_XGBOOST__HH12"
+  ],
+  "note": "Corrected release: replaces 90-feature 20261224 package; tests now on all remaining corpora, not on extended150."
+}

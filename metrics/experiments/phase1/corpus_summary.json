@@ -1,0 +1,109 @@
+{
+  "data_root": "C:\\Users\\PeterA\\Desktop\\MAI\\masters\\2cours\\диплом\\доказательство\\runs\\v10_batches",
+  "allowed_sources": [
+    "benign_v10a_c01",
+    "benign_v10a_c02",
+    "benign_v10a_c03",
+    "benign_v10a_c04",
+    "benign_v10a_c05",
+    "benign_v10a_c06",
+    "benign_v10a_c07",
+    "benign_v10a_c08",
+    "controlling-stake",
+    "newtests_full"
+  ],
+  "n_run_directories": 160,
+  "n_unique_scenario_ids": 160,
+  "n_unique_run_ids": 160,
+  "n_unique_seeds": 160,
+  "n_windows": 160,
+  "window_definition": "one 1800 s recording per independent run; T = recording.endSec - recording.startSec",
+  "n_leak_windows": 30,
+  "n_benign_windows": 130,
+  "n_families_coarse": 17,
+  "n_scenario_classes_groups": 65,
+  "n_source_batches": 10,
+  "total_full_gc_after_points_all": 3055,
+  "total_full_gc_after_points_in_window": 3054,
+  "window_duration_s": {
+    "min": 1798.3899998664856,
+    "p25": 1799.2122498750687,
+    "median": 1799.4954998493195,
+    "p75": 1799.781000137329,
+    "max": 1800.6640000343323,
+    "mean": 1799.5288437515496
+  },
+  "points_per_window": {
+    "min": 14.0,
+    "p25": 14.0,
+    "median": 14.0,
+    "p75": 15.0,
+    "max": 294.0,
+    "mean": 19.0875
+  },
+  "points_per_window_benign": {
+    "min": 14.0,
+    "p25": 14.0,
+    "median": 14.0,
+    "p75": 15.0,
+    "max": 294.0,
+    "mean": 20.138461538461538
+  },
+  "points_per_window_leak": {
+    "min": 14.0,
+    "p25": 14.0,
+    "median": 15.0,
+    "p75": 15.0,
+    "max": 15.0,
+    "mean": 14.533333333333333
+  },
+  "global_theil_sen_slope_benign": {
+    "min": -6.043236632148261,
+    "p25": 0.018258253517797793,
+    "median": 0.018375815029723783,
+    "p75": 0.026360286475146395,
+    "max": 8.605459065411246,
+    "mean": 0.41217075861541497
+  },
+  "global_theil_sen_slope_leak": {
+    "min": 0.37069569283345377,
+    "p25": 1.7493516611684177,
+    "median": 1.8888352932775403,
+    "p75": 2.384895888862168,
+    "max": 7.136381693064329,
+    "mean": 2.292177864242863
+  },
+  "global_ols_r2_leak_min": 0.9804878442726177,
+  "n_benign_with_slope_gt_0_5": 27,
+  "n_ambiguous_windows_any": 60,
+  "n_quality_flagged_windows": 113,
+  "old_stage1_verdict_crosstab": {
+    "NO_INDICATION": {
+      "benign": 128,
+      "leak": 28
+    },
+    "POTENTIAL_LEAK": {
+      "benign": 2,
+      "leak": 2
+    }
+  },
+  "raw_samples": {
+    "n_runs_with_nonmonotonic_or_duplicates": 0,
+    "raw_dt_min_overall": 1.0,
+    "raw_dt_max_overall": 1.184999942779541,
+    "raw_counter_diff_distribution": {
+      "5": 159,
+      "4": 1
+    },
+    "raw_t_last_rel_min_max": [
+      1798.3899998664856,
+      1800.6640000343323
+    ]
+  },
+  "overlaps": {
+    "overlapping_pairs": 915,
+    "same_batch_overlaps": 915,
+    "max_concurrent_recordings": 13,
+    "n_unique_pids": 160
+  }
+}

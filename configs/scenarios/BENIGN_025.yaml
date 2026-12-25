@@ -1,0 +1,25 @@
+scenario_id: BENIGN_025
+scenario_type: benign
+scenario_class: benign_pool_normal
+entrypoint: apps.benign.Benign025
+leak_types:
+  []
+description: "Нормальный пул потоков с корректным завершением"
+expected_behavior: "число потоков ограничено"
+expected_memory_domain:
+  - threads
+expected_growth_pattern: constant
+expected_detection_characteristics: "container: threads стабильно"
+retention_mechanism: "один управляемый пул, корректное завершение"
+classification_rationale: "число потоков ограничено"
+combination: "single:ThreadPoolNormal"
+parameters:
+  poolSize: 4
+  taskKiB: 16
+load:
+  base_rps: 60.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - ThreadPoolNormal
+seed: 1425

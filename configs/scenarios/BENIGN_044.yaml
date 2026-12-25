@@ -1,0 +1,23 @@
+scenario_id: BENIGN_044
+scenario_type: benign
+scenario_class: benign_stable
+entrypoint: apps.benign.Benign044
+leak_types:
+  []
+description: "Метрики с ограниченным набором значений тегов"
+expected_behavior: "кардинальность ограничена четырьмя сериями"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: constant
+expected_detection_characteristics: "стабильно"
+retention_mechanism: "метрики с ограниченным набором значений тегов"
+classification_rationale: "кардинальность ограничена"
+combination: "single:MetricsBoundedTags"
+parameters:
+load:
+  base_rps: 80.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - MetricsBoundedTags
+seed: 1748

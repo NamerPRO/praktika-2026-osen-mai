@@ -1,0 +1,85 @@
+{
+  "package": "younggc_abc_models_20261221",
+  "n_rows": 228,
+  "n_leak": 101,
+  "n_benign": 127,
+  "feature_sets": {
+    "A1": {
+      "name": "YG_M1_only",
+      "n_features": 42,
+      "nan_fraction": 0.0,
+      "any_nan_rows": 0
+    },
+    "A2": {
+      "name": "G1+YG_M1",
+      "n_features": 89,
+      "nan_fraction": 0.15838754188842893,
+      "any_nan_rows": 218
+    },
+    "A3": {
+      "name": "G1+YG_M1+F_all",
+      "n_features": 96,
+      "nan_fraction": 0.14894005847953215,
+      "any_nan_rows": 218
+    },
+    "B1": {
+      "name": "YG_M1+F1",
+      "n_features": 45,
+      "nan_fraction": 0.0,
+      "any_nan_rows": 0
+    },
+    "B2": {
+      "name": "YG_M1+F3_window",
+      "n_features": 43,
+      "nan_fraction": 0.0,
+      "any_nan_rows": 0
+    },
+    "B3": {
+      "name": "YG_M1+F3_per_ygc",
+      "n_features": 43,
+      "nan_fraction": 0.0,
+      "any_nan_rows": 0
+    },
+    "B4": {
+      "name": "YG_M1+F5_uptime",
+      "n_features": 43,
+      "nan_fraction": 0.002345981232150143,
+      "any_nan_rows": 23
+    },
+    "B5": {
+      "name": "YG_M1+F6",
+      "n_features": 43,
+      "nan_fraction": 0.0,
+      "any_nan_rows": 0
+    },
+    "C1": {
+      "name": "YG_M1+F3_per_ygc+F6",
+      "n_features": 44,
+      "nan_fraction": 0.0,
+      "any_nan_rows": 0
+    },
+    "C2": {
+      "name": "YG_M1+F1_last+F3_per_ygc",
+      "n_features": 44,
+      "nan_fraction": 0.0,
+      "any_nan_rows": 0
+    },
+    "C3": {
+      "name": "YG_M1+F5_uptime+F6",
+      "n_features": 44,
+      "nan_fraction": 0.0022926634768740033,
+      "any_nan_rows": 23
+    }
+  },
+  "protocols": {
+    "family": "StratifiedGroupKFold(5) by family_id=scenario_class",
+    "mechanism": "StratifiedGroupKFold(5) by mechanism_id=combination",
+    "loso": "leave-one-analysis_source-out: old_catalog, metaspace_pkg, nativemem_pkg, newtests_pkg"
+  },
+  "reused_oof_sets": {
+    "A1": "YG_M1_only",
+    "A2": "G1+YG_M1",
+    "A3": "G1+YG_M1+F_all"
+  },
+  "elapsed_sec": 251.3
+}

@@ -1,0 +1,32 @@
+scenario_id: BENIGN_097
+scenario_type: benign
+scenario_class: benign_periodic
+entrypoint: apps.benign.Benign097
+leak_types:
+  []
+description: "Комбинация: периодический набор + TTL + окно"
+expected_behavior: "периодичность и ограниченные структуры"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: periodic
+expected_detection_characteristics: "стабильно"
+retention_mechanism: "периодический рабочий набор: окно берётся и освобождается + кэш с истечением записей по TTL + скользящее окно на ArrayDeque фиксированного размера"
+classification_rationale: "пилообразный профиль без накопления | записи удаляются, объём ограничен | окно ограничено, старое вытесняется"
+combination: "PeriodicWorkingSet, BoundedTtlCache, SlidingWindowDeque"
+parameters:
+  periodSec: 25
+  windowMiB: 16
+  keySpace: 40000
+  ttlSec: 30
+  valueKiB: 8
+  eventKiB: 4
+  maxWindow: 64
+load:
+  base_rps: 60.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - PeriodicWorkingSet
+  - BoundedTtlCache
+  - SlidingWindowDeque
+seed: 2649

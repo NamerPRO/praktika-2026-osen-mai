@@ -1,0 +1,16 @@
+{
+  "primary_model_for_error_analysis": "catboost_C",
+  "outer_cv": "StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=42), groups=group_key(scenario_class)",
+  "inner_cv": "StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=1000+fold*10) within outer training data",
+  "threshold_policy": "0.5 fixed reference; inner_threshold chosen on inner group-OOF of outer training data only; no test threshold tuning",
+  "calibration_policy": "Platt scaling fitted on inner group-OOF logits of outer training data only; evaluated on outer test folds",
+  "n_boot": 1000,
+  "models": [
+    "catboost_A",
+    "catboost_B",
+    "catboost_C",
+    "catboost_C_balanced",
+    "random_forest_C"
+  ],
+  "runtime_s": 156.19546940003056
+}

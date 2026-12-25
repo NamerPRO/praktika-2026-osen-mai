@@ -1,0 +1,25 @@
+scenario_id: LEAK_069
+scenario_type: leak
+scenario_class: heap_retention
+entrypoint: apps.leak.Leak069
+leak_types:
+  - Reference Queue Backlog
+description: "Reference Queue Backlog: ReferenceQueue не вычитывается"
+expected_behavior: "референсы накапливаются, очередь растёт"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G2: кандидат — WeakReference"
+retention_mechanism: "ReferenceQueue не вычитывается"
+classification_rationale: "референсы накапливаются, очередь растёт"
+combination: "single:ReferenceQueueBacklog"
+parameters:
+  referentBytes: 256
+  refsPerRequest: 500
+load:
+  base_rps: 60.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - ReferenceQueueBacklog
+seed: 1173

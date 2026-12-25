@@ -1,0 +1,161 @@
+sample_id,label_name,family,attempt1_n_segments,attempt2_n_segments,n_segments_delta,attempt2_segment_types,attempt2_slopes_json,attempt1_slopes_json,attempt2_n_outlier_points
+BENIGN_001,benign,benign_stable,1,1,0,linear,[0.0183],[0.018277],0
+BENIGN_002,benign,benign_stable,1,1,0,linear,[0.0183],[0.018265],0
+BENIGN_003,benign,benign_warmup,1,1,0,linear,[0.0183],[0.01826],0
+BENIGN_004,benign,benign_warmup,1,1,0,linear,[0.0183],[0.018256],0
+BENIGN_005,benign,benign_warmup,1,1,0,linear,[0.0183],[0.018241],0
+BENIGN_006,benign,benign_bounded_cache,1,1,0,linear,[0.0192],[0.022328],0
+BENIGN_007,benign,benign_bounded_cache,2,2,0,linear;linear,"[37.7697, 0.008]","[37.769982, 0.006077]",0
+BENIGN_008,benign,benign_bounded_cache,1,1,0,linear,[0.0185],[0.018346],0
+BENIGN_009,benign,benign_bounded_cache,1,1,0,linear,[0.0092],[0.017365],0
+BENIGN_010,benign,benign_bounded_cache,1,1,0,linear,[0.0029],[0.002325],0
+BENIGN_011,benign,benign_bounded_cache,2,1,-1,linear,[0.0162],"[1.036813, 0.010722]",1
+BENIGN_012,benign,benign_bounded_cache,2,3,1,linear;linear;linear,"[16.0144, 11.6917, 0.0201]","[13.640764, 0.019334]",0
+BENIGN_013,benign,benign_bounded_cache,2,2,0,linear;linear,"[20.423, 0.0187]","[20.423737, 0.018315]",0
+BENIGN_014,benign,benign_bounded_cache,2,2,0,linear;linear,"[10.4292, 0.0188]","[11.369864, 0.018315]",1
+BENIGN_015,benign,benign_load_change,1,1,0,linear,[0.0183],[0.018264],0
+BENIGN_016,benign,benign_load_change,1,1,0,linear,[0.016],[0.017571],0
+BENIGN_017,benign,benign_periodic,4,3,-1,linear;linear;linear,"[0.0182, 0.0184, -4.1803]","[-4.185166, 0.018017, 0.018364, -4.180306]",2
+BENIGN_018,benign,benign_periodic,2,2,0,linear;linear,"[0.0187, 0.019]","[0.018244, 0.018987]",0
+BENIGN_019,benign,benign_periodic,1,1,0,linear,[0.0188],[0.018684],0
+BENIGN_020,benign,benign_spike_release,6,1,-5,linear,[0.0188],"[-88.018053, 0.019009, 8.637523, 0.01948, -64.355406, 0.018248]",3
+BENIGN_021,benign,benign_spike_release,5,3,-2,linear;oscillation_plateau;linear,"[0.0202, 0.0, 0.0182]","[0.019968, -48.977226, -137.799256, 0.018329, 96.205347]",3
+BENIGN_022,benign,benign_spike_release,1,1,0,linear,[0.0183],[0.018269],0
+BENIGN_023,benign,benign_churn,1,1,0,linear,[0.0186],[0.018437],0
+BENIGN_024,benign,benign_churn,1,1,0,linear,[0.0184],[0.01831],0
+BENIGN_025,benign,benign_pool_normal,1,1,0,linear,[0.0184],[0.018281],0
+BENIGN_026,benign,benign_pool_normal,1,1,0,linear,[0.0183],[0.018252],0
+BENIGN_027,benign,benign_pool_normal,1,1,0,linear,[0.0183],[0.018277],0
+BENIGN_028,benign,benign_pool_normal,1,1,0,linear,[0.0185],[0.018256],0
+BENIGN_029,benign,benign_pool_normal,1,1,0,linear,[0.0186],[0.018625],0
+BENIGN_030,benign,benign_bounded_queue,1,1,0,linear,[0.0183],[0.018271],0
+BENIGN_031,benign,benign_bounded_queue,1,1,0,linear,[0.0183],[0.018253],0
+BENIGN_032,benign,benign_offheap_pool,1,1,0,linear,[0.0182],[0.018236],0
+BENIGN_033,benign,benign_offheap_pool,1,1,0,linear,[0.0183],[0.018242],0
+BENIGN_034,benign,benign_offheap_pool,1,1,0,linear,[0.0183],[0.018301],0
+BENIGN_035,benign,benign_offheap_pool,1,1,0,linear,[0.0173],[0.018082],0
+BENIGN_036,benign,benign_offheap_pool,1,1,0,linear,[0.0173],[0.018074],0
+BENIGN_037,benign,benign_reference,1,1,0,linear,[0.0188],[0.018457],0
+BENIGN_038,benign,benign_reference,1,1,0,linear,[0.0173],[0.014568],0
+BENIGN_039,benign,benign_reference,2,3,1,linear;linear;linear,"[53.0744, 24.1422, 0.0199]","[30.622811, 0.019223]",0
+BENIGN_040,benign,benign_reference,34,1,-33,oscillation_plateau,[0.0],"[424.995748, 433.198849, 434.788696, 0.019201, 415.685136, 204.284835, 449.080583, 429.842455, 93.369142, 408.672671, 172.238974, 373.012668, 216.929273, 380.042927, 435.306778, 422.274617, 432.740632, 422.818373, 417.55978, 0.009944, 431.16917, 160.139389, 417.969741, 436.946583, 433.525103, 410.790442, 432.12502, 432.990793, 428.86907, 436.055979, 198.082374, 428.388462, 325.040725, -63767.142892]",0
+BENIGN_041,benign,benign_bounded_cache,1,1,0,linear,[0.0183],[0.018292],0
+BENIGN_042,benign,benign_bounded_cache,1,1,0,linear,[0.0183],[0.018275],0
+BENIGN_043,benign,benign_bounded_cache,1,1,0,linear,[0.0195],[0.018319],0
+BENIGN_044,benign,benign_stable,1,1,0,linear,[0.0183],[0.018269],0
+BENIGN_045,benign,benign_timer,1,1,0,linear,[0.0183],[0.018216],0
+BENIGN_046,benign,benign_timer,1,1,0,linear,[0.015],[0.015449],2
+BENIGN_047,benign,benign_stable,1,1,0,linear,[0.0183],[0.018258],0
+BENIGN_048,benign,benign_stable,1,1,0,linear,[0.0189],[0.018283],0
+BENIGN_049,benign,benign_stable,1,1,0,linear,[0.0183],[0.018308],0
+BENIGN_050,benign,benign_stable,1,1,0,linear,[0.0183],[0.018275],0
+BENIGN_051,benign,benign_stable,34,1,-33,linear,[0.0183],"[0.026827, -8.779321, 0.020488, -8.645293, 0.018414, -18.244646, 0.002771, 0.017128, 9.468459, 3.203296, 0.018216, -9.541115, -6.984822, 0.018344, -0.137516, 0.018402, -9.542874, 0.018169, -9.512051, 0.077588, -12.179206, 0.018627, -9.583036, 0.018652, -8.235188, 0.01962, 0.015492, -9.961583, 0.01749, 0.018223, 0.018059, -9.364142, 0.017989, 0.019134]",25
+BENIGN_052,benign,benign_stable,1,1,0,linear,[0.0188],[0.019137],0
+BENIGN_053,benign,benign_stable,1,1,0,linear,[0.0186],[0.018126],0
+BENIGN_054,benign,benign_streaming,1,1,0,linear,[0.0183],[0.018266],0
+BENIGN_055,benign,benign_streaming,1,1,0,linear,[0.0182],[0.018247],0
+BENIGN_056,benign,benign_streaming,3,2,-1,linear;linear,"[4.8315, 4.8143]","[4.830239, 4.815824, -10.971244]",1
+BENIGN_057,benign,benign_streaming,4,2,-2,oscillation_trend;oscillation_trend,"[-1.413, 0.2727]","[1.206576, 1.212563, 14.29187, -1.363576]",0
+BENIGN_058,benign,benign_streaming,1,1,0,linear,[2.4347],[2.433866],0
+BENIGN_059,benign,benign_streaming,1,1,0,linear,[0.0183],[0.018316],0
+BENIGN_060,benign,benign_streaming,1,1,0,linear,[0.0183],[0.018253],0
+BENIGN_061,benign,benign_streaming,1,1,0,linear,[0.0183],[0.018273],0
+BENIGN_062,benign,benign_streaming,1,1,0,linear,[0.0186],[0.018401],0
+BENIGN_063,benign,benign_spike_release,1,1,0,linear,[0.0183],[0.018263],0
+BENIGN_064,benign,benign_spike_release,1,1,0,linear,[0.019],[0.018385],0
+BENIGN_065,benign,benign_pool_normal,1,1,0,linear,[0.0183],[0.018257],0
+BENIGN_066,benign,benign_pool_normal,1,1,0,linear,[0.0186],[0.018447],0
+BENIGN_067,benign,benign_streaming,1,1,0,linear,[0.0184],[0.018397],0
+BENIGN_068,benign,benign_streaming,1,1,0,linear,[0.0185],[0.018424],0
+BENIGN_069,benign,benign_stable,1,1,0,linear,[0.0184],[0.018378],0
+BENIGN_070,benign,benign_pool_normal,1,1,0,linear,[0.0184],[0.018373],0
+BENIGN_071,benign,benign_pool_normal,1,1,0,linear,[0.0184],[0.01838],0
+BENIGN_072,benign,benign_warmup,2,1,-1,linear,[0.0122],"[10.876061, 0.01322]",3
+BENIGN_073,benign,benign_bounded_cache,2,1,-1,linear,[0.0187],"[11.115713, 0.015393]",1
+BENIGN_074,benign,benign_bounded_cache,1,1,0,linear,[0.0141],[0.013357],0
+BENIGN_075,benign,benign_pool_normal,1,1,0,linear,[0.0184],[0.018427],0
+BENIGN_076,benign,benign_offheap_pool,1,1,0,linear,[0.0184],[0.018385],0
+BENIGN_077,benign,benign_periodic,1,1,0,linear,[0.0182],[0.018413],0
+BENIGN_078,benign,benign_spike_release,1,1,0,linear,[0.0185],[0.01845],0
+BENIGN_079,benign,benign_streaming,1,1,0,linear,[0.0197],[0.018411],0
+BENIGN_080,benign,benign_streaming,4,3,-1,linear;linear;linear,"[7.1476, 7.1279, 7.144]","[7.147568, 7.127999, 7.163357, -8.498284]",1
+BENIGN_081,benign,benign_stable,1,1,0,linear,[0.0152],[0.016789],0
+BENIGN_082,benign,benign_reference,12,1,-11,oscillation_plateau,[0.0],"[138.24648, 146.936773, 143.97446, 148.393015, 144.744064, 144.954885, 144.403151, 10.709373, 140.925984, 143.712261, 145.754073, -166562.358188]",0
+BENIGN_083,benign,benign_stable,1,1,0,linear,[0.0203],[0.024118],0
+BENIGN_084,benign,benign_bounded_cache,2,1,-1,plateau,[0.0044],"[0.090386, 0.00191]",0
+BENIGN_085,benign,benign_warmup,1,1,0,linear,[0.0183],[0.018283],0
+BENIGN_086,benign,benign_bounded_cache,1,1,0,linear,[0.0197],[0.020688],0
+BENIGN_087,benign,benign_pool_normal,1,1,0,linear,[0.0185],[0.01829],0
+BENIGN_088,benign,benign_streaming,1,1,0,linear,[0.0183],[0.018256],0
+BENIGN_089,benign,benign_bounded_cache,1,1,0,linear,[0.0181],[0.018301],0
+BENIGN_090,benign,benign_streaming,3,2,-1,linear;linear,"[3.6372, 3.6557]","[3.636878, 3.651373, -8.319573]",1
+BENIGN_091,benign,benign_stable,1,1,0,linear,[0.0187],[0.018131],0
+BENIGN_092,benign,benign_offheap_pool,1,1,0,linear,[0.0173],[0.018093],0
+BENIGN_093,benign,benign_stable,1,1,0,linear,[0.0138],[0.015108],0
+BENIGN_094,benign,benign_bounded_cache,1,1,0,linear,[0.0162],[0.016678],0
+BENIGN_095,benign,benign_pool_normal,1,1,0,linear,[0.0184],[0.018312],0
+BENIGN_096,benign,benign_warmup,2,1,-1,linear,[0.0148],"[9.755799, 0.016395]",1
+BENIGN_097,benign,benign_periodic,5,5,0,linear;linear;linear;linear;linear,"[-1.7413, 0.0395, 0.035, -0.0101, 4.2367]","[-1.741275, 0.039495, 0.034968, -0.010119, 4.236692]",2
+BENIGN_098,benign,benign_spike_release,18,1,-17,oscillation_plateau,[0.0],"[153.80804, 148.99837, 4036.64291, 141.632147, 98393.566637, -49.380198, 161.1182, 145.325034, 146.35978, 65628.847725, 121.295144, 3560.622031, 163.532049, 133.1295, 6198.877092, -10.930304, 183.501144, -677933.691361]",0
+BENIGN_099,benign,benign_load_change,1,1,0,linear,[0.0183],[0.018294],0
+BENIGN_100,benign,benign_streaming,3,3,0,linear;linear;linear,"[8.3344, 8.3293, 8.3175]","[8.335416, 8.331862, 8.3175]",0
+CS_BENIGN_01,benign,cs_benign,2,2,0,linear;linear,"[1.9022, 0.0389]","[1.901574, 0.039611]",0
+CS_BENIGN_02,benign,cs_benign,2,2,0,linear;linear,"[1.8364, 0.4154]","[1.833571, 0.41544]",0
+CS_BENIGN_03,benign,cs_benign,1,1,0,linear,[1.7794],[1.779283],0
+CS_BENIGN_04,benign,cs_benign,1,2,1,linear;linear,"[1.7309, 2.0535]",[1.876075],0
+CS_BENIGN_05,benign,cs_benign,1,1,0,linear,[1.1456],[1.14233],0
+CS_BENIGN_06,benign,cs_benign,2,2,0,linear;linear,"[1.8665, 0.0251]","[1.866478, 0.024957]",0
+CS_BENIGN_07,benign,cs_benign,1,1,0,linear,[1.6721],[1.672079],0
+CS_BENIGN_08,benign,cs_benign,1,1,0,linear,[1.7141],[1.713589],0
+CS_BENIGN_09,benign,cs_benign,1,1,0,linear,[1.9091],[1.910368],0
+CS_BENIGN_10,benign,cs_benign,1,2,1,linear;linear,"[1.5709, 1.8855]",[1.743193],0
+CS_BENIGN_11,benign,cs_benign,1,1,0,linear,[0.0186],[0.018466],0
+CS_BENIGN_12,benign,cs_benign,2,2,0,linear;linear,"[1.8422, 0.3698]","[1.842003, 0.368277]",0
+CS_BENIGN_13,benign,cs_benign,1,1,0,linear,[2.3554],[2.355734],0
+CS_BENIGN_14,benign,cs_benign,1,1,0,linear,[0.0185],[0.01844],0
+CS_BENIGN_15,benign,cs_benign,1,1,0,linear,[0.0185],[0.01847],0
+CS_BENIGN_16,benign,cs_benign,1,1,0,linear,[0.0185],[0.018441],0
+CS_BENIGN_17,benign,cs_benign,1,2,1,linear;linear,"[2.4374, 0.7521]",[2.416967],0
+CS_BENIGN_18,benign,cs_benign,1,1,0,linear,[1.7695],[1.767519],0
+CS_BENIGN_19,benign,cs_benign,2,2,0,linear;linear,"[2.7181, -0.005]","[2.7182, -0.002732]",0
+CS_BENIGN_20,benign,cs_benign,1,1,0,linear,[1.7382],[1.736996],0
+CS_BENIGN_21,benign,cs_benign,2,2,0,linear;linear,"[1.8625, 0.0385]","[1.863439, 0.039748]",0
+CS_BENIGN_22,benign,cs_benign,1,1,0,linear,[0.0186],[0.018559],0
+CS_BENIGN_23,benign,cs_benign,1,1,0,linear,[1.7006],[1.698798],0
+CS_BENIGN_24,benign,cs_benign,1,1,0,linear,[1.9024],[1.900347],0
+CS_BENIGN_25,benign,cs_benign,1,1,0,linear,[1.719],[1.718388],0
+CS_LEAK_01,leak,cs_leak,1,1,0,linear,[1.7663],[1.766257],0
+CS_LEAK_02,leak,cs_leak,1,1,0,linear,[2.6226],[2.621877],0
+CS_LEAK_03,leak,cs_leak,1,1,0,linear,[1.8385],[1.836588],0
+CS_LEAK_04,leak,cs_leak,1,2,1,linear;linear,"[1.7313, 2.0577]",[1.895564],0
+CS_LEAK_05,leak,cs_leak,1,1,0,linear,[1.7424],[1.743716],0
+CS_LEAK_06,leak,cs_leak,1,1,0,linear,[1.8413],[1.845325],0
+CS_LEAK_07,leak,cs_leak,1,1,0,linear,[1.9001],[1.900094],0
+CS_LEAK_08,leak,cs_leak,1,1,0,linear,[1.8554],[1.852677],0
+CS_LEAK_09,leak,cs_leak,1,1,0,linear,[1.8455],[1.843495],0
+CS_LEAK_10,leak,cs_leak,1,1,0,linear,[1.7354],[1.735601],0
+CS_LEAK_11,leak,cs_leak,1,1,0,linear,[1.8984],[1.89884],0
+CS_LEAK_12,leak,cs_leak,1,1,0,linear,[1.9135],[1.914184],0
+CS_LEAK_13,leak,cs_leak,1,1,0,linear,[2.5092],[2.506272],0
+CS_LEAK_14,leak,cs_leak,1,1,0,linear,[1.8812],[1.882107],0
+CS_LEAK_15,leak,cs_leak,1,1,0,linear,[1.7011],[1.700638],0
+CS_LEAK_16,leak,cs_leak,1,2,1,linear;linear,"[1.6505, 1.9709]",[1.822918],0
+CS_LEAK_17,leak,cs_leak,1,1,0,linear,[3.5432],[3.540714],0
+CS_LEAK_18,leak,cs_leak,1,1,0,linear,[1.9435],[1.943339],0
+CS_LEAK_19,leak,cs_leak,1,1,0,linear,[1.9332],[1.933086],0
+CS_LEAK_20,leak,cs_leak,1,1,0,linear,[2.0209],[2.020768],0
+CS_LEAK_21,leak,cs_leak,1,1,0,linear,[0.3707],[0.370696],0
+CS_LEAK_22,leak,cs_leak,1,2,1,linear;linear,"[0.6933, 0.8211]",[0.763266],0
+CS_LEAK_23,leak,cs_leak,1,1,0,linear,[0.5759],[0.57608],0
+CS_LEAK_24,leak,cs_leak,1,1,0,linear,[2.5895],[2.589227],0
+CS_LEAK_25,leak,cs_leak,1,1,0,linear,[0.8353],[0.834989],0
+NT_BENIGN_CHURN,benign,benign_churn,1,1,0,linear,[0.0183],[0.01829],0
+NT_BENIGN_FILL,benign,benign_bounded_cache,2,2,0,linear;linear,"[14.2368, 0.0191]","[14.235179, 0.018325]",0
+NT_BENIGN_LOAD,benign,benign_load_change,1,1,0,linear,[0.0183],[0.018254],0
+NT_BENIGN_RING,benign,benign_bounded_queue,2,2,0,linear;linear,"[26.4463, 0.0113]","[26.446286, 0.011602]",1
+NT_BENIGN_SOFT,benign,benign_reference,2,2,0,linear;linear,"[79.6555, 0.0164]","[79.655523, 0.018068]",1
+NT_LEAK_ACCEL,leak,unbounded_growth,2,2,0,linear;linear,"[5.6073, 8.4961]","[5.607123, 8.485605]",0
+NT_LEAK_BURSTY,leak,heap_retention,1,1,0,linear,[3.3196],[3.323302],0
+NT_LEAK_DELAYED,leak,heap_retention,1,1,0,linear,[7.1347],[7.136382],0
+NT_LEAK_SAWTOOTH,leak,heap_retention,2,2,0,linear;linear,"[5.7239, 3.9312]","[5.721645, 3.89453]",0
+NT_LEAK_SLOW,leak,heap_retention,1,1,0,linear,[1.229],[1.228144],0

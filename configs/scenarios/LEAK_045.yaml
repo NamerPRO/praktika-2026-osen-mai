@@ -1,0 +1,27 @@
+scenario_id: LEAK_045
+scenario_type: leak
+scenario_class: resource_leak
+entrypoint: apps.leak.Leak045
+leak_types:
+  - Connection Leak
+description: "Connection Leak с высокой долей отказов"
+expected_behavior: "быстрое исчерпание пула"
+expected_memory_domain:
+  - native
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G1: крутой рост; G2: кандидат — Connection"
+retention_mechanism: "соединение не возвращается в пул при исключении"
+classification_rationale: "пул исчерпывается, удержанные соединения держат сокеты и буферы"
+combination: "single:ConnectionLeak"
+parameters:
+  connBufferKiB: 256
+  failureRate: 0.9
+  poolSize: 512
+load:
+  base_rps: 40.0
+  base_concurrency: 8.0
+profile: constant
+mechanisms:
+  - ConnectionLeak
+seed: 765

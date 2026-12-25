@@ -1,0 +1,1402 @@
+[
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_BENIGN_01",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.27573307796558416,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_BENIGN_02",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.2916109104953832,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_BENIGN_03",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.2527512749174803,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_BENIGN_04",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.25499861476967284,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_BENIGN_05",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.25379479173099423,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_BENIGN_06",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.2894635443923642,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_BENIGN_07",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.2908723678973781,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_BENIGN_08",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.2729084526807342,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_BENIGN_09",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.25271463383693066,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_BENIGN_10",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.2522185751489059,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_BENIGN_11",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.28418697021601125,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_BENIGN_12",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.28221991386644096,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_BENIGN_13",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.2905917123827823,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_BENIGN_14",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.2898855369400759,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_BENIGN_15",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.28097335856520683,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_BENIGN_16",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.2846514546050714,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_BENIGN_17",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.315241104298998,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_BENIGN_18",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.27398820496994075,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_BENIGN_19",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.30615693719824594,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_BENIGN_20",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.2706768551118389,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_BENIGN_21",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.27106703576821656,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_BENIGN_22",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.2875130019681491,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_BENIGN_23",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.27054917142495477,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_BENIGN_24",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.34141156468424905,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_BENIGN_25",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.2853243990441841,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_LEAK_01",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.28605486124629476,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_LEAK_02",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.29934514447833027,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_LEAK_03",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.2552127472466854,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_LEAK_04",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.26783237127907117,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_LEAK_05",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.25567018963553856,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_LEAK_06",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.29480332341859933,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_LEAK_07",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.290994101484378,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_LEAK_08",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.25124100274033123,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_LEAK_09",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.2709384570305687,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_LEAK_10",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.2710101994031473,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_LEAK_11",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.24969249552471603,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_LEAK_12",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.26736692074829327,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_LEAK_13",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.2601786820680249,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_LEAK_14",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.2891027198985164,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_LEAK_15",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.25583130446747443,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_LEAK_16",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.25434510359701545,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_LEAK_17",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.3364073827207795,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_LEAK_18",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.28881208403470066,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_LEAK_19",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.28819504935170603,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_LEAK_20",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.2821921559338235,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_LEAK_21",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.2914073181274309,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_LEAK_22",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.2935339176646669,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_LEAK_23",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.28596824228635753,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_LEAK_24",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.2925523512126852,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "status": "abstain",
+    "sample_id": "CS_LEAK_25",
+    "content": {
+      "code": "DEGENERATE_FEATURES",
+      "reason": "Вырожденный вход: 147 из 336 признаков константны или полностью NaN на батче (0.4375 при пороге 0.20); недостаточно информации для решения."
+    },
+    "diagnostics": {
+      "model": "LOADPROOF_V4__random_forest",
+      "model_probability": 0.28476488663693283,
+      "input_health": {
+        "finite_features": 330,
+        "nan_fraction": 0.017857,
+        "batch_size": 50,
+        "constant_feature_count": 147,
+        "batch_constant_feature_fraction": 0.4375,
+        "missing_feature_blocks": [
+          "native_b_heap",
+          "lif_live_yield_late_per_alloc",
+          "lif_live_yield_persistence",
+          "lif_late_slope",
+          "lif_late_live_start_mib",
+          "lif_late_live_end_mib"
+        ]
+      }
+    }
+  }
+]

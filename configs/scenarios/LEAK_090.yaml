@@ -1,0 +1,25 @@
+scenario_id: LEAK_090
+scenario_type: leak
+scenario_class: resource_leak
+entrypoint: apps.leak.Leak090
+leak_types:
+  - ResultSet Leak
+description: "Result Set Leak с большим числом строк"
+expected_behavior: "быстрое накопление строк"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G1: крутой рост"
+retention_mechanism: "ResultSet-подобные наборы не закрываются"
+classification_rationale: "крупные наборы строк удерживаются в статическом списке"
+combination: "single:ResultSetLeak"
+parameters:
+  rowBytes: 128
+  rows: 50000
+load:
+  base_rps: 20.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - ResultSetLeak
+seed: 1530

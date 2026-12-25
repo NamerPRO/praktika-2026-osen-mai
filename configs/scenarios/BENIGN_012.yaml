@@ -1,0 +1,25 @@
+scenario_id: BENIGN_012
+scenario_type: benign
+scenario_class: benign_bounded_cache
+entrypoint: apps.benign.Benign012
+leak_types:
+  []
+description: "Легитимный рост кэша до проектного размера"
+expected_behavior: "рост до проектной ёмкости, затем остановка"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: fill_then_flat
+expected_detection_characteristics: "проверка FPR: рост кэша не должен считаться утечкой"
+retention_mechanism: "кэш заполняется до проектной ёмкости и стабилизируется"
+classification_rationale: "легитимный рост до плато, затем без роста"
+combination: "single:LegitCacheGrowthPlateau"
+parameters:
+  plateauEntries: 60000
+  valueKiB: 4
+load:
+  base_rps: 80.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - LegitCacheGrowthPlateau
+seed: 1204

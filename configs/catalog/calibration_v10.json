@@ -1,0 +1,292 @@
+{
+  "LEAK_007": {
+    "cacheKiB": 5
+  },
+  "LEAK_008": {
+    "cacheKiB": 2
+  },
+  "LEAK_009": {
+    "eventsPerRequest": 1,
+    "eventKiB": 1
+  },
+  "LEAK_010": {
+    "eventKiB": 1,
+    "eventsPerRequest": 1
+  },
+  "LEAK_011": {
+    "documentKiB": 2
+  },
+  "LEAK_012": {
+    "documentKiB": 2
+  },
+  "LEAK_013": {
+    "documentKiB": 2
+  },
+  "LEAK_014": {
+    "keysPerRequest": 5,
+    "keyChars": 64
+  },
+  "LEAK_015": {
+    "keysPerRequest": 5,
+    "keyChars": 64
+  },
+  "LEAK_021": {
+    "threadsPerRequest": 1,
+    "everyNRequests": 1200,
+    "maxThreads": 60
+  },
+  "LEAK_022": {
+    "threadsPerRequest": 1,
+    "everyNRequests": 600,
+    "maxThreads": 60
+  },
+  "LEAK_029": {
+    "valueKiB": 1
+  },
+  "LEAK_030": {
+    "valueKiB": 1
+  },
+  "LEAK_031": {
+    "valueKiB": 6
+  },
+  "LEAK_032": {
+    "valueKiB": 2
+  },
+  "LEAK_033": {
+    "valueKiB": 1
+  },
+  "LEAK_034": {
+    "seriesPerRequest": 11
+  },
+  "LEAK_035": {
+    "seriesPerRequest": 10
+  },
+  "LEAK_036": {
+    "payloadKiB": 1
+  },
+  "LEAK_037": {
+    "payloadKiB": 2
+  },
+  "LEAK_038": {
+    "entityKiB": 1,
+    "entitiesPerTransaction": 3
+  },
+  "LEAK_039": {
+    "entityKiB": 1,
+    "entitiesPerTransaction": 1
+  },
+  "LEAK_040": {
+    "classesPerStep": 2,
+    "classPayloadKiB": 4
+  },
+  "LEAK_041": {
+    "classesPerStep": 2,
+    "classPayloadKiB": 4
+  },
+  "LEAK_042": {
+    "classesPerStep": 2
+  },
+  "LEAK_043": {
+    "classesPerStep": 2
+  },
+  "LEAK_044": {
+    "connBufferKiB": 1,
+    "poolSize": 256
+  },
+  "LEAK_045": {
+    "connBufferKiB": 1,
+    "poolSize": 512
+  },
+  "LEAK_046": {
+    "everyNRequests": 130
+  },
+  "LEAK_047": {
+    "everyNRequests": 293
+  },
+  "LEAK_048": {
+    "payloadKiB": 1
+  },
+  "LEAK_049": {
+    "payloadKiB": 4
+  },
+  "LEAK_050": {
+    "bufferKiB": 3
+  },
+  "LEAK_051": {
+    "bufferKiB": 4
+  },
+  "LEAK_052": {
+    "bufferKiB": 1
+  },
+  "LEAK_053": {
+    "liveLimit": 100,
+    "maxKiB": 1024,
+    "minKiB": 16,
+    "opsPerStep": 10
+  },
+  "LEAK_054": {
+    "liveLimit": 100,
+    "maxKiB": 1024,
+    "minKiB": 8,
+    "opsPerStep": 20
+  },
+  "LEAK_055": {
+    "mapKiB": 4
+  },
+  "LEAK_056": {
+    "mapKiB": 6
+  },
+  "LEAK_061": {
+    "inputKiB": 2
+  },
+  "LEAK_062": {
+    "inputKiB": 3
+  },
+  "LEAK_063": {
+    "stateKiB": 1
+  },
+  "LEAK_064": {
+    "stateKiB": 4
+  },
+  "LEAK_065": {
+    "payloadKiB": 2
+  },
+  "LEAK_066": {
+    "payloadKiB": 1
+  },
+  "LEAK_067": {
+    "attrKiB": 1,
+    "attrs": 2
+  },
+  "LEAK_068": {
+    "attrKiB": 1,
+    "attrs": 3
+  },
+  "LEAK_069": {
+    "refsPerRequest": 20,
+    "referentBytes": 64
+  },
+  "LEAK_070": {
+    "refsPerRequest": 10,
+    "referentBytes": 64
+  },
+  "LEAK_071": {
+    "valueKiB": 2
+  },
+  "LEAK_072": {
+    "valueKiB": 1
+  },
+  "LEAK_073": {
+    "perRequest": 1,
+    "bytes": 2097
+  },
+  "LEAK_074": {
+    "perRequest": 1,
+    "bytes": 2097
+  },
+  "LEAK_075": {
+    "valueKiB": 1
+  },
+  "LEAK_076": {
+    "valueKiB": 3
+  },
+  "LEAK_077": {
+    "chunkKiB": 1
+  },
+  "LEAK_078": {
+    "chunkKiB": 1
+  },
+  "LEAK_079": {
+    "executorEveryN": 500,
+    "tasksPerRequest": 2,
+    "payloadKiB": 4
+  },
+  "LEAK_080": {
+    "executorEveryN": 500,
+    "tasksPerRequest": 2,
+    "payloadKiB": 4
+  },
+  "LEAK_081": {
+    "growBytes": 128,
+    "oldLimit": 10
+  },
+  "LEAK_082": {
+    "growBytes": 64,
+    "oldLimit": 5
+  },
+  "LEAK_083": {
+    "bufferKiB": 2
+  },
+  "LEAK_084": {
+    "bufferKiB": 1
+  },
+  "LEAK_085": {
+    "perRequest": 1,
+    "valueChars": 512
+  },
+  "LEAK_086": {
+    "perRequest": 10,
+    "valueChars": 64
+  },
+  "LEAK_087": {
+    "perRequest": 1,
+    "len": 256
+  },
+  "LEAK_088": {
+    "len": 64,
+    "perRequest": 10
+  },
+  "LEAK_089": {
+    "rows": 5,
+    "rowBytes": 512
+  },
+  "LEAK_090": {
+    "rows": 25,
+    "rowBytes": 128
+  },
+  "LEAK_091": {
+    "valueKiB": 2
+  },
+  "LEAK_092": {
+    "seriesPerRequest": 1
+  },
+  "LEAK_093": {
+    "valueKiB": 2
+  },
+  "LEAK_094": {
+    "threadsPerRequest": 1,
+    "everyNRequests": 600,
+    "maxThreads": 60,
+    "executorEveryN": 300,
+    "tasksPerRequest": 1,
+    "payloadKiB": 4
+  },
+  "LEAK_095": {
+    "seriesPerRequest": 1,
+    "valueKiB": 2
+  },
+  "LEAK_096": {
+    "classesPerStep": 2,
+    "threadsPerRequest": 1,
+    "everyNRequests": 300,
+    "maxThreads": 50
+  },
+  "LEAK_097": {
+    "bufferKiB": 3,
+    "bytes": 64,
+    "perRequest": 1
+  },
+  "LEAK_099": {
+    "bytes": 256,
+    "perRequest": 4,
+    "chunkKiB": 1,
+    "valueChars": 64
+  },
+  "LEAK_100": {
+    "bufferKiB": 2,
+    "liveLimit": 100,
+    "maxKiB": 1024,
+    "minKiB": 16,
+    "opsPerStep": 10
+  }
+}

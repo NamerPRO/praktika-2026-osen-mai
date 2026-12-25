@@ -1,0 +1,103 @@
+{
+  "experiment": "retrain_old153_absth30_20261222",
+  "n_models": 26,
+  "n_metric_rows": 78,
+  "split_summary_path": "data/retrain_old153_absth30_20261222/split_summary.json",
+  "test_sets": {
+    "old75": 75,
+    "absth30": 30,
+    "combined105": 105
+  },
+  "class_balance": {
+    "old75": {
+      "leak": 33,
+      "benign": 42
+    },
+    "absth30": {
+      "leak": 15,
+      "benign": 15
+    }
+  },
+  "bootstrap": {
+    "n_boot": 2000,
+    "seed": 2026,
+    "method": "stratified sample-level bootstrap"
+  },
+  "univariate_diagnostics": {
+    "old75_F6": {
+      "benign_median": 0.005240603535580221,
+      "leak_median": 0.0005455896873394614,
+      "auc": 0.25036075036075034
+    },
+    "absth30_F6": {
+      "benign_median": 0.009788719341360495,
+      "leak_median": 0.0014061795460972614,
+      "auc": 0.0
+    },
+    "old75_ygc_d_1_auc": 0.823953823953824,
+    "absth30_ygc_d_1_auc": 1.0
+  },
+  "best_by_test_set": {
+    "old75": {
+      "best_F1": {
+        "model_id": "BASE_ALL853_random_forest",
+        "F1": 0.9206349206349207,
+        "TPR": 0.8787878787878788,
+        "FPR": 0.023809523809523808
+      },
+      "best_PR_AUC": {
+        "model_id": "BASE_ALL845_random_forest",
+        "PR_AUC": 0.9628113402503873
+      },
+      "best_ROC_AUC": {
+        "model_id": "BASE_ALL845_random_forest",
+        "ROC_AUC": 0.9531024531024532
+      },
+      "best_Brier": {
+        "model_id": "BASE_ALL845_random_forest",
+        "Brier": 0.08020713120560195
+      }
+    },
+    "absth30": {
+      "best_F1": {
+        "model_id": "BASE_ALL853_catboost",
+        "F1": 0.8571428571428571,
+        "TPR": 0.8,
+        "FPR": 0.06666666666666667
+      },
+      "best_PR_AUC": {
+        "model_id": "ABC_A3_random_forest",
+        "PR_AUC": 1.0
+      },
+      "best_ROC_AUC": {
+        "model_id": "ABC_A3_catboost",
+        "ROC_AUC": 1.0
+      },
+      "best_Brier": {
+        "model_id": "BASE_ALL853_catboost",
+        "Brier": 0.12790588906288405
+      }
+    },
+    "combined105": {
+      "best_F1": {
+        "model_id": "BASE_ALL853_random_forest",
+        "F1": 0.888888888888889,
+        "TPR": 0.8333333333333334,
+        "FPR": 0.03508771929824561
+      },
+      "best_PR_AUC": {
+        "model_id": "BASE_ALL845_catboost",
+        "PR_AUC": 0.9569950358423079
+      },
+      "best_ROC_AUC": {
+        "model_id": "BASE_ALL845_catboost",
+        "ROC_AUC": 0.9532163742690059
+      },
+      "best_Brier": {
+        "model_id": "BASE_ALL845_random_forest",
+        "Brier": 0.09694464264568324
+      }
+    }
+  },
+  "elapsed_sec": 49.7
+}

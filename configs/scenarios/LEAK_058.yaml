@@ -1,0 +1,27 @@
+scenario_id: LEAK_058
+scenario_type: non_leak_transient
+scenario_class: input_burst_transient
+entrypoint: apps.leak.Leak058
+leak_types:
+  - XML Billion Laughs
+description: "XML Billion Laughs с глубокой вложенностью"
+expected_behavior: "пик памяти при разборе входа, затем освобождение; удерживается только счётчик — не утечка"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: bursty
+expected_detection_characteristics: "G1: пик и возврат, без устойчивого роста"
+retention_mechanism: "рекурсивное разворачивание сущностей при разборе XML"
+classification_rationale: "крошечный вход экспоненциально разворачивается в память"
+combination: "single:XmlBillionLaughs"
+parameters:
+  depth: 10
+  expansionCap: 30000
+  leafKiB: 16
+  perLevel: 12
+load:
+  base_rps: 8.0
+  base_concurrency: 2.0
+profile: bursty
+mechanisms:
+  - XmlBillionLaughs
+seed: 986

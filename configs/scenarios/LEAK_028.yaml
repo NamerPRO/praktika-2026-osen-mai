@@ -1,0 +1,25 @@
+scenario_id: LEAK_028
+scenario_type: resource_exhaustion
+scenario_class: resource_exhaustion
+entrypoint: apps.leak.Leak028
+leak_types:
+  - Thread Pool Self-Submit
+description: "Thread Pool Self-Submit: подзадачи в тот же пул"
+expected_behavior: "задачи зависают в очереди, объекты удерживаются"
+expected_memory_domain:
+  - threads
+expected_growth_pattern: constant
+expected_detection_characteristics: "resource_exhaustion с удержанием задач"
+retention_mechanism: "подзадачи отправляются в тот же пул"
+classification_rationale: "свободных потоков нет — очередь не обрабатывается"
+combination: "single:ThreadPoolSelfSubmit"
+parameters:
+  poolSize: 3
+  subtasks: 2
+load:
+  base_rps: 30.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - ThreadPoolSelfSubmit
+seed: 476

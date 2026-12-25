@@ -1,0 +1,86 @@
+{
+  "old228": {
+    "name": "old228",
+    "n_scenarios": 228,
+    "n_rows": 408849,
+    "columns": {
+      "heap_pct": {
+        "non_nan_frac": 1.0,
+        "min": 0.8901864290237427,
+        "median": 27.36605405807495,
+        "max": 99.53139871358871
+      },
+      "container_pct": {
+        "non_nan_frac": 1.0,
+        "min": 3.9967209100723267,
+        "median": 19.02007982134819,
+        "max": 7075.963059812784
+      },
+      "oldgen_pct": {
+        "non_nan_frac": 1.0,
+        "min": 0.21761655807495117,
+        "median": 0.8127808570861816,
+        "max": 99.06138777732849
+      }
+    },
+    "t_min": 0.0,
+    "t_max": 1800.8499999046326,
+    "rows_per_scenario_median": 1798.0
+  },
+  "absth90": {
+    "name": "absth90",
+    "n_scenarios": 90,
+    "n_rows": 161412,
+    "columns": {
+      "heap_pct": {
+        "non_nan_frac": 1.0,
+        "min": 0.9421765804290771,
+        "median": 24.955637753009796,
+        "max": 73.96225035190582
+      },
+      "container_pct": {
+        "non_nan_frac": 1.0,
+        "min": 4.523570090532303,
+        "median": 18.265093863010406,
+        "max": 46.97231724858284
+      },
+      "oldgen_pct": {
+        "non_nan_frac": 1.0,
+        "min": 0.21761655807495117,
+        "median": 0.21761655807495117,
+        "max": 14.503557980060577
+      }
+    },
+    "t_min": 0.0,
+    "t_max": 1800.5329999923706,
+    "rows_per_scenario_median": 1799.0
+  },
+  "reverse90": {
+    "name": "reverse90",
+    "n_scenarios": 90,
+    "n_rows": 161803,
+    "columns": {
+      "heap_pct": {
+        "non_nan_frac": 1.0,
+        "min": 0.9758412837982178,
+        "median": 27.84479856491089,
+        "max": 66.67270958423615
+      },
+      "container_pct": {
+        "non_nan_frac": 1.0,
+        "min": 4.2621903121471405,
+        "median": 18.46955567598343,
+        "max": 41.933828592300415
+      },
+      "oldgen_pct": {
+        "non_nan_frac": 1.0,
+        "min": 0.21761655807495117,
+        "median": 0.21761655807495117,
+        "max": 7.932466268539429
+      }
+    },
+    "t_min": 0.0,
+    "t_max": 1800.5739998817444,
+    "rows_per_scenario_median": 1798.0
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "experiment": "lm66_on_old228",
+  "test_corpus": "col_20261220_full (old228)",
+  "n": 228,
+  "folder_counts": {
+    "benign": 100,
+    "leak": 100,
+    "newtests": 10,
+    "metaspace": 9,
+    "nativemem": 9
+  },
+  "label_counts": {
+    "0": 127,
+    "1": 101
+  },
+  "models": 8,
+  "threshold": 0.5,
+  "elapsed_sec": 9.2,
+  "best_F1": {
+    "model_id": "LM66__NO_LOAD_GC__random_forest",
+    "F1": 0.5675675675675675,
+    "ROC_AUC": 0.8822016059873703,
+    "PR_AUC": 0.8521487451039667
+  }
+}

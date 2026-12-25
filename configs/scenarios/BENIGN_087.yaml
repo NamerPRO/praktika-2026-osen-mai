@@ -1,0 +1,28 @@
+scenario_id: BENIGN_087
+scenario_type: benign
+scenario_class: benign_pool_normal
+entrypoint: apps.benign.Benign087
+leak_types:
+  []
+description: "Комбинация: пул соединений + ограниченная очередь"
+expected_behavior: "ресурсы ограничены"
+expected_memory_domain:
+  - native
+  - heap
+expected_growth_pattern: constant
+expected_detection_characteristics: "стабильно"
+retention_mechanism: "соединения берутся и возвращаются в пул + ограниченная очередь с back-pressure"
+classification_rationale: "размер пула фиксирован | глубина очереди не превышает ёмкость"
+combination: "ConnectionPoolNormal, BoundedQueue"
+parameters:
+  connBufferKiB: 64
+  poolSize: 128
+  payloadKiB: 32
+load:
+  base_rps: 70.0
+  base_concurrency: 8.0
+profile: constant
+mechanisms:
+  - ConnectionPoolNormal
+  - BoundedQueue
+seed: 2479

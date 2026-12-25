@@ -1,0 +1,25 @@
+scenario_id: BENIGN_024
+scenario_type: benign
+scenario_class: benign_churn
+entrypoint: apps.benign.Benign024
+leak_types:
+  []
+description: "Интенсивный churn мелкими объектами"
+expected_behavior: "очень высокий темп аллокаций"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: constant
+expected_detection_characteristics: "GC_FREES_LITTLE не должен ложно срабатывать устойчиво"
+retention_mechanism: "циклы интенсивных аллокаций с молодыми объектами"
+classification_rationale: "высокий темп аллокаций, но не рост live set"
+combination: "single:AllocationChurn"
+parameters:
+  objectBytes: 256
+  objects: 2000
+load:
+  base_rps: 60.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - AllocationChurn
+seed: 1408

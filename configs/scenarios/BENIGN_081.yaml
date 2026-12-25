@@ -1,0 +1,26 @@
+scenario_id: BENIGN_081
+scenario_type: benign
+scenario_class: benign_stable
+entrypoint: apps.benign.Benign081
+leak_types:
+  []
+description: "Комбинация: ограниченные метрики + отменяемые задачи"
+expected_behavior: "кардинальность и число задач ограничены"
+expected_memory_domain:
+  - heap
+  - threads
+expected_growth_pattern: constant
+expected_detection_characteristics: "стабильно"
+retention_mechanism: "метрики с ограниченным набором значений тегов + периодические задачи корректно отменяются"
+classification_rationale: "кардинальность ограничена | число активных задач ограничено"
+combination: "MetricsBoundedTags, TimerTaskCancelled"
+parameters:
+  payloadKiB: 32
+load:
+  base_rps: 70.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - MetricsBoundedTags
+  - TimerTaskCancelled
+seed: 2377

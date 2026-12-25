@@ -1,0 +1,24 @@
+scenario_id: LEAK_021
+scenario_type: leak
+scenario_class: thread_leak
+entrypoint: apps.leak.Leak021
+leak_types:
+  - Thread Leak
+description: "Thread Leak: пул потоков на запрос без shutdown()"
+expected_behavior: "число потоков растёт неограниченно, потоковые стеки вне кучи"
+expected_memory_domain:
+  - threads
+expected_growth_pattern: linear
+expected_detection_characteristics: "G1: рост кучи; container telemetry: рост RSS/threads"
+retention_mechanism: "пул потоков создаётся на запрос и не закрывается"
+classification_rationale: "рабочие потоки — GC roots, накапливаются без shutdown()"
+combination: "single:ThreadLeak"
+parameters:
+  threadsPerRequest: 4
+load:
+  base_rps: 20.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - ThreadLeak
+seed: 357

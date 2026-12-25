@@ -1,0 +1,59 @@
+{
+  "meta_prob": {
+    "features": [
+      "p_logreg_oof",
+      "p_xgboost_oof"
+    ],
+    "coef_logreg": 1.6042129987011828,
+    "coef_xgboost": 4.069728037049165,
+    "intercept": -2.7301756632680436,
+    "threshold": 0.5
+  },
+  "meta_logit": {
+    "features": [
+      "logit(p_logreg_oof)",
+      "logit(p_xgboost_oof)"
+    ],
+    "coef_logreg": 0.5281798602726825,
+    "coef_xgboost": 2.5518190522077253,
+    "intercept": 0.13387296639198576,
+    "threshold": 0.5
+  },
+  "nested_fold_coefficients": [
+    {
+      "fold": 1,
+      "meta": "prob",
+      "coef_logreg": 1.49608267312619,
+      "coef_xgboost": 3.8607714709365286,
+      "intercept": -2.6353846824940788
+    },
+    {
+      "fold": 2,
+      "meta": "prob",
+      "coef_logreg": 1.2561754424323819,
+      "coef_xgboost": 4.323031794309645,
+      "intercept": -2.815256961439063
+    },
+    {
+      "fold": 3,
+      "meta": "prob",
+      "coef_logreg": 1.46707841614861,
+      "coef_xgboost": 4.2484537323134,
+      "intercept": -2.8658146346748836
+    },
+    {
+      "fold": 4,
+      "meta": "prob",
+      "coef_logreg": 1.682487430283934,
+      "coef_xgboost": 3.3754617750329916,
+      "intercept": -2.4559121926682774
+    },
+    {
+      "fold": 5,
+      "meta": "prob",
+      "coef_logreg": 1.1968230446809363,
+      "coef_xgboost": 4.393454884983578,
+      "intercept": -2.85089957423682
+    }
+  ]
+}

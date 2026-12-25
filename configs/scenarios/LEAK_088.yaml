@@ -1,0 +1,25 @@
+scenario_id: LEAK_088
+scenario_type: leak
+scenario_class: unbounded_growth
+entrypoint: apps.leak.Leak088
+leak_types:
+  - String Interner
+description: "String Interner Growth с короткими строками"
+expected_behavior: "много мелких строк"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G2: String как кандидат"
+retention_mechanism: "ручной interner строк с сильными ссылками"
+classification_rationale: "пул интернированных строк растёт неограниченно"
+combination: "single:InternerGrowth"
+parameters:
+  len: 64
+  perRequest: 500
+load:
+  base_rps: 40.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - InternerGrowth
+seed: 1496

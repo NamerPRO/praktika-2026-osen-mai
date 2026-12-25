@@ -1,0 +1,25 @@
+scenario_id: LEAK_070
+scenario_type: leak
+scenario_class: heap_retention
+entrypoint: apps.leak.Leak070
+leak_types:
+  - Reference Queue Backlog
+description: "Reference Queue Backlog с большим числом референсов"
+expected_behavior: "быстрый рост очереди"
+expected_memory_domain:
+  - heap
+expected_growth_pattern: linear
+expected_detection_characteristics: "G1: рост; G2: WeakReference"
+retention_mechanism: "ReferenceQueue не вычитывается"
+classification_rationale: "референсы накапливаются, очередь растёт"
+combination: "single:ReferenceQueueBacklog"
+parameters:
+  referentBytes: 128
+  refsPerRequest: 2000
+load:
+  base_rps: 40.0
+  base_concurrency: 4.0
+profile: constant
+mechanisms:
+  - ReferenceQueueBacklog
+seed: 1190
